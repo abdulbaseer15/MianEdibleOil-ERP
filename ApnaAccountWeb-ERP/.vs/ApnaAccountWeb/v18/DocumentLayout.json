@@ -3,11 +3,15 @@
   "WorkspaceRootPath": "D:\\Data\\Github\\MianEdibleOil-ERP\\ApnaAccountWeb-ERP\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{82869564-907C-4ED2-9F62-F609A1BB7BF0}|ApnaAccountWeb\\ApnaAccountWeb.csproj|D:\\Data\\Github\\MianEdibleOil-ERP\\ApnaAccountWeb-ERP\\apnaaccountweb\\controllers\\reportscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{82869564-907C-4ED2-9F62-F609A1BB7BF0}|ApnaAccountWeb\\ApnaAccountWeb.csproj|D:\\Data\\Github\\MianEdibleOil-ERP\\ApnaAccountWeb-ERP\\apnaaccountweb\\viewmodels\\dbconection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{82869564-907C-4ED2-9F62-F609A1BB7BF0}|ApnaAccountWeb\\ApnaAccountWeb.csproj|solutionrelative:apnaaccountweb\\viewmodels\\dbconection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82869564-907C-4ED2-9F62-F609A1BB7BF0}|ApnaAccountWeb\\ApnaAccountWeb.csproj|d:\\data\\github\\mianedibleoil-erp\\apnaaccountweb-erp\\apnaaccountweb\\controllers\\reportscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{82869564-907C-4ED2-9F62-F609A1BB7BF0}|ApnaAccountWeb\\ApnaAccountWeb.csproj|solutionrelative:apnaaccountweb\\controllers\\reportscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{82869564-907C-4ED2-9F62-F609A1BB7BF0}|ApnaAccountWeb\\ApnaAccountWeb.csproj|d:\\data\\github\\mianedibleoil-erp\\apnaaccountweb-erp\\apnaaccountweb\\controllers\\purchaseinvoicecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{82869564-907C-4ED2-9F62-F609A1BB7BF0}|ApnaAccountWeb\\ApnaAccountWeb.csproj|D:\\Data\\Github\\MianEdibleOil-ERP\\ApnaAccountWeb-ERP\\apnaaccountweb\\controllers\\purchaseinvoicecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{82869564-907C-4ED2-9F62-F609A1BB7BF0}|ApnaAccountWeb\\ApnaAccountWeb.csproj|solutionrelative:apnaaccountweb\\controllers\\purchaseinvoicecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
@@ -15,11 +19,7 @@
       "RelativeMoniker": "D:0:0:{82869564-907C-4ED2-9F62-F609A1BB7BF0}|ApnaAccountWeb\\ApnaAccountWeb.csproj|solutionrelative:apnaaccountweb\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{82869564-907C-4ED2-9F62-F609A1BB7BF0}|ApnaAccountWeb\\ApnaAccountWeb.csproj|D:\\Data\\Github\\MianEdibleOil-ERP\\ApnaAccountWeb-ERP\\apnaaccountweb\\viewmodels\\dbconection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{82869564-907C-4ED2-9F62-F609A1BB7BF0}|ApnaAccountWeb\\ApnaAccountWeb.csproj|solutionrelative:apnaaccountweb\\viewmodels\\dbconection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{82869564-907C-4ED2-9F62-F609A1BB7BF0}|ApnaAccountWeb\\ApnaAccountWeb.csproj|d:\\data\\github\\mianedibleoil-erp\\apnaaccountweb-erp\\apnaaccountweb\\controllers\\jvouchercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{82869564-907C-4ED2-9F62-F609A1BB7BF0}|ApnaAccountWeb\\ApnaAccountWeb.csproj|D:\\Data\\Github\\MianEdibleOil-ERP\\ApnaAccountWeb-ERP\\apnaaccountweb\\controllers\\jvouchercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{82869564-907C-4ED2-9F62-F609A1BB7BF0}|ApnaAccountWeb\\ApnaAccountWeb.csproj|solutionrelative:apnaaccountweb\\controllers\\jvouchercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
@@ -52,19 +52,6 @@
           "DockedWidth": 200,
           "SelectedChildIndex": 4,
           "Children": [
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "PurchaseInvoiceController.cs",
-              "DocumentMoniker": "D:\\Data\\Github\\MianEdibleOil-ERP\\ApnaAccountWeb-ERP\\ApnaAccountWeb\\Controllers\\PurchaseInvoiceController.cs",
-              "RelativeDocumentMoniker": "ApnaAccountWeb\\Controllers\\PurchaseInvoiceController.cs",
-              "ToolTip": "D:\\Data\\Github\\MianEdibleOil-ERP\\ApnaAccountWeb-ERP\\ApnaAccountWeb\\Controllers\\PurchaseInvoiceController.cs",
-              "RelativeToolTip": "ApnaAccountWeb\\Controllers\\PurchaseInvoiceController.cs",
-              "ViewState": "AgIAAFsCAAAAAAAAAAAewG0CAAAkAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-02T14:26:46.127Z",
-              "EditorCaption": ""
-            },
             {
               "$type": "Document",
               "DocumentIndex": 4,
@@ -105,26 +92,26 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "ReportsController.cs",
               "DocumentMoniker": "D:\\Data\\Github\\MianEdibleOil-ERP\\ApnaAccountWeb-ERP\\ApnaAccountWeb\\Controllers\\ReportsController.cs",
               "RelativeDocumentMoniker": "ApnaAccountWeb\\Controllers\\ReportsController.cs",
               "ToolTip": "D:\\Data\\Github\\MianEdibleOil-ERP\\ApnaAccountWeb-ERP\\ApnaAccountWeb\\Controllers\\ReportsController.cs",
               "RelativeToolTip": "ApnaAccountWeb\\Controllers\\ReportsController.cs",
-              "ViewState": "AgIAAPITAAAAAAAAAAAewPsTAAANAAAAAAAAAA==",
+              "ViewState": "AgIAAPITAAAAAAAAAAAewPgTAAAaAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-02T12:20:58.025Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 0,
               "Title": "DbConection.cs",
               "DocumentMoniker": "D:\\Data\\Github\\MianEdibleOil-ERP\\ApnaAccountWeb-ERP\\ApnaAccountWeb\\ViewModels\\DbConection.cs",
               "RelativeDocumentMoniker": "ApnaAccountWeb\\ViewModels\\DbConection.cs",
               "ToolTip": "D:\\Data\\Github\\MianEdibleOil-ERP\\ApnaAccountWeb-ERP\\ApnaAccountWeb\\ViewModels\\DbConection.cs",
               "RelativeToolTip": "ApnaAccountWeb\\ViewModels\\DbConection.cs",
-              "ViewState": "AgIAABYAAAAAAAAAAAAQwCMAAAAkAAAAAAAAAA==",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAzwBgAAAAwAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-02T12:20:58.029Z",
               "EditorCaption": ""
@@ -132,6 +119,19 @@
             {
               "$type": "Document",
               "DocumentIndex": 2,
+              "Title": "PurchaseInvoiceController.cs",
+              "DocumentMoniker": "D:\\Data\\Github\\MianEdibleOil-ERP\\ApnaAccountWeb-ERP\\ApnaAccountWeb\\Controllers\\PurchaseInvoiceController.cs",
+              "RelativeDocumentMoniker": "ApnaAccountWeb\\Controllers\\PurchaseInvoiceController.cs",
+              "ToolTip": "D:\\Data\\Github\\MianEdibleOil-ERP\\ApnaAccountWeb-ERP\\ApnaAccountWeb\\Controllers\\PurchaseInvoiceController.cs",
+              "RelativeToolTip": "ApnaAccountWeb\\Controllers\\PurchaseInvoiceController.cs",
+              "ViewState": "AgIAAFsCAAAAAAAAAAAewG0CAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T14:26:46.127Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
               "Title": "Web.config",
               "DocumentMoniker": "D:\\Data\\Github\\MianEdibleOil-ERP\\ApnaAccountWeb-ERP\\ApnaAccountWeb\\Web.config",
               "RelativeDocumentMoniker": "ApnaAccountWeb\\Web.config",

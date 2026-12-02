@@ -195,6 +195,10 @@ namespace ApnaAccountWeb.Controllers
                             DateTime date1 = DateTime.ParseExact(model.comdate, "dd/MM/yyyy", null);
                             // DateTime date2 = Convert.ToDateTime(model.yourdate);
                             DateTime date2 = DateTime.ParseExact(model.yourdate, "dd/MM/yyyy", null);
+                            if (model.detail != null && model.detail.Count > 1)
+                            {
+                                return Json(new { responseText = "Only one product row is allowed in Purchase Order." }, JsonRequestBehavior.AllowGet);
+                            }
                             if (model.detail.Count > 0)
                             {
                                 Int16 IsUpdate = Convert.ToInt16((model.isupdate == "False" ? 0 : 1));

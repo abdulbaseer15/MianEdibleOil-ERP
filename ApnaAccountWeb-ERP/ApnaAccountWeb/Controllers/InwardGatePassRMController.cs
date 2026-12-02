@@ -180,6 +180,32 @@ namespace ApnaAccountWeb.Controllers
                 return RedirectToAction("InwardGatePassRM");
             }
         }
+        [HttpGet]
+        public JsonResult GetLiveWeight()
+        {
+            string dbconsql = Convert.ToString(Session["consql"]);
+            SqlConnection con = new SqlConnection(dbconsql);
+            try
+            {
+                con.Open();
+                SqlCommand cmd = new SqlCommand("SELECT TOP 1 LiveWeight FROM tblLiveWeight ORDER BY Serial DESC", con);
+                object liveWeight = cmd.ExecuteScalar();
+                cmd.Dispose();
+                if (liveWeight == null || liveWeight == DBNull.Value)
+                {
+                    return Json(new { success = false, responseText = "Live weight not found" }, JsonRequestBehavior.AllowGet);
+                }
+                return Json(new { success = true, responseText = Convert.ToDecimal(liveWeight).ToString(System.Globalization.CultureInfo.InvariantCulture) }, JsonRequestBehavior.AllowGet);
+            }
+            catch (Exception ex)
+            {
+                return Json(new { success = false, responseText = ex.Message }, JsonRequestBehavior.AllowGet);
+            }
+            finally
+            {
+                con.Close();
+            }
+        }
         [HttpPost]
         public JsonResult GetInvoiceID(string date)
         {

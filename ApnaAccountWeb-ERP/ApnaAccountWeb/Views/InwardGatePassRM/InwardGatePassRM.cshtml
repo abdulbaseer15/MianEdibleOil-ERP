@@ -2704,6 +2704,30 @@
             }
         }
     }
+    function GetLiveWeight(targetSelector) {
+        $.ajax({
+            url: "/InwardGatePassRM/GetLiveWeight",
+            type: "GET",
+            dataType: "json",
+            success: function (response) {
+                if (response != null && response.success) {
+                    $(targetSelector).val(response.responseText.toString()).change();
+                }
+                else {
+                    alert(response.responseText);
+                }
+            },
+            error: function () {
+                alert("Unable to get live weight");
+            }
+        });
+    }
+    function GetFirstWeight() {
+        GetLiveWeight('#txtDiscount');
+    }
+    function GetSecondWeight() {
+        GetLiveWeight('#txtGst');
+    }
 </script>
 <!--<div id="content">
     <div class="container-fluid">
@@ -3062,11 +3086,13 @@ Already Commented Code-->
                                 </table>
                                 <div class="span12" >
                                     <br />
-                                    <div style="float:left;color:maroon; font-weight: bold;">
+                                    <div style="float:left;color:maroon; font-weight: bold; margin-right:15px;">
                                         1st Weight :<input type="text" name="txtDiscount" id="txtDiscount" />
+                                        <input type="button" value="Get First Weight" id="btnGetFirstWeight" class="btn btn-sm btn-success" onclick="GetFirstWeight();" />
                                     </div>
-                                    <div style="float:left;color:maroon; font-weight: bold;">
+                                    <div style="float:left;color:maroon; font-weight: bold; margin-right:15px;">
                                         2nd Weight :<input type="text" name="txtGst" id="txtGst" />
+                                        <input type="button" value="Get Second Weight" id="btnGetSecondWeight" class="btn btn-sm btn-success" onclick="GetSecondWeight();" />
                                     </div>
                                     <div style="float:left;color:maroon; font-weight: bold;">
                                         3rd Weight :<input type="text" name="txtsub" id="txtsub" readonly />

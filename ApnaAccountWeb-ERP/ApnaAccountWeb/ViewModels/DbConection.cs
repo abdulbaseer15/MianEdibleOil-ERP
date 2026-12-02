@@ -19,10 +19,10 @@ namespace ApnaAccountWeb.ViewModels
                 //Password = "123",  //Password  
 
                 ////New RPD Server    173.208.208.143,61926
-                //DataSource = "localhost", // Server name
-                //InitialCatalog = db,  //Database
-                //UserID = "admin",         //Username
-                //Password = "6w%lJ!#8Cd@",  //Password  
+                DataSource = "localhost", // Server name
+                InitialCatalog = db,  //Database
+                UserID = "admin",         //Username
+                Password = "6w%lJ!#8Cd@",  //Password  
 
 
                 ////********Demo For Chakki Khata ATTA************
@@ -33,9 +33,9 @@ namespace ApnaAccountWeb.ViewModels
 
 
                 ////********Local DATABASE Yaqoob-PC************
-                DataSource = "YAQOOB\\SQLEXPRESS01", // Server name
-                InitialCatalog = db,  //Database
-                IntegratedSecurity = true,      
+                //DataSource = "YAQOOB\\SQLEXPRESS01", // Server name
+                //InitialCatalog = db,  //Database
+                //IntegratedSecurity = true,      
             };
             EntityConnectionStringBuilder entityString = new EntityConnectionStringBuilder()
             {

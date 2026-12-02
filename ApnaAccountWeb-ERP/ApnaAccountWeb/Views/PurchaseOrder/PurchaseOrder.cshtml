@@ -187,6 +187,10 @@
                         $('#txtrate').focus();
                     }
                     else {
+                        if (!currentRow && $('#mytable tbody tr').length >= 1) {
+                            alert("Only one product row is allowed in Purchase Order.");
+                            return;
+                        }
                         i++;
                         var new_row = "<tr id='row" + i + "' ><td class='accCode'>" + accCode + "</td><td class='title'>" + product + "</td><td class='unitid'>" + quan + "</td><td class='unitname'>" + weight + "</td><td class='rate'>" + rate + "</td><td class='naration'>" + amount + "</td><td><span class='editrow'><a class='fa fa-edit' href='javascript: void(0);'>Edit</a></span>|<span class='deleterow'><a class='glyphicon glyphicon-trash' href=''>Delete</a></span></td></tr>";
                         if (currentRow) {
@@ -1460,6 +1464,10 @@
                 $('#txtrate').focus();
             }
             else {
+                if (!currentRow && $('#mytable tbody tr').length >= 1) {
+                    alert("Only one product row is allowed in Purchase Order.");
+                    return;
+                }
                 i++;
                 var new_row = "<tr id='row" + i + "' ><td class='accCode'>" + accCode + "</td><td class='title'>" + product + "</td><td class='unitid'>" + quan + "</td><td class='unitname'>" + weight + "</td><td class='rate'>" + rate + "</td><td class='naration'>" + amount + "</td><td><span class='editrow'><a class='fa fa-edit' href='javascript: void(0);'>Edit</a></span>|<span class='deleterow'><a class='glyphicon glyphicon-trash' href=''>Delete</a></span></td></tr>";
                 if (currentRow) {
@@ -1502,6 +1510,9 @@
                 var rowCount = $('#mytable tbody tr').length;
                 if (rowCount <= 0) {
                     alert("Must have rows to save.")
+                }
+                else if (rowCount > 1) {
+                    alert("Only one product row is allowed in Purchase Order.");
                 }
                 else {
                     var answer = confirm("Do You really want to Save this?");
