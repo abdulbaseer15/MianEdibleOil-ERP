@@ -1,0 +1,142 @@
+c:\users\shahzad\documents\visual studio 2013\Projects\IAGDataSyncApp\IAGDataSyncApp\obj\Debug\IAGDataSyncApp.DataSync.resources
+c:\users\shahzad\documents\visual studio 2013\Projects\IAGDataSyncApp\IAGDataSyncApp\obj\Debug\IAGDataSyncApp.Properties.Resources.resources
+c:\users\shahzad\documents\visual studio 2013\Projects\IAGDataSyncApp\IAGDataSyncApp\obj\Debug\IAGDataSyncApp.csproj.GenerateResource.Cache
+c:\users\shahzad\documents\visual studio 2013\Projects\IAGDataSyncApp\IAGDataSyncApp\bin\Debug\IAGDataSyncApp.exe.config
+c:\users\shahzad\documents\visual studio 2013\Projects\IAGDataSyncApp\IAGDataSyncApp\bin\Debug\IAGDataSyncApp.exe
+c:\users\shahzad\documents\visual studio 2013\Projects\IAGDataSyncApp\IAGDataSyncApp\bin\Debug\IAGDataSyncApp.pdb
+c:\users\shahzad\documents\visual studio 2013\Projects\IAGDataSyncApp\IAGDataSyncApp\bin\Debug\MetroFramework.Design.dll
+c:\users\shahzad\documents\visual studio 2013\Projects\IAGDataSyncApp\IAGDataSyncApp\bin\Debug\MetroFramework.dll
+c:\users\shahzad\documents\visual studio 2013\Projects\IAGDataSyncApp\IAGDataSyncApp\bin\Debug\MetroFramework.Fonts.dll
+c:\users\shahzad\documents\visual studio 2013\Projects\IAGDataSyncApp\IAGDataSyncApp\obj\Debug\IAGDataSyncApp.exe
+c:\users\shahzad\documents\visual studio 2013\Projects\IAGDataSyncApp\IAGDataSyncApp\obj\Debug\IAGDataSyncApp.pdb
+c:\users\shahzad\documents\visual studio 2013\Projects\IAGDataSyncApp\IAGDataSyncApp\obj\Debug\IAGDataSyncApp.csprojResolveAssemblyReference.cache
+E:\Data 1\Shehzad Data\M.Shehzad\Projects\WeighbridgeAll\IAGDataSyncApp\IAGDataSyncApp\bin\Debug\IAGDataSyncApp.exe.config
+E:\Data 1\Shehzad Data\M.Shehzad\Projects\WeighbridgeAll\IAGDataSyncApp\IAGDataSyncApp\bin\Debug\IAGDataSyncApp.exe
+E:\Data 1\Shehzad Data\M.Shehzad\Projects\WeighbridgeAll\IAGDataSyncApp\IAGDataSyncApp\bin\Debug\IAGDataSyncApp.pdb
+E:\Data 1\Shehzad Data\M.Shehzad\Projects\WeighbridgeAll\IAGDataSyncApp\IAGDataSyncApp\bin\Debug\MetroFramework.Design.dll
+E:\Data 1\Shehzad Data\M.Shehzad\Projects\WeighbridgeAll\IAGDataSyncApp\IAGDataSyncApp\bin\Debug\MetroFramework.dll
+E:\Data 1\Shehzad Data\M.Shehzad\Projects\WeighbridgeAll\IAGDataSyncApp\IAGDataSyncApp\bin\Debug\MetroFramework.Fonts.dll
+E:\Data 1\Shehzad Data\M.Shehzad\Projects\WeighbridgeAll\IAGDataSyncApp\IAGDataSyncApp\obj\Debug\IAGDataSyncApp.DataSync.resources
+E:\Data 1\Shehzad Data\M.Shehzad\Projects\WeighbridgeAll\IAGDataSyncApp\IAGDataSyncApp\obj\Debug\IAGDataSyncApp.Properties.Resources.resources
+E:\Data 1\Shehzad Data\M.Shehzad\Projects\WeighbridgeAll\IAGDataSyncApp\IAGDataSyncApp\obj\Debug\IAGDataSyncApp.csproj.GenerateResource.Cache
+E:\Data 1\Shehzad Data\M.Shehzad\Projects\WeighbridgeAll\IAGDataSyncApp\IAGDataSyncApp\obj\Debug\IAGDataSyncApp.exe
+E:\Data 1\Shehzad Data\M.Shehzad\Projects\WeighbridgeAll\IAGDataSyncApp\IAGDataSyncApp\obj\Debug\IAGDataSyncApp.pdb
+E:\Data 2\data\M.Shehzad\Projects\Ginning\IAGDataSyncApp\IAGDataSyncApp\bin\Debug\IAGDataSyncApp.exe.config
+E:\Data 2\data\M.Shehzad\Projects\Ginning\IAGDataSyncApp\IAGDataSyncApp\bin\Debug\IAGDataSyncApp.exe
+E:\Data 2\data\M.Shehzad\Projects\Ginning\IAGDataSyncApp\IAGDataSyncApp\bin\Debug\IAGDataSyncApp.pdb
+E:\Data 2\data\M.Shehzad\Projects\Ginning\IAGDataSyncApp\IAGDataSyncApp\bin\Debug\MetroFramework.Design.dll
+E:\Data 2\data\M.Shehzad\Projects\Ginning\IAGDataSyncApp\IAGDataSyncApp\bin\Debug\MetroFramework.dll
+E:\Data 2\data\M.Shehzad\Projects\Ginning\IAGDataSyncApp\IAGDataSyncApp\bin\Debug\MetroFramework.Fonts.dll
+E:\Data 2\data\M.Shehzad\Projects\Ginning\IAGDataSyncApp\IAGDataSyncApp\obj\Debug\IAGDataSyncApp.csprojResolveAssemblyReference.cache
+E:\Data 2\data\M.Shehzad\Projects\Ginning\IAGDataSyncApp\IAGDataSyncApp\obj\Debug\IAGDataSyncApp.DataSync.resources
+E:\Data 2\data\M.Shehzad\Projects\Ginning\IAGDataSyncApp\IAGDataSyncApp\obj\Debug\IAGDataSyncApp.Properties.Resources.resources
+E:\Data 2\data\M.Shehzad\Projects\Ginning\IAGDataSyncApp\IAGDataSyncApp\obj\Debug\IAGDataSyncApp.csproj.GenerateResource.Cache
+E:\Data 2\data\M.Shehzad\Projects\Ginning\IAGDataSyncApp\IAGDataSyncApp\obj\Debug\IAGDataSyncApp.exe
+E:\Data 2\data\M.Shehzad\Projects\Ginning\IAGDataSyncApp\IAGDataSyncApp\obj\Debug\IAGDataSyncApp.pdb
+F:\Data 2\SPT Kanta\Latest weighbridge\IAGDataSyncApp\IAGDataSyncApp\bin\Debug\IAGDataSyncApp.exe.config
+F:\Data 2\SPT Kanta\Latest weighbridge\IAGDataSyncApp\IAGDataSyncApp\bin\Debug\IAGDataSyncApp.exe
+F:\Data 2\SPT Kanta\Latest weighbridge\IAGDataSyncApp\IAGDataSyncApp\bin\Debug\IAGDataSyncApp.pdb
+F:\Data 2\SPT Kanta\Latest weighbridge\IAGDataSyncApp\IAGDataSyncApp\bin\Debug\itextsharp.dll
+F:\Data 2\SPT Kanta\Latest weighbridge\IAGDataSyncApp\IAGDataSyncApp\bin\Debug\MetroFramework.Design.dll
+F:\Data 2\SPT Kanta\Latest weighbridge\IAGDataSyncApp\IAGDataSyncApp\bin\Debug\MetroFramework.dll
+F:\Data 2\SPT Kanta\Latest weighbridge\IAGDataSyncApp\IAGDataSyncApp\bin\Debug\MetroFramework.Fonts.dll
+F:\Data 2\SPT Kanta\Latest weighbridge\IAGDataSyncApp\IAGDataSyncApp\obj\Debug\IAGDataSyncApp.DataSync.resources
+F:\Data 2\SPT Kanta\Latest weighbridge\IAGDataSyncApp\IAGDataSyncApp\obj\Debug\IAGDataSyncApp.Properties.Resources.resources
+F:\Data 2\SPT Kanta\Latest weighbridge\IAGDataSyncApp\IAGDataSyncApp\obj\Debug\IAGDataSyncApp.csproj.GenerateResource.Cache
+F:\Data 2\SPT Kanta\Latest weighbridge\IAGDataSyncApp\IAGDataSyncApp\obj\Debug\IAGDataSyncApp.exe
+F:\Data 2\SPT Kanta\Latest weighbridge\IAGDataSyncApp\IAGDataSyncApp\obj\Debug\IAGDataSyncApp.pdb
+E:\Data 2\SPT Kanta\Latest weighbridge\IAGDataSyncApp\IAGDataSyncApp\bin\Debug\IAGDataSyncApp.exe.config
+E:\Data 2\SPT Kanta\Latest weighbridge\IAGDataSyncApp\IAGDataSyncApp\bin\Debug\IAGDataSyncApp.exe
+E:\Data 2\SPT Kanta\Latest weighbridge\IAGDataSyncApp\IAGDataSyncApp\bin\Debug\IAGDataSyncApp.pdb
+E:\Data 2\SPT Kanta\Latest weighbridge\IAGDataSyncApp\IAGDataSyncApp\bin\Debug\itextsharp.dll
+E:\Data 2\SPT Kanta\Latest weighbridge\IAGDataSyncApp\IAGDataSyncApp\bin\Debug\MetroFramework.Design.dll
+E:\Data 2\SPT Kanta\Latest weighbridge\IAGDataSyncApp\IAGDataSyncApp\bin\Debug\MetroFramework.dll
+E:\Data 2\SPT Kanta\Latest weighbridge\IAGDataSyncApp\IAGDataSyncApp\bin\Debug\MetroFramework.Fonts.dll
+E:\Data 2\SPT Kanta\Latest weighbridge\IAGDataSyncApp\IAGDataSyncApp\obj\Debug\IAGDataSyncApp.DataSync.resources
+E:\Data 2\SPT Kanta\Latest weighbridge\IAGDataSyncApp\IAGDataSyncApp\obj\Debug\IAGDataSyncApp.Properties.Resources.resources
+E:\Data 2\SPT Kanta\Latest weighbridge\IAGDataSyncApp\IAGDataSyncApp\obj\Debug\IAGDataSyncApp.csproj.GenerateResource.Cache
+E:\Data 2\SPT Kanta\Latest weighbridge\IAGDataSyncApp\IAGDataSyncApp\obj\Debug\IAGDataSyncApp.exe
+E:\Data 2\SPT Kanta\Latest weighbridge\IAGDataSyncApp\IAGDataSyncApp\obj\Debug\IAGDataSyncApp.pdb
+D:\F Drive\Share Data\New folder\LiveWeighbridge\IAGDataSyncApp\IAGDataSyncApp\bin\Debug\IAGDataSyncApp.exe.config
+D:\F Drive\Share Data\New folder\LiveWeighbridge\IAGDataSyncApp\IAGDataSyncApp\obj\Debug\IAGDataSyncApp.exe
+D:\F Drive\Share Data\New folder\LiveWeighbridge\IAGDataSyncApp\IAGDataSyncApp\obj\Debug\IAGDataSyncApp.pdb
+D:\F Drive\Share Data\New folder\LiveWeighbridge\IAGDataSyncApp\IAGDataSyncApp\bin\Debug\IAGDataSyncApp.exe
+D:\F Drive\Share Data\New folder\LiveWeighbridge\IAGDataSyncApp\IAGDataSyncApp\bin\Debug\IAGDataSyncApp.pdb
+D:\F Drive\Share Data\New folder\LiveWeighbridge\IAGDataSyncApp\IAGDataSyncApp\obj\Debug\IAGDataSyncApp.DataSync.resources
+D:\F Drive\Share Data\New folder\LiveWeighbridge\IAGDataSyncApp\IAGDataSyncApp\obj\Debug\IAGDataSyncApp.Properties.Resources.resources
+D:\F Drive\Share Data\New folder\LiveWeighbridge\IAGDataSyncApp\IAGDataSyncApp\obj\Debug\IAGDataSyncApp.csproj.GenerateResource.Cache
+D:\Data 2\NigeriaWeight\NigeriaWeight\LiveWeighbridge\IAGDataSyncApp\IAGDataSyncApp\bin\Debug\IAGDataSyncApp.exe.config
+D:\Data 2\NigeriaWeight\NigeriaWeight\LiveWeighbridge\IAGDataSyncApp\IAGDataSyncApp\obj\Debug\IAGDataSyncApp.exe
+D:\Data 2\NigeriaWeight\NigeriaWeight\LiveWeighbridge\IAGDataSyncApp\IAGDataSyncApp\obj\Debug\IAGDataSyncApp.pdb
+D:\Data 2\NigeriaWeight\NigeriaWeight\LiveWeighbridge\IAGDataSyncApp\IAGDataSyncApp\obj\Debug\IAGDataSyncApp.DataSync.resources
+D:\Data 2\NigeriaWeight\NigeriaWeight\LiveWeighbridge\IAGDataSyncApp\IAGDataSyncApp\obj\Debug\IAGDataSyncApp.Properties.Resources.resources
+D:\Data 2\NigeriaWeight\NigeriaWeight\LiveWeighbridge\IAGDataSyncApp\IAGDataSyncApp\obj\Debug\IAGDataSyncApp.csproj.GenerateResource.Cache
+D:\Data 2\NigeriaWeight\NigeriaWeight\LiveWeighbridge\IAGDataSyncApp\IAGDataSyncApp\bin\Debug\IAGDataSyncApp.exe
+D:\Data 2\NigeriaWeight\NigeriaWeight\LiveWeighbridge\IAGDataSyncApp\IAGDataSyncApp\bin\Debug\IAGDataSyncApp.pdb
+D:\Data 2\NigeriaWeight\Latest\LiveWeighbridge\IAGDataSyncApp\IAGDataSyncApp\bin\Debug\IAGDataSyncApp.exe.config
+D:\Data 2\NigeriaWeight\Latest\LiveWeighbridge\IAGDataSyncApp\IAGDataSyncApp\bin\Debug\IAGDataSyncApp.exe
+D:\Data 2\NigeriaWeight\Latest\LiveWeighbridge\IAGDataSyncApp\IAGDataSyncApp\bin\Debug\IAGDataSyncApp.pdb
+D:\Data 2\NigeriaWeight\Latest\LiveWeighbridge\IAGDataSyncApp\IAGDataSyncApp\obj\Debug\IAGDataSyncApp.DataSync.resources
+D:\Data 2\NigeriaWeight\Latest\LiveWeighbridge\IAGDataSyncApp\IAGDataSyncApp\obj\Debug\IAGDataSyncApp.Properties.Resources.resources
+D:\Data 2\NigeriaWeight\Latest\LiveWeighbridge\IAGDataSyncApp\IAGDataSyncApp\obj\Debug\IAGDataSyncApp.csproj.GenerateResource.Cache
+D:\Data 2\NigeriaWeight\Latest\LiveWeighbridge\IAGDataSyncApp\IAGDataSyncApp\obj\Debug\IAGDataSyncApp.exe
+D:\Data 2\NigeriaWeight\Latest\LiveWeighbridge\IAGDataSyncApp\IAGDataSyncApp\obj\Debug\IAGDataSyncApp.pdb
+E:\Local Disk D\Data 2\NigeriaWeight\Latest\LiveWeighbridge\IAGDataSyncApp\IAGDataSyncApp\bin\Debug\IAGDataSyncApp.exe.config
+E:\Local Disk D\Data 2\NigeriaWeight\Latest\LiveWeighbridge\IAGDataSyncApp\IAGDataSyncApp\obj\Debug\IAGDataSyncApp.exe
+E:\Local Disk D\Data 2\NigeriaWeight\Latest\LiveWeighbridge\IAGDataSyncApp\IAGDataSyncApp\obj\Debug\IAGDataSyncApp.pdb
+C:\Users\Zargham Abbas\Documents\GitHub\Standard-Weighbridge-Desktop\LiveWeighbridge\IAGDataSyncApp\IAGDataSyncApp\bin\Debug\IAGDataSyncApp.exe.config
+C:\Users\Zargham Abbas\Documents\GitHub\Standard-Weighbridge-Desktop\LiveWeighbridge\IAGDataSyncApp\IAGDataSyncApp\obj\Debug\IAGDataSyncApp.exe
+C:\Users\Zargham Abbas\Documents\GitHub\Standard-Weighbridge-Desktop\LiveWeighbridge\IAGDataSyncApp\IAGDataSyncApp\obj\Debug\IAGDataSyncApp.pdb
+C:\Users\Zargham Abbas\Documents\GitHub\Standard-Weighbridge-Desktop\LiveWeighbridge\IAGDataSyncApp\IAGDataSyncApp\bin\Debug\IAGDataSyncApp.exe
+C:\Users\Zargham Abbas\Documents\GitHub\Standard-Weighbridge-Desktop\LiveWeighbridge\IAGDataSyncApp\IAGDataSyncApp\bin\Debug\IAGDataSyncApp.pdb
+C:\Users\Zargham Abbas\Documents\GitHub\Standard-Weighbridge-Desktop\LiveWeighbridge\IAGDataSyncApp\IAGDataSyncApp\obj\Debug\IAGDataSyncApp.csprojResolveAssemblyReference.cache
+C:\Users\Zargham Abbas\Documents\GitHub\Standard-Weighbridge-Desktop\LiveWeighbridge\IAGDataSyncApp\IAGDataSyncApp\obj\Debug\IAGDataSyncApp.DataSync.resources
+C:\Users\Zargham Abbas\Documents\GitHub\Standard-Weighbridge-Desktop\LiveWeighbridge\IAGDataSyncApp\IAGDataSyncApp\obj\Debug\IAGDataSyncApp.Properties.Resources.resources
+C:\Users\Zargham Abbas\Documents\GitHub\Standard-Weighbridge-Desktop\LiveWeighbridge\IAGDataSyncApp\IAGDataSyncApp\obj\Debug\IAGDataSyncApp.csproj.GenerateResource.Cache
+C:\Users\Abdul Baseer\Documents\GitHub\IAG-Soft\Standard-Weighbridge-Desktop\LiveWeighbridge\IAGDataSyncApp\IAGDataSyncApp\bin\Debug\IAGDataSyncApp.exe.config
+C:\Users\Abdul Baseer\Documents\GitHub\IAG-Soft\Standard-Weighbridge-Desktop\LiveWeighbridge\IAGDataSyncApp\IAGDataSyncApp\obj\Debug\IAGDataSyncApp.exe
+C:\Users\Abdul Baseer\Documents\GitHub\IAG-Soft\Standard-Weighbridge-Desktop\LiveWeighbridge\IAGDataSyncApp\IAGDataSyncApp\obj\Debug\IAGDataSyncApp.pdb
+C:\Users\Abdul Baseer\Documents\GitHub\IAG-Soft\Standard-Weighbridge-Desktop\LiveWeighbridge\IAGDataSyncApp\IAGDataSyncApp\bin\Debug\IAGDataSyncApp.exe
+C:\Users\Abdul Baseer\Documents\GitHub\IAG-Soft\Standard-Weighbridge-Desktop\LiveWeighbridge\IAGDataSyncApp\IAGDataSyncApp\bin\Debug\IAGDataSyncApp.pdb
+C:\Users\Abdul Baseer\Documents\GitHub\IAG-Soft\Standard-Weighbridge-Desktop\LiveWeighbridge\IAGDataSyncApp\IAGDataSyncApp\obj\Debug\IAGDataSyncApp.csprojResolveAssemblyReference.cache
+C:\Users\Abdul Baseer\Documents\GitHub\IAG-Soft\Standard-Weighbridge-Desktop\LiveWeighbridge\IAGDataSyncApp\IAGDataSyncApp\obj\Debug\IAGDataSyncApp.DataSync.resources
+C:\Users\Abdul Baseer\Documents\GitHub\IAG-Soft\Standard-Weighbridge-Desktop\LiveWeighbridge\IAGDataSyncApp\IAGDataSyncApp\obj\Debug\IAGDataSyncApp.Properties.Resources.resources
+C:\Users\Abdul Baseer\Documents\GitHub\IAG-Soft\Standard-Weighbridge-Desktop\LiveWeighbridge\IAGDataSyncApp\IAGDataSyncApp\obj\Debug\IAGDataSyncApp.csproj.GenerateResource.Cache
+G:\ABS Projects\IAG-Soft\Standard-Weighbridge-Desktop\LiveWeighbridge\IAGDataSyncApp\IAGDataSyncApp\bin\Debug\IAGDataSyncApp.exe.config
+G:\ABS Projects\IAG-Soft\Standard-Weighbridge-Desktop\LiveWeighbridge\IAGDataSyncApp\IAGDataSyncApp\obj\Debug\IAGDataSyncApp.exe
+G:\ABS Projects\IAG-Soft\Standard-Weighbridge-Desktop\LiveWeighbridge\IAGDataSyncApp\IAGDataSyncApp\obj\Debug\IAGDataSyncApp.pdb
+G:\ABS Projects\IAG-Soft\Standard-Weighbridge-Desktop\LiveWeighbridge\IAGDataSyncApp\IAGDataSyncApp\bin\Debug\IAGDataSyncApp.exe
+G:\ABS Projects\IAG-Soft\Standard-Weighbridge-Desktop\LiveWeighbridge\IAGDataSyncApp\IAGDataSyncApp\bin\Debug\IAGDataSyncApp.pdb
+G:\ABS Projects\IAG-Soft\Standard-Weighbridge-Desktop\LiveWeighbridge\IAGDataSyncApp\IAGDataSyncApp\obj\Debug\IAGDataSyncApp.DataSync.resources
+G:\ABS Projects\IAG-Soft\Standard-Weighbridge-Desktop\LiveWeighbridge\IAGDataSyncApp\IAGDataSyncApp\obj\Debug\IAGDataSyncApp.Properties.Resources.resources
+G:\ABS Projects\IAG-Soft\Standard-Weighbridge-Desktop\LiveWeighbridge\IAGDataSyncApp\IAGDataSyncApp\obj\Debug\IAGDataSyncApp.csproj.GenerateResource.Cache
+G:\ABS Projects\IAG-Soft\Standard-Weighbridge-Desktop\LiveWeighbridge\IAGDataSyncApp\IAGDataSyncApp\obj\Debug\IAGDataSyncApp.csprojResolveAssemblyReference.cache
+F:\GharibSons Repository\GharibSons-Weighbridge\Sync and Web Portal\LiveWeighbridge\IAGDataSyncApp\IAGDataSyncApp\bin\Debug\IAGDataSyncApp.exe.config
+F:\GharibSons Repository\GharibSons-Weighbridge\Sync and Web Portal\LiveWeighbridge\IAGDataSyncApp\IAGDataSyncApp\obj\Debug\IAGDataSyncApp.exe
+F:\GharibSons Repository\GharibSons-Weighbridge\Sync and Web Portal\LiveWeighbridge\IAGDataSyncApp\IAGDataSyncApp\obj\Debug\IAGDataSyncApp.pdb
+F:\GharibSons Repository\GharibSons-Weighbridge\Sync and Web Portal\LiveWeighbridge\IAGDataSyncApp\IAGDataSyncApp\bin\Debug\IAGDataSyncApp.exe
+F:\GharibSons Repository\GharibSons-Weighbridge\Sync and Web Portal\LiveWeighbridge\IAGDataSyncApp\IAGDataSyncApp\bin\Debug\IAGDataSyncApp.pdb
+F:\GharibSons Repository\GharibSons-Weighbridge\Sync and Web Portal\LiveWeighbridge\IAGDataSyncApp\IAGDataSyncApp\obj\Debug\IAGDataSyncApp.csprojResolveAssemblyReference.cache
+F:\GharibSons Repository\GharibSons-Weighbridge\Sync and Web Portal\LiveWeighbridge\IAGDataSyncApp\IAGDataSyncApp\obj\Debug\IAGDataSyncApp.DataSync.resources
+F:\GharibSons Repository\GharibSons-Weighbridge\Sync and Web Portal\LiveWeighbridge\IAGDataSyncApp\IAGDataSyncApp\obj\Debug\IAGDataSyncApp.Properties.Resources.resources
+F:\GharibSons Repository\GharibSons-Weighbridge\Sync and Web Portal\LiveWeighbridge\IAGDataSyncApp\IAGDataSyncApp\obj\Debug\IAGDataSyncApp.csproj.GenerateResource.Cache
+C:\Github\GharibSons-Weighbridge\Sync and Web Portal\LiveWeighbridge\IAGDataSyncApp\IAGDataSyncApp\bin\Debug\IAGDataSyncApp.exe.config
+C:\Github\GharibSons-Weighbridge\Sync and Web Portal\LiveWeighbridge\IAGDataSyncApp\IAGDataSyncApp\bin\Debug\IAGDataSyncApp.exe
+C:\Github\GharibSons-Weighbridge\Sync and Web Portal\LiveWeighbridge\IAGDataSyncApp\IAGDataSyncApp\bin\Debug\IAGDataSyncApp.pdb
+C:\Github\GharibSons-Weighbridge\Sync and Web Portal\LiveWeighbridge\IAGDataSyncApp\IAGDataSyncApp\obj\Debug\IAGDataSyncApp.DataSync.resources
+C:\Github\GharibSons-Weighbridge\Sync and Web Portal\LiveWeighbridge\IAGDataSyncApp\IAGDataSyncApp\obj\Debug\IAGDataSyncApp.Properties.Resources.resources
+C:\Github\GharibSons-Weighbridge\Sync and Web Portal\LiveWeighbridge\IAGDataSyncApp\IAGDataSyncApp\obj\Debug\IAGDataSyncApp.csproj.GenerateResource.Cache
+C:\Github\GharibSons-Weighbridge\Sync and Web Portal\LiveWeighbridge\IAGDataSyncApp\IAGDataSyncApp\obj\Debug\IAGDataSyncApp.exe
+C:\Github\GharibSons-Weighbridge\Sync and Web Portal\LiveWeighbridge\IAGDataSyncApp\IAGDataSyncApp\obj\Debug\IAGDataSyncApp.pdb
+C:\Github\GharibSons-Weighbridge\Sync and Web Portal\LiveWeighbridge\IAGDataSyncApp\IAGDataSyncApp\obj\Debug\IAGDataSyncApp.csprojResolveAssemblyReference.cache
+D:\Data\Github\MianEdibleOil-ERP\IAGDataSyncApp\IAGDataSyncApp\bin\Debug\IAGDataSyncApp.exe.config
+D:\Data\Github\MianEdibleOil-ERP\IAGDataSyncApp\IAGDataSyncApp\bin\Debug\IAGDataSyncApp.exe
+D:\Data\Github\MianEdibleOil-ERP\IAGDataSyncApp\IAGDataSyncApp\bin\Debug\IAGDataSyncApp.pdb
+D:\Data\Github\MianEdibleOil-ERP\IAGDataSyncApp\IAGDataSyncApp\obj\Debug\IAGDataSyncApp.csproj.AssemblyReference.cache
+D:\Data\Github\MianEdibleOil-ERP\IAGDataSyncApp\IAGDataSyncApp\obj\Debug\IAGDataSyncApp.DataSync.resources
+D:\Data\Github\MianEdibleOil-ERP\IAGDataSyncApp\IAGDataSyncApp\obj\Debug\IAGDataSyncApp.Properties.Resources.resources
+D:\Data\Github\MianEdibleOil-ERP\IAGDataSyncApp\IAGDataSyncApp\obj\Debug\IAGDataSyncApp.csproj.GenerateResource.cache
+D:\Data\Github\MianEdibleOil-ERP\IAGDataSyncApp\IAGDataSyncApp\obj\Debug\IAGDataSyncApp.csproj.CoreCompileInputs.cache
+D:\Data\Github\MianEdibleOil-ERP\IAGDataSyncApp\IAGDataSyncApp\obj\Debug\IAGDataS.35E46E55.Up2Date
+D:\Data\Github\MianEdibleOil-ERP\IAGDataSyncApp\IAGDataSyncApp\obj\Debug\IAGDataSyncApp.exe
+D:\Data\Github\MianEdibleOil-ERP\IAGDataSyncApp\IAGDataSyncApp\obj\Debug\IAGDataSyncApp.pdb

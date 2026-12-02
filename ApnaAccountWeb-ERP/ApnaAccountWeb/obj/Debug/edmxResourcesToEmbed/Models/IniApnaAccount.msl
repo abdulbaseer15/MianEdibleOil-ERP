@@ -1,0 +1,20 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Mapping Space="C-S" xmlns="http://schemas.microsoft.com/ado/2009/11/mapping/cs">
+  <EntityContainerMapping StorageEntityContainer="Ini_ApnaAccountModelStoreContainer" CdmEntityContainer="Ini_ApnaAccountEntities">
+    <EntitySetMapping Name="Ini_Company">
+      <EntityTypeMapping TypeName="Ini_ApnaAccountModel.Ini_Company">
+        <MappingFragment StoreEntitySet="Ini_Company">
+          <ScalarProperty Name="VoucherClosing" ColumnName="VoucherClosing" />
+          <ScalarProperty Name="Id" ColumnName="Id" />
+          <ScalarProperty Name="Name" ColumnName="Name" />
+          <ScalarProperty Name="ConactNo" ColumnName="ConactNo" />
+          <ScalarProperty Name="Owner" ColumnName="Owner" />
+          <ScalarProperty Name="OwnerNo" ColumnName="OwnerNo" />
+          <ScalarProperty Name="Ccode" ColumnName="Ccode" />
+          <ScalarProperty Name="DBConEF" ColumnName="DBConEF" />
+          <ScalarProperty Name="DBConSQL" ColumnName="DBConSQL" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+  </EntityContainerMapping>
+</Mapping>

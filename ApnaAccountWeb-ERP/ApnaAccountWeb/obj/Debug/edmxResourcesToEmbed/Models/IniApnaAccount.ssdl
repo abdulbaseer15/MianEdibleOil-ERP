@@ -1,0 +1,20 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Schema Namespace="Ini_ApnaAccountModel.Store" Provider="System.Data.SqlClient" ProviderManifestToken="2008" Alias="Self" xmlns:store="http://schemas.microsoft.com/ado/2007/12/edm/EntityStoreSchemaGenerator" xmlns="http://schemas.microsoft.com/ado/2009/11/edm/ssdl">
+  <EntityType Name="Ini_Company">
+    <Key>
+      <PropertyRef Name="Id" />
+    </Key>
+    <Property Name="Id" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="Name" Type="varchar" MaxLength="30" Nullable="false" />
+    <Property Name="ConactNo" Type="nvarchar" MaxLength="20" />
+    <Property Name="Owner" Type="varchar" MaxLength="10" />
+    <Property Name="OwnerNo" Type="varchar" MaxLength="13" />
+    <Property Name="Ccode" Type="int" Nullable="false" />
+    <Property Name="DBConEF" Type="varchar(max)" Nullable="false" />
+    <Property Name="DBConSQL" Type="varchar(max)" Nullable="false" />
+    <Property Name="VoucherClosing" Type="nchar" MaxLength="10" />
+  </EntityType>
+  <EntityContainer Name="Ini_ApnaAccountModelStoreContainer">
+    <EntitySet Name="Ini_Company" EntityType="Self.Ini_Company" Schema="dbo" store:Type="Tables" />
+  </EntityContainer>
+</Schema>

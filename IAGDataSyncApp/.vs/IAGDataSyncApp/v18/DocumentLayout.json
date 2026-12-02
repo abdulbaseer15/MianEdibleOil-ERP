@@ -1,0 +1,67 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Data\\Github\\MianEdibleOil-ERP\\IAGDataSyncApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{39B8AE5C-82D8-4F0C-9BF1-3228B3EE580A}|IAGDataSyncApp\\IAGDataSyncApp.csproj|d:\\data\\github\\mianedibleoil-erp\\iagdatasyncapp\\iagdatasyncapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39B8AE5C-82D8-4F0C-9BF1-3228B3EE580A}|IAGDataSyncApp\\IAGDataSyncApp.csproj|solutionrelative:iagdatasyncapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39B8AE5C-82D8-4F0C-9BF1-3228B3EE580A}|IAGDataSyncApp\\IAGDataSyncApp.csproj|d:\\data\\github\\mianedibleoil-erp\\iagdatasyncapp\\iagdatasyncapp\\datasync.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{39B8AE5C-82D8-4F0C-9BF1-3228B3EE580A}|IAGDataSyncApp\\IAGDataSyncApp.csproj|solutionrelative:iagdatasyncapp\\datasync.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DataSync.cs [Design]",
+              "DocumentMoniker": "D:\\Data\\Github\\MianEdibleOil-ERP\\IAGDataSyncApp\\IAGDataSyncApp\\DataSync.cs",
+              "RelativeDocumentMoniker": "IAGDataSyncApp\\DataSync.cs",
+              "ToolTip": "D:\\Data\\Github\\MianEdibleOil-ERP\\IAGDataSyncApp\\IAGDataSyncApp\\DataSync.cs [Design]",
+              "RelativeToolTip": "IAGDataSyncApp\\DataSync.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T15:33:11.151Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Data\\Github\\MianEdibleOil-ERP\\IAGDataSyncApp\\IAGDataSyncApp\\Program.cs",
+              "RelativeDocumentMoniker": "IAGDataSyncApp\\Program.cs",
+              "ToolTip": "D:\\Data\\Github\\MianEdibleOil-ERP\\IAGDataSyncApp\\IAGDataSyncApp\\Program.cs",
+              "RelativeToolTip": "IAGDataSyncApp\\Program.cs",
+              "ViewState": "AgIAAGQBAAAAAAAAAAApwG8BAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T15:27:53.224Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 1104,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

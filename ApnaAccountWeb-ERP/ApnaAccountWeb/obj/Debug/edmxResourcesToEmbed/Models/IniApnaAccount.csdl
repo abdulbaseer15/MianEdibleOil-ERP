@@ -1,0 +1,20 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Schema Namespace="Ini_ApnaAccountModel" Alias="Self" p1:UseStrongSpatialTypes="false" xmlns:annotation="http://schemas.microsoft.com/ado/2009/02/edm/annotation" xmlns:p1="http://schemas.microsoft.com/ado/2009/02/edm/annotation" xmlns="http://schemas.microsoft.com/ado/2009/11/edm">
+  <EntityContainer Name="Ini_ApnaAccountEntities" p1:LazyLoadingEnabled="true">
+    <EntitySet Name="Ini_Company" EntityType="Ini_ApnaAccountModel.Ini_Company" />
+  </EntityContainer>
+  <EntityType Name="Ini_Company">
+    <Key>
+      <PropertyRef Name="Id" />
+    </Key>
+    <Property Name="Id" Type="Int32" Nullable="false" p1:StoreGeneratedPattern="Identity" />
+    <Property Name="Name" Type="String" Nullable="false" MaxLength="30" Unicode="false" FixedLength="false" />
+    <Property Name="ConactNo" Type="String" MaxLength="20" Unicode="true" FixedLength="false" />
+    <Property Name="Owner" Type="String" MaxLength="10" Unicode="false" FixedLength="false" />
+    <Property Name="OwnerNo" Type="String" MaxLength="13" Unicode="false" FixedLength="false" />
+    <Property Name="Ccode" Type="Int32" Nullable="false" />
+    <Property Name="DBConEF" Type="String" Nullable="false" MaxLength="Max" Unicode="false" FixedLength="false" />
+    <Property Name="DBConSQL" Type="String" Nullable="false" MaxLength="Max" Unicode="false" FixedLength="false" />
+    <Property Name="VoucherClosing" Type="String" MaxLength="10" FixedLength="true" Unicode="true" />
+  </EntityType>
+</Schema>

@@ -1,0 +1,2395 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Mapping Space="C-S" xmlns="http://schemas.microsoft.com/ado/2009/11/mapping/cs">
+  <EntityContainerMapping StorageEntityContainer="ApnaAccount_IKModelStoreContainer" CdmEntityContainer="ApnaAccountEntities">
+    <FunctionImportMapping FunctionName="ApnaAccount_IKModel.Store.F_GetUnapprovedVouchers" FunctionImportName="F_GetUnapprovedVouchers">
+      <ResultMapping>
+        <ComplexTypeMapping TypeName="ApnaAccount_IKModel.F_GetUnapprovedVouchers_Result">
+          <ScalarProperty Name="VId" ColumnName="VId" />
+          <ScalarProperty Name="VType" ColumnName="VType" />
+          <ScalarProperty Name="Title" ColumnName="Title" />
+          <ScalarProperty Name="Narration" ColumnName="Narration" />
+          <ScalarProperty Name="Debit" ColumnName="Debit" />
+          <ScalarProperty Name="Credit" ColumnName="Credit" />
+          <ScalarProperty Name="AccountId" ColumnName="AccountId" />
+        </ComplexTypeMapping>
+      </ResultMapping>
+    </FunctionImportMapping>
+    <FunctionImportMapping FunctionImportName="SPRW_GetAccountBalance" FunctionName="ApnaAccount_IKModel.Store.SPRW_GetAccountBalance" />
+    <FunctionImportMapping FunctionImportName="SPRW_GetAccountLedger" FunctionName="ApnaAccount_IKModel.Store.SPRW_GetAccountLedger">
+      <ResultMapping>
+        <ComplexTypeMapping TypeName="ApnaAccount_IKModel.SPRW_GetAccountLedger_Result">
+          <ScalarProperty Name="AccCode" ColumnName="AccCode" />
+          <ScalarProperty Name="Title" ColumnName="Title" />
+          <ScalarProperty Name="Debit" ColumnName="Debit" />
+          <ScalarProperty Name="Credit" ColumnName="Credit" />
+          <ScalarProperty Name="Narration" ColumnName="Narration" />
+          <ScalarProperty Name="VId" ColumnName="VId" />
+          <ScalarProperty Name="VDate" ColumnName="VDate" />
+        </ComplexTypeMapping>
+      </ResultMapping>
+    </FunctionImportMapping>
+    <FunctionImportMapping FunctionImportName="SPRW_GetAccountList" FunctionName="ApnaAccount_IKModel.Store.SPRW_GetAccountList">
+      <ResultMapping>
+        <ComplexTypeMapping TypeName="ApnaAccount_IKModel.SPRW_GetAccountList_Result">
+          <ScalarProperty Name="AccountId" ColumnName="AccountId" />
+          <ScalarProperty Name="Title" ColumnName="Title" />
+          <ScalarProperty Name="AccType" ColumnName="AccType" />
+          <ScalarProperty Name="ParentId" ColumnName="ParentId" />
+          <ScalarProperty Name="SNo" ColumnName="SNo" />
+          <ScalarProperty Name="LevelKey" ColumnName="LevelKey" />
+          <ScalarProperty Name="Nature" ColumnName="Nature" />
+          <ScalarProperty Name="Address" ColumnName="Address" />
+          <ScalarProperty Name="PhoneNo" ColumnName="PhoneNo" />
+          <ScalarProperty Name="ContactPerson" ColumnName="ContactPerson" />
+          <ScalarProperty Name="SalesTaxNo" ColumnName="SalesTaxNo" />
+          <ScalarProperty Name="CityId" ColumnName="CityId" />
+          <ScalarProperty Name="IsParty" ColumnName="IsParty" />
+          <ScalarProperty Name="IsReadOnly" ColumnName="IsReadOnly" />
+          <ScalarProperty Name="AccountId_Str" ColumnName="AccountId_Str" />
+          <ScalarProperty Name="UserId" ColumnName="UserId" />
+          <ScalarProperty Name="FaxNo" ColumnName="FaxNo" />
+          <ScalarProperty Name="CityName" ColumnName="CityName" />
+        </ComplexTypeMapping>
+      </ResultMapping>
+    </FunctionImportMapping>
+    <FunctionImportMapping FunctionImportName="SPRW_GetCashBook" FunctionName="ApnaAccount_IKModel.Store.SPRW_GetCashBook">
+      <ResultMapping>
+        <ComplexTypeMapping TypeName="ApnaAccount_IKModel.SPRW_GetCashBook_Result">
+          <ScalarProperty Name="AccCode" ColumnName="AccCode" />
+          <ScalarProperty Name="Title" ColumnName="Title" />
+          <ScalarProperty Name="Debit" ColumnName="Debit" />
+          <ScalarProperty Name="Credit" ColumnName="Credit" />
+          <ScalarProperty Name="Narration" ColumnName="Narration" />
+          <ScalarProperty Name="VId" ColumnName="VId" />
+          <ScalarProperty Name="VDate" ColumnName="VDate" />
+        </ComplexTypeMapping>
+      </ResultMapping>
+    </FunctionImportMapping>
+    <FunctionImportMapping FunctionImportName="SPRW_GetCashFlow" FunctionName="ApnaAccount_IKModel.Store.SPRW_GetCashFlow">
+      <ResultMapping>
+        <ComplexTypeMapping TypeName="ApnaAccount_IKModel.SPRW_GetCashFlow_Result">
+          <ScalarProperty Name="AccountId" ColumnName="AccountId" />
+          <ScalarProperty Name="Title" ColumnName="Title" />
+          <ScalarProperty Name="Debit" ColumnName="Debit" />
+          <ScalarProperty Name="Credit" ColumnName="Credit" />
+          <ScalarProperty Name="Narration" ColumnName="Narration" />
+          <ScalarProperty Name="VId" ColumnName="VId" />
+          <ScalarProperty Name="VDate" ColumnName="VDate" />
+        </ComplexTypeMapping>
+      </ResultMapping>
+    </FunctionImportMapping>
+    <FunctionImportMapping FunctionImportName="SPRW_GetChartofAccount" FunctionName="ApnaAccount_IKModel.Store.SPRW_GetChartofAccount" />
+    <FunctionImportMapping FunctionImportName="SPRW_GetDetailTrial" FunctionName="ApnaAccount_IKModel.Store.SPRW_GetDetailTrial" />
+    <FunctionImportMapping FunctionImportName="SPRW_GetGroupTrial" FunctionName="ApnaAccount_IKModel.Store.SPRW_GetGroupTrial" />
+    <FunctionImportMapping FunctionImportName="SPRW_GetSixColumnTrialBalance" FunctionName="ApnaAccount_IKModel.Store.SPRW_GetSixColumnTrialBalance" />
+    <FunctionImportMapping FunctionImportName="SPRW_GetTrialBalance" FunctionName="ApnaAccount_IKModel.Store.SPRW_GetTrialBalance" />
+    <FunctionImportMapping FunctionImportName="SPRW_GetTrialBalanceBetween" FunctionName="ApnaAccount_IKModel.Store.SPRW_GetTrialBalanceBetween" />
+    <FunctionImportMapping FunctionImportName="SPRW_PrintCVID" FunctionName="ApnaAccount_IKModel.Store.SPRW_PrintCVID" />
+    <FunctionImportMapping FunctionImportName="SPRW_PrintDVID" FunctionName="ApnaAccount_IKModel.Store.SPRW_PrintDVID" />
+    <FunctionImportMapping FunctionImportName="SPRW_PrintJVID" FunctionName="ApnaAccount_IKModel.Store.SPRW_PrintJVID" />
+    <FunctionImportMapping FunctionImportName="SPSW_DeleteAccount" FunctionName="ApnaAccount_IKModel.Store.SPSW_DeleteAccount" />
+    <FunctionImportMapping FunctionImportName="SPSW_DeleteVoucher" FunctionName="ApnaAccount_IKModel.Store.SPSW_DeleteVoucher" />
+    <FunctionImportMapping FunctionImportName="SPSW_GetAccountData" FunctionName="ApnaAccount_IKModel.Store.SPSW_GetAccountData">
+      <ResultMapping>
+        <ComplexTypeMapping TypeName="ApnaAccount_IKModel.SPSW_GetAccountData_Result">
+          <ScalarProperty Name="AccountId" ColumnName="AccountId" />
+          <ScalarProperty Name="Title" ColumnName="Title" />
+          <ScalarProperty Name="AccType" ColumnName="AccType" />
+          <ScalarProperty Name="ParentId" ColumnName="ParentId" />
+          <ScalarProperty Name="SNo" ColumnName="SNo" />
+          <ScalarProperty Name="LevelKey" ColumnName="LevelKey" />
+          <ScalarProperty Name="Nature" ColumnName="Nature" />
+          <ScalarProperty Name="Address" ColumnName="Address" />
+          <ScalarProperty Name="PhoneNo" ColumnName="PhoneNo" />
+          <ScalarProperty Name="ContactPerson" ColumnName="ContactPerson" />
+          <ScalarProperty Name="SalesTaxNo" ColumnName="SalesTaxNo" />
+          <ScalarProperty Name="CityId" ColumnName="CityId" />
+          <ScalarProperty Name="IsParty" ColumnName="IsParty" />
+          <ScalarProperty Name="IsReadOnly" ColumnName="IsReadOnly" />
+          <ScalarProperty Name="AccountId_Str" ColumnName="AccountId_Str" />
+          <ScalarProperty Name="UserId" ColumnName="UserId" />
+          <ScalarProperty Name="FaxNo" ColumnName="FaxNo" />
+        </ComplexTypeMapping>
+      </ResultMapping>
+    </FunctionImportMapping>
+    <FunctionImportMapping FunctionImportName="SPSW_GetAccountId" FunctionName="ApnaAccount_IKModel.Store.SPSW_GetAccountId" />
+    <FunctionImportMapping FunctionImportName="SPSW_GetCtrlGrpDetailAccounts" FunctionName="ApnaAccount_IKModel.Store.SPSW_GetCtrlGrpDetailAccounts">
+      <ResultMapping>
+        <ComplexTypeMapping TypeName="ApnaAccount_IKModel.SPSW_GetCtrlGrpDetailAccounts_Result">
+          <ScalarProperty Name="AccountId" ColumnName="AccountId" />
+          <ScalarProperty Name="Title" ColumnName="Title" />
+          <ScalarProperty Name="AccType" ColumnName="AccType" />
+          <ScalarProperty Name="ParentId" ColumnName="ParentId" />
+          <ScalarProperty Name="SNo" ColumnName="SNo" />
+          <ScalarProperty Name="LevelKey" ColumnName="LevelKey" />
+          <ScalarProperty Name="Nature" ColumnName="Nature" />
+          <ScalarProperty Name="Address" ColumnName="Address" />
+          <ScalarProperty Name="PhoneNo" ColumnName="PhoneNo" />
+          <ScalarProperty Name="ContactPerson" ColumnName="ContactPerson" />
+          <ScalarProperty Name="SalesTaxNo" ColumnName="SalesTaxNo" />
+          <ScalarProperty Name="CityId" ColumnName="CityId" />
+          <ScalarProperty Name="IsParty" ColumnName="IsParty" />
+          <ScalarProperty Name="IsReadOnly" ColumnName="IsReadOnly" />
+          <ScalarProperty Name="AccountId_Str" ColumnName="AccountId_Str" />
+          <ScalarProperty Name="UserId" ColumnName="UserId" />
+          <ScalarProperty Name="FaxNo" ColumnName="FaxNo" />
+          <ScalarProperty Name="IsCtrlAccount" ColumnName="IsCtrlAccount" />
+        </ComplexTypeMapping>
+      </ResultMapping>
+    </FunctionImportMapping>
+    <FunctionImportMapping FunctionImportName="SPSW_GetDetailAccounts_JV" FunctionName="ApnaAccount_IKModel.Store.SPSW_GetDetailAccounts_JV">
+      <ResultMapping>
+        <ComplexTypeMapping TypeName="ApnaAccount_IKModel.SPSW_GetDetailAccounts_JV_Result">
+          <ScalarProperty Name="AccountId" ColumnName="AccountId" />
+          <ScalarProperty Name="Title" ColumnName="Title" />
+          <ScalarProperty Name="AccType" ColumnName="AccType" />
+          <ScalarProperty Name="ParentId" ColumnName="ParentId" />
+          <ScalarProperty Name="SNo" ColumnName="SNo" />
+          <ScalarProperty Name="LevelKey" ColumnName="LevelKey" />
+          <ScalarProperty Name="Nature" ColumnName="Nature" />
+          <ScalarProperty Name="Address" ColumnName="Address" />
+          <ScalarProperty Name="PhoneNo" ColumnName="PhoneNo" />
+          <ScalarProperty Name="ContactPerson" ColumnName="ContactPerson" />
+          <ScalarProperty Name="SalesTaxNo" ColumnName="SalesTaxNo" />
+          <ScalarProperty Name="CityId" ColumnName="CityId" />
+          <ScalarProperty Name="IsParty" ColumnName="IsParty" />
+          <ScalarProperty Name="IsReadOnly" ColumnName="IsReadOnly" />
+          <ScalarProperty Name="AccountId_Str" ColumnName="AccountId_Str" />
+          <ScalarProperty Name="UserId" ColumnName="UserId" />
+          <ScalarProperty Name="FaxNo" ColumnName="FaxNo" />
+        </ComplexTypeMapping>
+      </ResultMapping>
+    </FunctionImportMapping>
+    <FunctionImportMapping FunctionImportName="SPSW_GetVId" FunctionName="ApnaAccount_IKModel.Store.SPSW_GetVId" />
+    <FunctionImportMapping FunctionImportName="SPSW_MasterDeletion" FunctionName="ApnaAccount_IKModel.Store.SPSW_MasterDeletion" />
+    <FunctionImportMapping FunctionImportName="SPSW_SaveAccount" FunctionName="ApnaAccount_IKModel.Store.SPSW_SaveAccount" />
+    <FunctionImportMapping FunctionImportName="SPSW_SaveCity" FunctionName="ApnaAccount_IKModel.Store.SPSW_SaveCity" />
+    <FunctionImportMapping FunctionImportName="SPSW_SaveUser" FunctionName="ApnaAccount_IKModel.Store.SPSW_SaveUser" />
+    <FunctionImportMapping FunctionImportName="SPSW_SaveVoucher" FunctionName="ApnaAccount_IKModel.Store.SPSW_SaveVoucher" />
+    <FunctionImportMapping FunctionImportName="SPSW_SaveVoucherDetail" FunctionName="ApnaAccount_IKModel.Store.SPSW_SaveVoucherDetail" />
+    <FunctionImportMapping FunctionImportName="SPSW_ValidateUser" FunctionName="ApnaAccount_IKModel.Store.SPSW_ValidateUser" />
+    <FunctionImportMapping FunctionImportName="SPSW_GetAccountIdvb" FunctionName="ApnaAccount_IKModel.Store.SPSW_GetAccountIdvb">
+      <ResultMapping>
+        <ComplexTypeMapping TypeName="ApnaAccount_IKModel.SPSW_GetAccountIdvb_Result">
+          <ScalarProperty Name="AccountId" ColumnName="AccountId" />
+          <ScalarProperty Name="LvL" ColumnName="LvL" />
+          <ScalarProperty Name="Nature" ColumnName="Nature" />
+          <ScalarProperty Name="Type" ColumnName="Type" />
+        </ComplexTypeMapping>
+      </ResultMapping>
+    </FunctionImportMapping>
+    <FunctionImportMapping FunctionImportName="SPSW_SaveAccountvb" FunctionName="ApnaAccount_IKModel.Store.SPSW_SaveAccountvb" />
+    <FunctionImportMapping FunctionImportName="SP_NVNo" FunctionName="ApnaAccount_IKModel.Store.SP_NVNo">
+      <ResultMapping>
+        <ComplexTypeMapping TypeName="ApnaAccount_IKModel.SP_NVNo_Result">
+          <ScalarProperty Name="vno" ColumnName="vno" />
+          <ScalarProperty Name="vid" ColumnName="vid" />
+        </ComplexTypeMapping>
+      </ResultMapping>
+    </FunctionImportMapping>
+    <FunctionImportMapping FunctionImportName="SPRW_GetAccountLedgervb" FunctionName="ApnaAccount_IKModel.Store.SPRW_GetAccountLedgervb">
+      <ResultMapping>
+        <ComplexTypeMapping TypeName="ApnaAccount_IKModel.SPRW_GetAccountLedgervb_Result">
+          <ScalarProperty Name="VoucherID" ColumnName="VoucherID" />
+          <ScalarProperty Name="voucherNo" ColumnName="voucherNo" />
+          <ScalarProperty Name="vDate" ColumnName="vDate" />
+          <ScalarProperty Name="Reference" ColumnName="Reference" />
+          <ScalarProperty Name="AccountID" ColumnName="AccountID" />
+          <ScalarProperty Name="Title" ColumnName="Title" />
+          <ScalarProperty Name="Debit" ColumnName="Debit" />
+          <ScalarProperty Name="Credit" ColumnName="Credit" />
+          <ScalarProperty Name="narration" ColumnName="narration" />
+          <ScalarProperty Name="ParentID" ColumnName="ParentID" />
+          <ScalarProperty Name="Nature" ColumnName="Nature" />
+          <ScalarProperty Name="CompanyID" ColumnName="CompanyID" />
+          <ScalarProperty Name="CompanyTitle" ColumnName="CompanyTitle" />
+          <ScalarProperty Name="Recoverd" ColumnName="Recoverd" />
+          <ScalarProperty Name="voucherType" ColumnName="voucherType" />
+        </ComplexTypeMapping>
+      </ResultMapping>
+    </FunctionImportMapping>
+    <FunctionImportMapping FunctionImportName="SPRW_GetOpeningvb" FunctionName="ApnaAccount_IKModel.Store.SPRW_GetOpeningvb">
+      <ResultMapping>
+        <ComplexTypeMapping TypeName="ApnaAccount_IKModel.SPRW_GetOpeningvb_Result">
+          <ScalarProperty Name="dr" ColumnName="dr" />
+          <ScalarProperty Name="cr" ColumnName="cr" />
+        </ComplexTypeMapping>
+      </ResultMapping>
+    </FunctionImportMapping>
+    <FunctionImportMapping FunctionImportName="SPRW_GetTitlevb" FunctionName="ApnaAccount_IKModel.Store.SPRW_GetTitlevb" />
+    <FunctionImportMapping FunctionImportName="SPSW_DeleteInvoice" FunctionName="ApnaAccount_IKModel.Store.SPSW_DeleteInvoice" />
+    <FunctionImportMapping FunctionImportName="SPSW_GetDCid" FunctionName="ApnaAccount_IKModel.Store.SPSW_GetDCid" />
+    <FunctionImportMapping FunctionImportName="SPSW_SaveInvoice" FunctionName="ApnaAccount_IKModel.Store.SPSW_SaveInvoice" />
+    <FunctionImportMapping FunctionImportName="SPSW_SaveInvoiceDetail" FunctionName="ApnaAccount_IKModel.Store.SPSW_SaveInvoiceDetail" />
+    <FunctionImportMapping FunctionImportName="SPSW_GetCtrlGrpDetailAccountsVB" FunctionName="ApnaAccount_IKModel.Store.SPSW_GetCtrlGrpDetailAccountsVB">
+      <ResultMapping>
+        <ComplexTypeMapping TypeName="ApnaAccount_IKModel.SPSW_GetCtrlGrpDetailAccountsVB_Result">
+          <ScalarProperty Name="AccountID" ColumnName="AccountID" />
+          <ScalarProperty Name="ParentID" ColumnName="ParentID" />
+          <ScalarProperty Name="SNo" ColumnName="SNo" />
+          <ScalarProperty Name="ALevel" ColumnName="ALevel" />
+          <ScalarProperty Name="Title" ColumnName="Title" />
+          <ScalarProperty Name="Nature" ColumnName="Nature" />
+          <ScalarProperty Name="Type" ColumnName="Type" />
+          <ScalarProperty Name="IsParty" ColumnName="IsParty" />
+          <ScalarProperty Name="Address" ColumnName="Address" />
+          <ScalarProperty Name="ContactPerson" ColumnName="ContactPerson" />
+          <ScalarProperty Name="PhoneNO" ColumnName="PhoneNO" />
+          <ScalarProperty Name="FaxNo" ColumnName="FaxNo" />
+          <ScalarProperty Name="SalesTaxNo" ColumnName="SalesTaxNo" />
+          <ScalarProperty Name="IsReadOnly" ColumnName="IsReadOnly" />
+          <ScalarProperty Name="ODebit" ColumnName="ODebit" />
+          <ScalarProperty Name="OCredit" ColumnName="OCredit" />
+          <ScalarProperty Name="StationID" ColumnName="StationID" />
+          <ScalarProperty Name="NTN" ColumnName="NTN" />
+          <ScalarProperty Name="EmailID" ColumnName="EmailID" />
+          <ScalarProperty Name="OwnerName" ColumnName="OwnerName" />
+          <ScalarProperty Name="OwnerPh" ColumnName="OwnerPh" />
+          <ScalarProperty Name="HeadOfficePh" ColumnName="HeadOfficePh" />
+          <ScalarProperty Name="HeadOfficeAddress" ColumnName="HeadOfficeAddress" />
+          <ScalarProperty Name="MillPh" ColumnName="MillPh" />
+          <ScalarProperty Name="MillAddress" ColumnName="MillAddress" />
+          <ScalarProperty Name="AccountantName" ColumnName="AccountantName" />
+          <ScalarProperty Name="WebSite" ColumnName="WebSite" />
+          <ScalarProperty Name="NumCol1" ColumnName="NumCol1" />
+          <ScalarProperty Name="NumCol2" ColumnName="NumCol2" />
+          <ScalarProperty Name="NumCol3" ColumnName="NumCol3" />
+          <ScalarProperty Name="StrCol1" ColumnName="StrCol1" />
+          <ScalarProperty Name="StrCol2" ColumnName="StrCol2" />
+          <ScalarProperty Name="StrCol3" ColumnName="StrCol3" />
+          <ScalarProperty Name="IntCol1" ColumnName="IntCol1" />
+          <ScalarProperty Name="IntCol2" ColumnName="IntCol2" />
+          <ScalarProperty Name="IntCol3" ColumnName="IntCol3" />
+          <ScalarProperty Name="DATCol1" ColumnName="DATCol1" />
+          <ScalarProperty Name="DATCol2" ColumnName="DATCol2" />
+          <ScalarProperty Name="DATCol3" ColumnName="DATCol3" />
+          <ScalarProperty Name="BitCol1" ColumnName="BitCol1" />
+          <ScalarProperty Name="BitCol2" ColumnName="BitCol2" />
+          <ScalarProperty Name="BitCol3" ColumnName="BitCol3" />
+          <ScalarProperty Name="NewCode" ColumnName="NewCode" />
+          <ScalarProperty Name="isCopied" ColumnName="isCopied" />
+          <ScalarProperty Name="Remarks" ColumnName="Remarks" />
+          <ScalarProperty Name="SaleDiscount" ColumnName="SaleDiscount" />
+          <ScalarProperty Name="IsCtrlAccount" ColumnName="IsCtrlAccount" />
+        </ComplexTypeMapping>
+      </ResultMapping>
+    </FunctionImportMapping>
+    <FunctionImportMapping FunctionImportName="SPSW_DeleteInvoicePO" FunctionName="ApnaAccount_IKModel.Store.SPSW_DeleteInvoicePO" />
+    <FunctionImportMapping FunctionImportName="SPSW_GetIid" FunctionName="ApnaAccount_IKModel.Store.SPSW_GetIid" />
+    <FunctionImportMapping FunctionImportName="SPSW_SaveInvoiceDetailPO" FunctionName="ApnaAccount_IKModel.Store.SPSW_SaveInvoiceDetailPO" />
+    <FunctionImportMapping FunctionImportName="SPSW_SaveInvoicePO" FunctionName="ApnaAccount_IKModel.Store.SPSW_SaveInvoicePO" />
+    <FunctionImportMapping FunctionImportName="SPSW_SaveSaleInvoice" FunctionName="ApnaAccount_IKModel.Store.SPSW_SaveSaleInvoice" />
+    <FunctionImportMapping FunctionImportName="SPSW_SaveSaleInvoiceDetail" FunctionName="ApnaAccount_IKModel.Store.SPSW_SaveSaleInvoiceDetail" />
+    <FunctionImportMapping FunctionImportName="SPSW_SaveVoucherVB" FunctionName="ApnaAccount_IKModel.Store.SPSW_SaveVoucherVB" />
+    <FunctionImportMapping FunctionImportName="SPSW_DeleteInvoiceFP" FunctionName="ApnaAccount_IKModel.Store.SPSW_DeleteInvoiceFP" />
+    <FunctionImportMapping FunctionImportName="SPSW_SavePInvoice" FunctionName="ApnaAccount_IKModel.Store.SPSW_SavePInvoice" />
+    <FunctionImportMapping FunctionImportName="SPSW_SavePInvoiceDetail" FunctionName="ApnaAccount_IKModel.Store.SPSW_SavePInvoiceDetail" />
+    <FunctionImportMapping FunctionImportName="SPSW_DeleteSaleGstInvoice1" FunctionName="ApnaAccount_IKModel.Store.SPSW_DeleteSaleGstInvoice" />
+    <FunctionImportMapping FunctionImportName="SPSW_DeleteSaleInvoice1" FunctionName="ApnaAccount_IKModel.Store.SPSW_DeleteSaleInvoice" />
+    <FunctionImportMapping FunctionImportName="SPSW_DeleteSaleOrder1" FunctionName="ApnaAccount_IKModel.Store.SPSW_DeleteSaleOrder" />
+    <FunctionImportMapping FunctionImportName="SPSW_SaveGSTSaleInvoice1" FunctionName="ApnaAccount_IKModel.Store.SPSW_SaveGSTSaleInvoice" />
+    <FunctionImportMapping FunctionImportName="SPSW_SaveGstSaleInvoiceDetail1" FunctionName="ApnaAccount_IKModel.Store.SPSW_SaveGstSaleInvoiceDetail" />
+    <FunctionImportMapping FunctionImportName="SPSW_SaveSaleOrder1" FunctionName="ApnaAccount_IKModel.Store.SPSW_SaveSaleOrder" />
+    <FunctionImportMapping FunctionImportName="SPSW_SaveSaleOrderDetail1" FunctionName="ApnaAccount_IKModel.Store.SPSW_SaveSaleOrderDetail" />
+    <FunctionImportMapping FunctionImportName="SP_Aging_PayAble_OverAll" FunctionName="ApnaAccount_IKModel.Store.SP_Aging_PayAble_OverAll" />
+    <FunctionImportMapping FunctionImportName="SP_Aging_PayAble_PartyWise" FunctionName="ApnaAccount_IKModel.Store.SP_Aging_PayAble_PartyWise" />
+    <FunctionImportMapping FunctionImportName="SP_Aging_Receivable_PartyWise" FunctionName="ApnaAccount_IKModel.Store.SP_Aging_Receivable_PartyWise" />
+    <FunctionImportMapping FunctionImportName="SP_RPTAging1" FunctionName="ApnaAccount_IKModel.Store.SP_RPTAging1" />
+    <FunctionImportMapping FunctionImportName="SPSW_SaveInvoiceDetailFG" FunctionName="ApnaAccount_IKModel.Store.SPSW_SaveInvoiceDetailFG" />
+    <FunctionImportMapping FunctionImportName="SPSW_SaveInvoiceFG" FunctionName="ApnaAccount_IKModel.Store.SPSW_SaveInvoiceFG" />
+    <FunctionImportMapping FunctionImportName="SPSW_DeleteInvoiceFG" FunctionName="ApnaAccount_IKModel.Store.SPSW_DeleteInvoiceFG" />
+    <FunctionImportMapping FunctionImportName="SPSW_SaveInvoiceBardana" FunctionName="ApnaAccount_IKModel.Store.SPSW_SaveInvoiceBardana" />
+    <FunctionImportMapping FunctionImportName="SPSW_DeleteGate" FunctionName="ApnaAccount_IKModel.Store.SPSW_DeleteGate" />
+    <FunctionImportMapping FunctionImportName="SPSW_DeleteInvoiceBar" FunctionName="ApnaAccount_IKModel.Store.SPSW_DeleteInvoiceBar" />
+    <FunctionImportMapping FunctionImportName="SPSW_DeleteInvoiceBard" FunctionName="ApnaAccount_IKModel.Store.SPSW_DeleteInvoiceBard" />
+    <FunctionImportMapping FunctionImportName="SPSW_Save_Gate" FunctionName="ApnaAccount_IKModel.Store.SPSW_Save_Gate" />
+    <FunctionImportMapping FunctionImportName="SPSW_Save_Gate_Detail" FunctionName="ApnaAccount_IKModel.Store.SPSW_Save_Gate_Detail" />
+    <FunctionImportMapping FunctionImportName="SPSW_Save_Gate_DetailFG" FunctionName="ApnaAccount_IKModel.Store.SPSW_Save_Gate_DetailFG" />
+    <FunctionImportMapping FunctionImportName="SPSW_Save_Gate_DetailFGMix" FunctionName="ApnaAccount_IKModel.Store.SPSW_Save_Gate_DetailFGMix" />
+    <FunctionImportMapping FunctionImportName="SPSW_Save_Gate_DetailM" FunctionName="ApnaAccount_IKModel.Store.SPSW_Save_Gate_DetailM" />
+    <FunctionImportMapping FunctionImportName="SPSW_Save_GateFGMIX" FunctionName="ApnaAccount_IKModel.Store.SPSW_Save_GateFGMIX" />
+    <FunctionImportMapping FunctionImportName="SPSW_Save_GateGF" FunctionName="ApnaAccount_IKModel.Store.SPSW_Save_GateGF" />
+    <FunctionImportMapping FunctionImportName="SPSW_Save_GateM" FunctionName="ApnaAccount_IKModel.Store.SPSW_Save_GateM" />
+    <FunctionImportMapping FunctionImportName="SPSW_SaveInvoiceRO" FunctionName="ApnaAccount_IKModel.Store.SPSW_SaveInvoiceRO" />
+    <FunctionImportMapping FunctionImportName="SPSW_DeleteInvoiceRo" FunctionName="ApnaAccount_IKModel.Store.SPSW_DeleteInvoiceRo" />
+    <FunctionImportMapping FunctionImportName="SPRW_GetBalanceSheet" FunctionName="ApnaAccount_IKModel.Store.SPRW_GetBalanceSheet" />
+    <FunctionImportMapping FunctionImportName="SPRW_GetBalanceSheet2" FunctionName="ApnaAccount_IKModel.Store.SPRW_GetBalanceSheet2" />
+    <FunctionImportMapping FunctionImportName="SPRW_GetCashBook2" FunctionName="ApnaAccount_IKModel.Store.SPRW_GetCashBook2">
+      <ResultMapping>
+        <ComplexTypeMapping TypeName="ApnaAccount_IKModel.SPRW_GetCashBook2_Result">
+          <ScalarProperty Name="AccCode" ColumnName="AccCode" />
+          <ScalarProperty Name="Title" ColumnName="Title" />
+          <ScalarProperty Name="Debit" ColumnName="Debit" />
+          <ScalarProperty Name="Credit" ColumnName="Credit" />
+          <ScalarProperty Name="Narration" ColumnName="Narration" />
+          <ScalarProperty Name="VId" ColumnName="VId" />
+          <ScalarProperty Name="VDate" ColumnName="VDate" />
+        </ComplexTypeMapping>
+      </ResultMapping>
+    </FunctionImportMapping>
+    <FunctionImportMapping FunctionImportName="SPRW_GetDayBook" FunctionName="ApnaAccount_IKModel.Store.SPRW_GetDayBook">
+      <ResultMapping>
+        <ComplexTypeMapping TypeName="ApnaAccount_IKModel.SPRW_GetDayBook_Result">
+          <ScalarProperty Name="AccCode" ColumnName="AccCode" />
+          <ScalarProperty Name="Title" ColumnName="Title" />
+          <ScalarProperty Name="Debit" ColumnName="Debit" />
+          <ScalarProperty Name="Credit" ColumnName="Credit" />
+          <ScalarProperty Name="Narration" ColumnName="Narration" />
+          <ScalarProperty Name="VId" ColumnName="VId" />
+          <ScalarProperty Name="VDate" ColumnName="VDate" />
+        </ComplexTypeMapping>
+      </ResultMapping>
+    </FunctionImportMapping>
+    <FunctionImportMapping FunctionImportName="SPRW_GetJournalBook" FunctionName="ApnaAccount_IKModel.Store.SPRW_GetJournalBook">
+      <ResultMapping>
+        <ComplexTypeMapping TypeName="ApnaAccount_IKModel.SPRW_GetJournalBook_Result">
+          <ScalarProperty Name="AccountId" ColumnName="AccountId" />
+          <ScalarProperty Name="Title" ColumnName="Title" />
+          <ScalarProperty Name="Debit" ColumnName="Debit" />
+          <ScalarProperty Name="Credit" ColumnName="Credit" />
+          <ScalarProperty Name="Narration" ColumnName="Narration" />
+          <ScalarProperty Name="VId" ColumnName="VId" />
+          <ScalarProperty Name="VDate" ColumnName="VDate" />
+        </ComplexTypeMapping>
+      </ResultMapping>
+    </FunctionImportMapping>
+    <FunctionImportMapping FunctionImportName="SPRW_GetOpening" FunctionName="ApnaAccount_IKModel.Store.SPRW_GetOpening">
+      <ResultMapping>
+        <ComplexTypeMapping TypeName="ApnaAccount_IKModel.SPRW_GetOpening_Result">
+          <ScalarProperty Name="Debit" ColumnName="Debit" />
+          <ScalarProperty Name="Credit" ColumnName="Credit" />
+        </ComplexTypeMapping>
+      </ResultMapping>
+    </FunctionImportMapping>
+    <FunctionImportMapping FunctionImportName="SPRW_GetProfitAndLoss" FunctionName="ApnaAccount_IKModel.Store.SPRW_GetProfitAndLoss" />
+    <FunctionImportMapping FunctionImportName="SPRW_GetProfitAndLoss2" FunctionName="ApnaAccount_IKModel.Store.SPRW_GetProfitAndLoss2" />
+    <FunctionImportMapping FunctionImportName="SPRW_GetProfitAndLoss3" FunctionName="ApnaAccount_IKModel.Store.SPRW_GetProfitAndLoss3" />
+    <FunctionImportMapping FunctionImportName="SPRW_GetReceivablePayable" FunctionName="ApnaAccount_IKModel.Store.SPRW_GetReceivablePayable">
+      <ResultMapping>
+        <ComplexTypeMapping TypeName="ApnaAccount_IKModel.SPRW_GetReceivablePayable_Result">
+          <ScalarProperty Name="AccCode" ColumnName="AccCode" />
+          <ScalarProperty Name="Title" ColumnName="Title" />
+          <ScalarProperty Name="OpBalance" ColumnName="OpBalance" />
+          <ScalarProperty Name="Balance" ColumnName="Balance" />
+          <ScalarProperty Name="Column1" ColumnName="Column1" />
+          <ScalarProperty Name="Narration" ColumnName="Narration" />
+        </ComplexTypeMapping>
+      </ResultMapping>
+    </FunctionImportMapping>
+    <FunctionImportMapping FunctionImportName="SPSW_DeleteInvoiceEGP" FunctionName="ApnaAccount_IKModel.Store.SPSW_DeleteInvoiceEGP" />
+    <FunctionImportMapping FunctionImportName="SPSW_DeleteInvoiceGGP" FunctionName="ApnaAccount_IKModel.Store.SPSW_DeleteInvoiceGGP" />
+    <FunctionImportMapping FunctionImportName="SPSW_SaveInvoiceEGP" FunctionName="ApnaAccount_IKModel.Store.SPSW_SaveInvoiceEGP" />
+    <FunctionImportMapping FunctionImportName="SPSW_SaveInvoiceGuestPass" FunctionName="ApnaAccount_IKModel.Store.SPSW_SaveInvoiceGuestPass" />
+    <FunctionImportMapping FunctionImportName="SPSW_SaveVoucherDetail2" FunctionName="ApnaAccount_IKModel.Store.SPSW_SaveVoucherDetail2" />
+    <FunctionImportMapping FunctionImportName="SPSW_DeleteInvoiceGRN" FunctionName="ApnaAccount_IKModel.Store.SPSW_DeleteInvoiceGRN" />
+    <FunctionImportMapping FunctionImportName="SPSW_SaveInvoiceDetailGRN" FunctionName="ApnaAccount_IKModel.Store.SPSW_SaveInvoiceDetailGRN" />
+    <FunctionImportMapping FunctionImportName="SPSW_SaveInvoiceGRN" FunctionName="ApnaAccount_IKModel.Store.SPSW_SaveInvoiceGRN" />
+    <FunctionImportMapping FunctionImportName="SPSW_SaveTempVoucher" FunctionName="ApnaAccount_IKModel.Store.SPSW_SaveTempVoucher" />
+    <EntitySetMapping Name="AccountingLevels">
+      <EntityTypeMapping TypeName="ApnaAccount_IKModel.AccountingLevel">
+        <MappingFragment StoreEntitySet="AccountingLevel">
+          <ScalarProperty Name="Serial" ColumnName="Serial" />
+          <ScalarProperty Name="AccountLevel" ColumnName="AccountLevel" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="Accounts">
+      <EntityTypeMapping TypeName="ApnaAccount_IKModel.Account">
+        <MappingFragment StoreEntitySet="Accounts">
+          <ScalarProperty Name="SalesDiscount" ColumnName="SalesDiscount" />
+          <ScalarProperty Name="FaxNo" ColumnName="FaxNo" />
+          <ScalarProperty Name="UserId" ColumnName="UserId" />
+          <ScalarProperty Name="AccountId_Str" ColumnName="AccountId_Str" />
+          <ScalarProperty Name="IsReadOnly" ColumnName="IsReadOnly" />
+          <ScalarProperty Name="IsParty" ColumnName="IsParty" />
+          <ScalarProperty Name="CityId" ColumnName="CityId" />
+          <ScalarProperty Name="SalesTaxNo" ColumnName="SalesTaxNo" />
+          <ScalarProperty Name="ContactPerson" ColumnName="ContactPerson" />
+          <ScalarProperty Name="PhoneNo" ColumnName="PhoneNo" />
+          <ScalarProperty Name="Address" ColumnName="Address" />
+          <ScalarProperty Name="Nature" ColumnName="Nature" />
+          <ScalarProperty Name="LevelKey" ColumnName="LevelKey" />
+          <ScalarProperty Name="SNo" ColumnName="SNo" />
+          <ScalarProperty Name="ParentId" ColumnName="ParentId" />
+          <ScalarProperty Name="AccType" ColumnName="AccType" />
+          <ScalarProperty Name="Title" ColumnName="Title" />
+          <ScalarProperty Name="AccountId" ColumnName="AccountId" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="Accounts1">
+      <EntityTypeMapping TypeName="ApnaAccount_IKModel.Accounts1">
+        <MappingFragment StoreEntitySet="Accounts1">
+          <ScalarProperty Name="SaleDiscount" ColumnName="SaleDiscount" />
+          <ScalarProperty Name="Remarks" ColumnName="Remarks" />
+          <ScalarProperty Name="isCopied" ColumnName="isCopied" />
+          <ScalarProperty Name="NewCode" ColumnName="NewCode" />
+          <ScalarProperty Name="BitCol3" ColumnName="BitCol3" />
+          <ScalarProperty Name="BitCol2" ColumnName="BitCol2" />
+          <ScalarProperty Name="BitCol1" ColumnName="BitCol1" />
+          <ScalarProperty Name="DATCol3" ColumnName="DATCol3" />
+          <ScalarProperty Name="DATCol2" ColumnName="DATCol2" />
+          <ScalarProperty Name="DATCol1" ColumnName="DATCol1" />
+          <ScalarProperty Name="IntCol3" ColumnName="IntCol3" />
+          <ScalarProperty Name="IntCol2" ColumnName="IntCol2" />
+          <ScalarProperty Name="IntCol1" ColumnName="IntCol1" />
+          <ScalarProperty Name="StrCol3" ColumnName="StrCol3" />
+          <ScalarProperty Name="StrCol2" ColumnName="StrCol2" />
+          <ScalarProperty Name="StrCol1" ColumnName="StrCol1" />
+          <ScalarProperty Name="NumCol3" ColumnName="NumCol3" />
+          <ScalarProperty Name="NumCol2" ColumnName="NumCol2" />
+          <ScalarProperty Name="NumCol1" ColumnName="NumCol1" />
+          <ScalarProperty Name="WebSite" ColumnName="WebSite" />
+          <ScalarProperty Name="AccountantName" ColumnName="AccountantName" />
+          <ScalarProperty Name="MillAddress" ColumnName="MillAddress" />
+          <ScalarProperty Name="MillPh" ColumnName="MillPh" />
+          <ScalarProperty Name="HeadOfficeAddress" ColumnName="HeadOfficeAddress" />
+          <ScalarProperty Name="HeadOfficePh" ColumnName="HeadOfficePh" />
+          <ScalarProperty Name="OwnerPh" ColumnName="OwnerPh" />
+          <ScalarProperty Name="OwnerName" ColumnName="OwnerName" />
+          <ScalarProperty Name="EmailID" ColumnName="EmailID" />
+          <ScalarProperty Name="NTN" ColumnName="NTN" />
+          <ScalarProperty Name="StationID" ColumnName="StationID" />
+          <ScalarProperty Name="OCredit" ColumnName="OCredit" />
+          <ScalarProperty Name="ODebit" ColumnName="ODebit" />
+          <ScalarProperty Name="IsReadOnly" ColumnName="IsReadOnly" />
+          <ScalarProperty Name="SalesTaxNo" ColumnName="SalesTaxNo" />
+          <ScalarProperty Name="FaxNo" ColumnName="FaxNo" />
+          <ScalarProperty Name="PhoneNO" ColumnName="PhoneNO" />
+          <ScalarProperty Name="ContactPerson" ColumnName="ContactPerson" />
+          <ScalarProperty Name="Address" ColumnName="Address" />
+          <ScalarProperty Name="IsParty" ColumnName="IsParty" />
+          <ScalarProperty Name="Type" ColumnName="Type" />
+          <ScalarProperty Name="Nature" ColumnName="Nature" />
+          <ScalarProperty Name="Title" ColumnName="Title" />
+          <ScalarProperty Name="ALevel" ColumnName="ALevel" />
+          <ScalarProperty Name="SNo" ColumnName="SNo" />
+          <ScalarProperty Name="ParentID" ColumnName="ParentID" />
+          <ScalarProperty Name="AccountID" ColumnName="AccountID" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="AccountsOpenings">
+      <EntityTypeMapping TypeName="ApnaAccount_IKModel.AccountsOpening">
+        <MappingFragment StoreEntitySet="AccountsOpening">
+          <ScalarProperty Name="OCredit" ColumnName="OCredit" />
+          <ScalarProperty Name="ODebit" ColumnName="ODebit" />
+          <ScalarProperty Name="AccountId" ColumnName="AccountId" />
+          <ScalarProperty Name="Serial" ColumnName="Serial" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="Bardanas">
+      <EntityTypeMapping TypeName="ApnaAccount_IKModel.Bardana">
+        <MappingFragment StoreEntitySet="Bardana">
+          <ScalarProperty Name="GateNo" ColumnName="GateNo" />
+          <ScalarProperty Name="Remarks" ColumnName="Remarks" />
+          <ScalarProperty Name="QtyCr" ColumnName="QtyCr" />
+          <ScalarProperty Name="QtyDr" ColumnName="QtyDr" />
+          <ScalarProperty Name="BTypeID" ColumnName="BTypeID" />
+          <ScalarProperty Name="AccountID" ColumnName="AccountID" />
+          <ScalarProperty Name="BDate" ColumnName="BDate" />
+          <ScalarProperty Name="BardanaID" ColumnName="BardanaID" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="BardanaTypes">
+      <EntityTypeMapping TypeName="ApnaAccount_IKModel.BardanaType">
+        <MappingFragment StoreEntitySet="BardanaTypes">
+          <ScalarProperty Name="Deduction" ColumnName="Deduction" />
+          <ScalarProperty Name="Remarks" ColumnName="Remarks" />
+          <ScalarProperty Name="OpenQty" ColumnName="OpenQty" />
+          <ScalarProperty Name="OpenRate" ColumnName="OpenRate" />
+          <ScalarProperty Name="Title" ColumnName="Title" />
+          <ScalarProperty Name="BTypeID" ColumnName="BTypeID" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="Cities">
+      <EntityTypeMapping TypeName="ApnaAccount_IKModel.City">
+        <MappingFragment StoreEntitySet="Cities">
+          <ScalarProperty Name="CityName" ColumnName="CityName" />
+          <ScalarProperty Name="CityId" ColumnName="CityId" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="Contacts">
+      <EntityTypeMapping TypeName="ApnaAccount_IKModel.Contact">
+        <MappingFragment StoreEntitySet="Contact">
+          <ScalarProperty Name="Id" ColumnName="Id" />
+          <ScalarProperty Name="Mur" ColumnName="Mur" />
+          <ScalarProperty Name="ContactPersonCell" ColumnName="ContactPersonCell" />
+          <ScalarProperty Name="ContactPerson" ColumnName="ContactPerson" />
+          <ScalarProperty Name="URL" ColumnName="URL" />
+          <ScalarProperty Name="Email" ColumnName="Email" />
+          <ScalarProperty Name="STN" ColumnName="STN" />
+          <ScalarProperty Name="NTN" ColumnName="NTN" />
+          <ScalarProperty Name="City" ColumnName="City" />
+          <ScalarProperty Name="Country" ColumnName="Country" />
+          <ScalarProperty Name="Cell" ColumnName="Cell" />
+          <ScalarProperty Name="Phone" ColumnName="Phone" />
+          <ScalarProperty Name="Address" ColumnName="Address" />
+          <ScalarProperty Name="Name" ColumnName="Name" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="Contracts">
+      <EntityTypeMapping TypeName="ApnaAccount_IKModel.Contract">
+        <MappingFragment StoreEntitySet="Contracts">
+          <ScalarProperty Name="BitCol3" ColumnName="BitCol3" />
+          <ScalarProperty Name="BitCol2" ColumnName="BitCol2" />
+          <ScalarProperty Name="BitCol1" ColumnName="BitCol1" />
+          <ScalarProperty Name="DATCol3" ColumnName="DATCol3" />
+          <ScalarProperty Name="DATCol2" ColumnName="DATCol2" />
+          <ScalarProperty Name="DATCol1" ColumnName="DATCol1" />
+          <ScalarProperty Name="IntCol3" ColumnName="IntCol3" />
+          <ScalarProperty Name="IntCol2" ColumnName="IntCol2" />
+          <ScalarProperty Name="IntCol1" ColumnName="IntCol1" />
+          <ScalarProperty Name="StrCol3" ColumnName="StrCol3" />
+          <ScalarProperty Name="StrCol2" ColumnName="StrCol2" />
+          <ScalarProperty Name="StrCol1" ColumnName="StrCol1" />
+          <ScalarProperty Name="NumCol3" ColumnName="NumCol3" />
+          <ScalarProperty Name="NumCol2" ColumnName="NumCol2" />
+          <ScalarProperty Name="NumCol1" ColumnName="NumCol1" />
+          <ScalarProperty Name="BMode" ColumnName="BMode" />
+          <ScalarProperty Name="BalQty" ColumnName="BalQty" />
+          <ScalarProperty Name="Remarks" ColumnName="Remarks" />
+          <ScalarProperty Name="EDAte" ColumnName="EDAte" />
+          <ScalarProperty Name="Rate" ColumnName="Rate" />
+          <ScalarProperty Name="BRate" ColumnName="BRate" />
+          <ScalarProperty Name="Qty" ColumnName="Qty" />
+          <ScalarProperty Name="Mode" ColumnName="Mode" />
+          <ScalarProperty Name="cType" ColumnName="cType" />
+          <ScalarProperty Name="ProductID" ColumnName="ProductID" />
+          <ScalarProperty Name="AccountID" ColumnName="AccountID" />
+          <ScalarProperty Name="BrockerID" ColumnName="BrockerID" />
+          <ScalarProperty Name="CDate" ColumnName="CDate" />
+          <ScalarProperty Name="ContractID" ColumnName="ContractID" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="ContractsModeCalculations">
+      <EntityTypeMapping TypeName="ApnaAccount_IKModel.ContractsModeCalculation">
+        <MappingFragment StoreEntitySet="ContractsModeCalculation">
+          <ScalarProperty Name="ArrivalType" ColumnName="ArrivalType" />
+          <ScalarProperty Name="calcfactor" ColumnName="calcfactor" />
+          <ScalarProperty Name="Remarks" ColumnName="Remarks" />
+          <ScalarProperty Name="Calc_Mode" ColumnName="Calc_Mode" />
+          <ScalarProperty Name="Qty" ColumnName="Qty" />
+          <ScalarProperty Name="Mode_Title" ColumnName="Mode_Title" />
+          <ScalarProperty Name="Mode_ID" ColumnName="Mode_ID" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="ControllAccounts">
+      <EntityTypeMapping TypeName="ApnaAccount_IKModel.ControllAccount">
+        <MappingFragment StoreEntitySet="ControllAccounts">
+          <ScalarProperty Name="Id" ColumnName="Id" />
+          <ScalarProperty Name="SaleCtrlTitle" ColumnName="SaleCtrlTitle" />
+          <ScalarProperty Name="PurchaseCtrlTitle" ColumnName="PurchaseCtrlTitle" />
+          <ScalarProperty Name="BankCtrlTitle" ColumnName="BankCtrlTitle" />
+          <ScalarProperty Name="CashCtrlTitleHO" ColumnName="CashCtrlTitleHO" />
+          <ScalarProperty Name="CashCtrlTitleFO" ColumnName="CashCtrlTitleFO" />
+          <ScalarProperty Name="SaleCtrl" ColumnName="SaleCtrl" />
+          <ScalarProperty Name="PurchaseCtrl" ColumnName="PurchaseCtrl" />
+          <ScalarProperty Name="BankCtrl" ColumnName="BankCtrl" />
+          <ScalarProperty Name="CashCtrlHO" ColumnName="CashCtrlHO" />
+          <ScalarProperty Name="CashCtrlFO" ColumnName="CashCtrlFO" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="Employs">
+      <EntityTypeMapping TypeName="ApnaAccount_IKModel.Employ">
+        <MappingFragment StoreEntitySet="Employ">
+          <ScalarProperty Name="HomeMobNo" ColumnName="HomeMobNo" />
+          <ScalarProperty Name="MobNo" ColumnName="MobNo" />
+          <ScalarProperty Name="JDate" ColumnName="JDate" />
+          <ScalarProperty Name="IType" ColumnName="IType" />
+          <ScalarProperty Name="Remarks" ColumnName="Remarks" />
+          <ScalarProperty Name="Designation" ColumnName="Designation" />
+          <ScalarProperty Name="IDcard" ColumnName="IDcard" />
+          <ScalarProperty Name="So" ColumnName="So" />
+          <ScalarProperty Name="Title" ColumnName="Title" />
+          <ScalarProperty Name="CompID" ColumnName="CompID" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="EmployGatepasses">
+      <EntityTypeMapping TypeName="ApnaAccount_IKModel.EmployGatepass">
+        <MappingFragment StoreEntitySet="EmployGatepass">
+          <ScalarProperty Name="EmployeID" ColumnName="EmployeID" />
+          <ScalarProperty Name="TotalTime" ColumnName="TotalTime" />
+          <ScalarProperty Name="DateIN" ColumnName="DateIN" />
+          <ScalarProperty Name="TimeIN" ColumnName="TimeIN" />
+          <ScalarProperty Name="Dateout" ColumnName="Dateout" />
+          <ScalarProperty Name="Timeout" ColumnName="Timeout" />
+          <ScalarProperty Name="JDate" ColumnName="JDate" />
+          <ScalarProperty Name="IType" ColumnName="IType" />
+          <ScalarProperty Name="Remarks" ColumnName="Remarks" />
+          <ScalarProperty Name="Purpose" ColumnName="Purpose" />
+          <ScalarProperty Name="Title" ColumnName="Title" />
+          <ScalarProperty Name="CompID" ColumnName="CompID" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="Farms">
+      <EntityTypeMapping TypeName="ApnaAccount_IKModel.Farm">
+        <MappingFragment StoreEntitySet="Farms">
+          <ScalarProperty Name="AccountID" ColumnName="AccountID" />
+          <ScalarProperty Name="Title" ColumnName="Title" />
+          <ScalarProperty Name="FarmID" ColumnName="FarmID" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="Gates">
+      <EntityTypeMapping TypeName="ApnaAccount_IKModel.Gate">
+        <MappingFragment StoreEntitySet="Gate">
+          <ScalarProperty Name="Weight2" ColumnName="Weight2" />
+          <ScalarProperty Name="Weight1" ColumnName="Weight1" />
+          <ScalarProperty Name="DriverCnic" ColumnName="DriverCnic" />
+          <ScalarProperty Name="Driver" ColumnName="Driver" />
+          <ScalarProperty Name="Transportation" ColumnName="Transportation" />
+          <ScalarProperty Name="MSrNo" ColumnName="MSrNo" />
+          <ScalarProperty Name="ArrNo" ColumnName="ArrNo" />
+          <ScalarProperty Name="DO" ColumnName="DO" />
+          <ScalarProperty Name="GateNoo" ColumnName="GateNoo" />
+          <ScalarProperty Name="KatlaNo" ColumnName="KatlaNo" />
+          <ScalarProperty Name="InActive" ColumnName="InActive" />
+          <ScalarProperty Name="UserName" ColumnName="UserName" />
+          <ScalarProperty Name="CID" ColumnName="CID" />
+          <ScalarProperty Name="Camera" ColumnName="Camera" />
+          <ScalarProperty Name="GateNo2" ColumnName="GateNo2" />
+          <ScalarProperty Name="ContractID" ColumnName="ContractID" />
+          <ScalarProperty Name="Sno" ColumnName="Sno" />
+          <ScalarProperty Name="BarCode1" ColumnName="BarCode1" />
+          <ScalarProperty Name="BarCode" ColumnName="BarCode" />
+          <ScalarProperty Name="IType2" ColumnName="IType2" />
+          <ScalarProperty Name="BitCol3" ColumnName="BitCol3" />
+          <ScalarProperty Name="BitCol2" ColumnName="BitCol2" />
+          <ScalarProperty Name="BitCol1" ColumnName="BitCol1" />
+          <ScalarProperty Name="DATCol3" ColumnName="DATCol3" />
+          <ScalarProperty Name="DATCol2" ColumnName="DATCol2" />
+          <ScalarProperty Name="DATCol1" ColumnName="DATCol1" />
+          <ScalarProperty Name="IntCol3" ColumnName="IntCol3" />
+          <ScalarProperty Name="IntCol2" ColumnName="IntCol2" />
+          <ScalarProperty Name="IntCol1" ColumnName="IntCol1" />
+          <ScalarProperty Name="StrCol3" ColumnName="StrCol3" />
+          <ScalarProperty Name="StrCol2" ColumnName="StrCol2" />
+          <ScalarProperty Name="StrCol1" ColumnName="StrCol1" />
+          <ScalarProperty Name="NumCol3" ColumnName="NumCol3" />
+          <ScalarProperty Name="NumCol2" ColumnName="NumCol2" />
+          <ScalarProperty Name="NumCol1" ColumnName="NumCol1" />
+          <ScalarProperty Name="EType" ColumnName="EType" />
+          <ScalarProperty Name="ExitTime" ColumnName="ExitTime" />
+          <ScalarProperty Name="ExitDate" ColumnName="ExitDate" />
+          <ScalarProperty Name="BtypeId" ColumnName="BtypeId" />
+          <ScalarProperty Name="Itype" ColumnName="Itype" />
+          <ScalarProperty Name="ArrivalID" ColumnName="ArrivalID" />
+          <ScalarProperty Name="BagNature" ColumnName="BagNature" />
+          <ScalarProperty Name="BagQty" ColumnName="BagQty" />
+          <ScalarProperty Name="VehReference" ColumnName="VehReference" />
+          <ScalarProperty Name="Transport" ColumnName="Transport" />
+          <ScalarProperty Name="ProductID" ColumnName="ProductID" />
+          <ScalarProperty Name="Through" ColumnName="Through" />
+          <ScalarProperty Name="AccountID" ColumnName="AccountID" />
+          <ScalarProperty Name="BuiltyNo" ColumnName="BuiltyNo" />
+          <ScalarProperty Name="Gtime" ColumnName="Gtime" />
+          <ScalarProperty Name="Gdate" ColumnName="Gdate" />
+          <ScalarProperty Name="GateNo" ColumnName="GateNo" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="GRN1">
+      <EntityTypeMapping TypeName="ApnaAccount_IKModel.GRN1">
+        <MappingFragment StoreEntitySet="GRN1">
+          <ScalarProperty Name="MillType" ColumnName="MillType" />
+          <ScalarProperty Name="RateCalc" ColumnName="RateCalc" />
+          <ScalarProperty Name="MarketComAmount" ColumnName="MarketComAmount" />
+          <ScalarProperty Name="MarketComAccount" ColumnName="MarketComAccount" />
+          <ScalarProperty Name="ActualBagQty" ColumnName="ActualBagQty" />
+          <ScalarProperty Name="BitCol30" ColumnName="BitCol30" />
+          <ScalarProperty Name="BitCol2" ColumnName="BitCol2" />
+          <ScalarProperty Name="BitCol1" ColumnName="BitCol1" />
+          <ScalarProperty Name="DATCol3" ColumnName="DATCol3" />
+          <ScalarProperty Name="DATCol2" ColumnName="DATCol2" />
+          <ScalarProperty Name="DATCol1" ColumnName="DATCol1" />
+          <ScalarProperty Name="IntCol3" ColumnName="IntCol3" />
+          <ScalarProperty Name="IntCol2" ColumnName="IntCol2" />
+          <ScalarProperty Name="IntCol1" ColumnName="IntCol1" />
+          <ScalarProperty Name="StrCol3" ColumnName="StrCol3" />
+          <ScalarProperty Name="StrCol2" ColumnName="StrCol2" />
+          <ScalarProperty Name="StrCol1" ColumnName="StrCol1" />
+          <ScalarProperty Name="NumCol3" ColumnName="NumCol3" />
+          <ScalarProperty Name="NumCol2" ColumnName="NumCol2" />
+          <ScalarProperty Name="NumCol1" ColumnName="NumCol1" />
+          <ScalarProperty Name="BrokeryAmount" ColumnName="BrokeryAmount" />
+          <ScalarProperty Name="BagAmount" ColumnName="BagAmount" />
+          <ScalarProperty Name="BagRate" ColumnName="BagRate" />
+          <ScalarProperty Name="Freight" ColumnName="Freight" />
+          <ScalarProperty Name="ArrivalID" ColumnName="ArrivalID" />
+          <ScalarProperty Name="ArrivalType" ColumnName="ArrivalType" />
+          <ScalarProperty Name="CalcFactor" ColumnName="CalcFactor" />
+          <ScalarProperty Name="BrokeryMode" ColumnName="BrokeryMode" />
+          <ScalarProperty Name="Brate" ColumnName="Brate" />
+          <ScalarProperty Name="BrockerageAccount" ColumnName="BrockerageAccount" />
+          <ScalarProperty Name="BrockerID" ColumnName="BrockerID" />
+          <ScalarProperty Name="ContractID" ColumnName="ContractID" />
+          <ScalarProperty Name="StoreID" ColumnName="StoreID" />
+          <ScalarProperty Name="BagQty0" ColumnName="BagQty0" />
+          <ScalarProperty Name="BagType" ColumnName="BagType" />
+          <ScalarProperty Name="IType" ColumnName="IType" />
+          <ScalarProperty Name="Sno" ColumnName="Sno" />
+          <ScalarProperty Name="NetTotal" ColumnName="NetTotal" />
+          <ScalarProperty Name="SaleTaxAmt" ColumnName="SaleTaxAmt" />
+          <ScalarProperty Name="Discount" ColumnName="Discount" />
+          <ScalarProperty Name="InvTotal" ColumnName="InvTotal" />
+          <ScalarProperty Name="PurAccount" ColumnName="PurAccount" />
+          <ScalarProperty Name="AccountId" ColumnName="AccountId" />
+          <ScalarProperty Name="PartyBillDate" ColumnName="PartyBillDate" />
+          <ScalarProperty Name="PartyBillNO" ColumnName="PartyBillNO" />
+          <ScalarProperty Name="Idate" ColumnName="Idate" />
+          <ScalarProperty Name="InvNo" ColumnName="InvNo" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="GRN2">
+      <EntityTypeMapping TypeName="ApnaAccount_IKModel.GRN2">
+        <MappingFragment StoreEntitySet="GRN2">
+          <ScalarProperty Name="BitCol3" ColumnName="BitCol3" />
+          <ScalarProperty Name="BitCol2" ColumnName="BitCol2" />
+          <ScalarProperty Name="BitCol1" ColumnName="BitCol1" />
+          <ScalarProperty Name="DATCol3" ColumnName="DATCol3" />
+          <ScalarProperty Name="DATCol2" ColumnName="DATCol2" />
+          <ScalarProperty Name="DATCol1" ColumnName="DATCol1" />
+          <ScalarProperty Name="IntCol3" ColumnName="IntCol3" />
+          <ScalarProperty Name="IntCol2" ColumnName="IntCol2" />
+          <ScalarProperty Name="IntCol1" ColumnName="IntCol1" />
+          <ScalarProperty Name="StrCol3" ColumnName="StrCol3" />
+          <ScalarProperty Name="StrCol2" ColumnName="StrCol2" />
+          <ScalarProperty Name="StrCol1" ColumnName="StrCol1" />
+          <ScalarProperty Name="NumCol3" ColumnName="NumCol3" />
+          <ScalarProperty Name="NumCol2" ColumnName="NumCol2" />
+          <ScalarProperty Name="NumCol1" ColumnName="NumCol1" />
+          <ScalarProperty Name="Amount" ColumnName="Amount" />
+          <ScalarProperty Name="Rate" ColumnName="Rate" />
+          <ScalarProperty Name="WtCr" ColumnName="WtCr" />
+          <ScalarProperty Name="WtDr" ColumnName="WtDr" />
+          <ScalarProperty Name="QtyCr" ColumnName="QtyCr" />
+          <ScalarProperty Name="QtyDr" ColumnName="QtyDr" />
+          <ScalarProperty Name="BTypeID" ColumnName="BTypeID" />
+          <ScalarProperty Name="VehNo" ColumnName="VehNo" />
+          <ScalarProperty Name="GateNo" ColumnName="GateNo" />
+          <ScalarProperty Name="ProductID" ColumnName="ProductID" />
+          <ScalarProperty Name="InvNo" ColumnName="InvNo" />
+          <ScalarProperty Name="Serial" ColumnName="Serial" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="GstInvoice1">
+      <EntityTypeMapping TypeName="ApnaAccount_IKModel.GstInvoice1">
+        <MappingFragment StoreEntitySet="GstInvoice1">
+          <ScalarProperty Name="BitCol3" ColumnName="BitCol3" />
+          <ScalarProperty Name="BitCol2" ColumnName="BitCol2" />
+          <ScalarProperty Name="BitCol1" ColumnName="BitCol1" />
+          <ScalarProperty Name="DATCol3" ColumnName="DATCol3" />
+          <ScalarProperty Name="DATCol2" ColumnName="DATCol2" />
+          <ScalarProperty Name="DATCol1" ColumnName="DATCol1" />
+          <ScalarProperty Name="IntCol3" ColumnName="IntCol3" />
+          <ScalarProperty Name="IntCol2" ColumnName="IntCol2" />
+          <ScalarProperty Name="IntCol1" ColumnName="IntCol1" />
+          <ScalarProperty Name="StrCol3" ColumnName="StrCol3" />
+          <ScalarProperty Name="StrCol2" ColumnName="StrCol2" />
+          <ScalarProperty Name="StrCol1" ColumnName="StrCol1" />
+          <ScalarProperty Name="NumCol3" ColumnName="NumCol3" />
+          <ScalarProperty Name="NumCol2" ColumnName="NumCol2" />
+          <ScalarProperty Name="NumCol1" ColumnName="NumCol1" />
+          <ScalarProperty Name="GateNo" ColumnName="GateNo" />
+          <ScalarProperty Name="ContractID" ColumnName="ContractID" />
+          <ScalarProperty Name="StoreID" ColumnName="StoreID" />
+          <ScalarProperty Name="IType" ColumnName="IType" />
+          <ScalarProperty Name="Sno" ColumnName="Sno" />
+          <ScalarProperty Name="Total_Net" ColumnName="Total_Net" />
+          <ScalarProperty Name="Total_GSt" ColumnName="Total_GSt" />
+          <ScalarProperty Name="Total_Dis" ColumnName="Total_Dis" />
+          <ScalarProperty Name="Total_Gross" ColumnName="Total_Gross" />
+          <ScalarProperty Name="Total_Kgs" ColumnName="Total_Kgs" />
+          <ScalarProperty Name="Total_Qty" ColumnName="Total_Qty" />
+          <ScalarProperty Name="BRate" ColumnName="BRate" />
+          <ScalarProperty Name="BrockerageAccount" ColumnName="BrockerageAccount" />
+          <ScalarProperty Name="BrockerID" ColumnName="BrockerID" />
+          <ScalarProperty Name="SaleAccount" ColumnName="SaleAccount" />
+          <ScalarProperty Name="AccountId" ColumnName="AccountId" />
+          <ScalarProperty Name="YourBillDate" ColumnName="YourBillDate" />
+          <ScalarProperty Name="YourBillNo" ColumnName="YourBillNo" />
+          <ScalarProperty Name="Idate" ColumnName="Idate" />
+          <ScalarProperty Name="InvNo" ColumnName="InvNo" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="GuestGatePasses">
+      <EntityTypeMapping TypeName="ApnaAccount_IKModel.GuestGatePass">
+        <MappingFragment StoreEntitySet="GuestGatePass">
+          <ScalarProperty Name="TimeOut" ColumnName="TimeOut" />
+          <ScalarProperty Name="TimeIn" ColumnName="TimeIn" />
+          <ScalarProperty Name="HomeMobNo" ColumnName="HomeMobNo" />
+          <ScalarProperty Name="MobNo" ColumnName="MobNo" />
+          <ScalarProperty Name="JDate" ColumnName="JDate" />
+          <ScalarProperty Name="IType" ColumnName="IType" />
+          <ScalarProperty Name="Remarks" ColumnName="Remarks" />
+          <ScalarProperty Name="Designation" ColumnName="Designation" />
+          <ScalarProperty Name="IDcard" ColumnName="IDcard" />
+          <ScalarProperty Name="So" ColumnName="So" />
+          <ScalarProperty Name="Title" ColumnName="Title" />
+          <ScalarProperty Name="CompID" ColumnName="CompID" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="InOutWords">
+      <EntityTypeMapping TypeName="ApnaAccount_IKModel.InOutWord">
+        <MappingFragment StoreEntitySet="InOutWord">
+          <ScalarProperty Name="PartyID" ColumnName="PartyID" />
+          <ScalarProperty Name="Return" ColumnName="Return" />
+          <ScalarProperty Name="OutID" ColumnName="OutID" />
+          <ScalarProperty Name="Timeout" ColumnName="Timeout" />
+          <ScalarProperty Name="DateOut" ColumnName="DateOut" />
+          <ScalarProperty Name="IType" ColumnName="IType" />
+          <ScalarProperty Name="Remarks" ColumnName="Remarks" />
+          <ScalarProperty Name="Purpose" ColumnName="Purpose" />
+          <ScalarProperty Name="VchType" ColumnName="VchType" />
+          <ScalarProperty Name="Product" ColumnName="Product" />
+          <ScalarProperty Name="Title" ColumnName="Title" />
+          <ScalarProperty Name="CompID" ColumnName="CompID" />
+          <ScalarProperty Name="Serial" ColumnName="Serial" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="InvoiceDetailDelivaryChallans">
+      <EntityTypeMapping TypeName="ApnaAccount_IKModel.InvoiceDetailDelivaryChallan">
+        <MappingFragment StoreEntitySet="InvoiceDetailDelivaryChallan">
+          <ScalarProperty Name="Quantity" ColumnName="Quantity" />
+          <ScalarProperty Name="Packing" ColumnName="Packing" />
+          <ScalarProperty Name="ItemName" ColumnName="ItemName" />
+          <ScalarProperty Name="ItemId" ColumnName="ItemId" />
+          <ScalarProperty Name="Itype" ColumnName="Itype" />
+          <ScalarProperty Name="Idate" ColumnName="Idate" />
+          <ScalarProperty Name="InvId" ColumnName="InvId" />
+          <ScalarProperty Name="InvoId" ColumnName="InvoId" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="PartiesGatePasses">
+      <EntityTypeMapping TypeName="ApnaAccount_IKModel.PartiesGatePass">
+        <MappingFragment StoreEntitySet="PartiesGatePass">
+          <ScalarProperty Name="HomeMobNo" ColumnName="HomeMobNo" />
+          <ScalarProperty Name="MobNo" ColumnName="MobNo" />
+          <ScalarProperty Name="JDate" ColumnName="JDate" />
+          <ScalarProperty Name="IType" ColumnName="IType" />
+          <ScalarProperty Name="Remarks" ColumnName="Remarks" />
+          <ScalarProperty Name="Designation" ColumnName="Designation" />
+          <ScalarProperty Name="IDcard" ColumnName="IDcard" />
+          <ScalarProperty Name="So" ColumnName="So" />
+          <ScalarProperty Name="Title" ColumnName="Title" />
+          <ScalarProperty Name="CompID" ColumnName="CompID" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="Plants">
+      <EntityTypeMapping TypeName="ApnaAccount_IKModel.Plant">
+        <MappingFragment StoreEntitySet="Plant">
+          <ScalarProperty Name="Remarks" ColumnName="Remarks" />
+          <ScalarProperty Name="Title" ColumnName="Title" />
+          <ScalarProperty Name="PlantID" ColumnName="PlantID" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="Process1">
+      <EntityTypeMapping TypeName="ApnaAccount_IKModel.Process1">
+        <MappingFragment StoreEntitySet="Process1">
+          <ScalarProperty Name="BitCol3" ColumnName="BitCol3" />
+          <ScalarProperty Name="BitCol2" ColumnName="BitCol2" />
+          <ScalarProperty Name="BitCol1" ColumnName="BitCol1" />
+          <ScalarProperty Name="DATCol3" ColumnName="DATCol3" />
+          <ScalarProperty Name="DATCol2" ColumnName="DATCol2" />
+          <ScalarProperty Name="DATCol1" ColumnName="DATCol1" />
+          <ScalarProperty Name="IntCol3" ColumnName="IntCol3" />
+          <ScalarProperty Name="IntCol2" ColumnName="IntCol2" />
+          <ScalarProperty Name="IntCol1" ColumnName="IntCol1" />
+          <ScalarProperty Name="StrCol3" ColumnName="StrCol3" />
+          <ScalarProperty Name="StrCol2" ColumnName="StrCol2" />
+          <ScalarProperty Name="StrCol1" ColumnName="StrCol1" />
+          <ScalarProperty Name="NumCol3" ColumnName="NumCol3" />
+          <ScalarProperty Name="NumCol2" ColumnName="NumCol2" />
+          <ScalarProperty Name="NumCol1" ColumnName="NumCol1" />
+          <ScalarProperty Name="Weight2" ColumnName="Weight2" />
+          <ScalarProperty Name="Weight1" ColumnName="Weight1" />
+          <ScalarProperty Name="ReceiveQty" ColumnName="ReceiveQty" />
+          <ScalarProperty Name="IssueNo" ColumnName="IssueNo" />
+          <ScalarProperty Name="PlantID" ColumnName="PlantID" />
+          <ScalarProperty Name="IType" ColumnName="IType" />
+          <ScalarProperty Name="Sno" ColumnName="Sno" />
+          <ScalarProperty Name="InvTotal" ColumnName="InvTotal" />
+          <ScalarProperty Name="YourBillDate" ColumnName="YourBillDate" />
+          <ScalarProperty Name="YourBillNo" ColumnName="YourBillNo" />
+          <ScalarProperty Name="Idate" ColumnName="Idate" />
+          <ScalarProperty Name="InvNo" ColumnName="InvNo" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="Process4">
+      <EntityTypeMapping TypeName="ApnaAccount_IKModel.Process4">
+        <MappingFragment StoreEntitySet="Process4">
+          <ScalarProperty Name="BitCol3" ColumnName="BitCol3" />
+          <ScalarProperty Name="BitCol2" ColumnName="BitCol2" />
+          <ScalarProperty Name="BitCol1" ColumnName="BitCol1" />
+          <ScalarProperty Name="DATCol3" ColumnName="DATCol3" />
+          <ScalarProperty Name="DATCol2" ColumnName="DATCol2" />
+          <ScalarProperty Name="DATCol1" ColumnName="DATCol1" />
+          <ScalarProperty Name="IntCol3" ColumnName="IntCol3" />
+          <ScalarProperty Name="IntCol2" ColumnName="IntCol2" />
+          <ScalarProperty Name="IntCol1" ColumnName="IntCol1" />
+          <ScalarProperty Name="StrCol3" ColumnName="StrCol3" />
+          <ScalarProperty Name="StrCol2" ColumnName="StrCol2" />
+          <ScalarProperty Name="StrCol1" ColumnName="StrCol1" />
+          <ScalarProperty Name="NumCol3" ColumnName="NumCol3" />
+          <ScalarProperty Name="NumCol2" ColumnName="NumCol2" />
+          <ScalarProperty Name="NumCol1" ColumnName="NumCol1" />
+          <ScalarProperty Name="Weight2" ColumnName="Weight2" />
+          <ScalarProperty Name="Weight1" ColumnName="Weight1" />
+          <ScalarProperty Name="ReceiveQty" ColumnName="ReceiveQty" />
+          <ScalarProperty Name="IssueNo" ColumnName="IssueNo" />
+          <ScalarProperty Name="PlantID" ColumnName="PlantID" />
+          <ScalarProperty Name="IType" ColumnName="IType" />
+          <ScalarProperty Name="Sno" ColumnName="Sno" />
+          <ScalarProperty Name="InvTotal" ColumnName="InvTotal" />
+          <ScalarProperty Name="YourBillDate" ColumnName="YourBillDate" />
+          <ScalarProperty Name="YourBillNo" ColumnName="YourBillNo" />
+          <ScalarProperty Name="Idate" ColumnName="Idate" />
+          <ScalarProperty Name="InvNo" ColumnName="InvNo" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="Process5">
+      <EntityTypeMapping TypeName="ApnaAccount_IKModel.Process5">
+        <MappingFragment StoreEntitySet="Process5">
+          <ScalarProperty Name="BitCol3" ColumnName="BitCol3" />
+          <ScalarProperty Name="BitCol2" ColumnName="BitCol2" />
+          <ScalarProperty Name="BitCol1" ColumnName="BitCol1" />
+          <ScalarProperty Name="DATCol3" ColumnName="DATCol3" />
+          <ScalarProperty Name="DATCol2" ColumnName="DATCol2" />
+          <ScalarProperty Name="DATCol1" ColumnName="DATCol1" />
+          <ScalarProperty Name="IntCol3" ColumnName="IntCol3" />
+          <ScalarProperty Name="IntCol2" ColumnName="IntCol2" />
+          <ScalarProperty Name="IntCol1" ColumnName="IntCol1" />
+          <ScalarProperty Name="StrCol3" ColumnName="StrCol3" />
+          <ScalarProperty Name="StrCol2" ColumnName="StrCol2" />
+          <ScalarProperty Name="StrCol1" ColumnName="StrCol1" />
+          <ScalarProperty Name="NumCol3" ColumnName="NumCol3" />
+          <ScalarProperty Name="NumCol2" ColumnName="NumCol2" />
+          <ScalarProperty Name="NumCol1" ColumnName="NumCol1" />
+          <ScalarProperty Name="WtCr" ColumnName="WtCr" />
+          <ScalarProperty Name="wtDr" ColumnName="wtDr" />
+          <ScalarProperty Name="QtyCr" ColumnName="QtyCr" />
+          <ScalarProperty Name="QtyDr" ColumnName="QtyDr" />
+          <ScalarProperty Name="StoreID" ColumnName="StoreID" />
+          <ScalarProperty Name="ProductID" ColumnName="ProductID" />
+          <ScalarProperty Name="ArrivalID" ColumnName="ArrivalID" />
+          <ScalarProperty Name="InvNo" ColumnName="InvNo" />
+          <ScalarProperty Name="Serial" ColumnName="Serial" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="ProductGatepasses">
+      <EntityTypeMapping TypeName="ApnaAccount_IKModel.ProductGatepass">
+        <MappingFragment StoreEntitySet="ProductGatepass">
+          <ScalarProperty Name="Title" ColumnName="Title" />
+          <ScalarProperty Name="compID" ColumnName="compID" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="ProductGroups">
+      <EntityTypeMapping TypeName="ApnaAccount_IKModel.ProductGroup">
+        <MappingFragment StoreEntitySet="ProductGroups">
+          <ScalarProperty Name="Title" ColumnName="Title" />
+          <ScalarProperty Name="PG_Id" ColumnName="PG_Id" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="Products">
+      <EntityTypeMapping TypeName="ApnaAccount_IKModel.Product">
+        <MappingFragment StoreEntitySet="Products">
+          <ScalarProperty Name="FastItem" ColumnName="FastItem" />
+          <ScalarProperty Name="RateCalc2" ColumnName="RateCalc2" />
+          <ScalarProperty Name="RateCalc1" ColumnName="RateCalc1" />
+          <ScalarProperty Name="Bardana" ColumnName="Bardana" />
+          <ScalarProperty Name="Ptype" ColumnName="Ptype" />
+          <ScalarProperty Name="LessBarDana" ColumnName="LessBarDana" />
+          <ScalarProperty Name="BagTypeTitle" ColumnName="BagTypeTitle" />
+          <ScalarProperty Name="BagTypeId" ColumnName="BagTypeId" />
+          <ScalarProperty Name="StWt" ColumnName="StWt" />
+          <ScalarProperty Name="isCopied" ColumnName="isCopied" />
+          <ScalarProperty Name="BitCol3" ColumnName="BitCol3" />
+          <ScalarProperty Name="BitCol2" ColumnName="BitCol2" />
+          <ScalarProperty Name="BitCol1" ColumnName="BitCol1" />
+          <ScalarProperty Name="DATCol3" ColumnName="DATCol3" />
+          <ScalarProperty Name="DATCol2" ColumnName="DATCol2" />
+          <ScalarProperty Name="DATCol1" ColumnName="DATCol1" />
+          <ScalarProperty Name="IntCol3" ColumnName="IntCol3" />
+          <ScalarProperty Name="IntCol2" ColumnName="IntCol2" />
+          <ScalarProperty Name="IntCol1" ColumnName="IntCol1" />
+          <ScalarProperty Name="StrCol3" ColumnName="StrCol3" />
+          <ScalarProperty Name="StrCol2" ColumnName="StrCol2" />
+          <ScalarProperty Name="StrCol1" ColumnName="StrCol1" />
+          <ScalarProperty Name="NumCol3" ColumnName="NumCol3" />
+          <ScalarProperty Name="NumCol2" ColumnName="NumCol2" />
+          <ScalarProperty Name="NumCol1" ColumnName="NumCol1" />
+          <ScalarProperty Name="GstRate" ColumnName="GstRate" />
+          <ScalarProperty Name="IsFixed" ColumnName="IsFixed" />
+          <ScalarProperty Name="PMW" ColumnName="PMW" />
+          <ScalarProperty Name="SMW" ColumnName="SMW" />
+          <ScalarProperty Name="ProductName" ColumnName="ProductName" />
+          <ScalarProperty Name="OpeningRate" ColumnName="OpeningRate" />
+          <ScalarProperty Name="OpeningWt" ColumnName="OpeningWt" />
+          <ScalarProperty Name="OpeningQty" ColumnName="OpeningQty" />
+          <ScalarProperty Name="StockInHand" ColumnName="StockInHand" />
+          <ScalarProperty Name="Remarks" ColumnName="Remarks" />
+          <ScalarProperty Name="ReorderLevel" ColumnName="ReorderLevel" />
+          <ScalarProperty Name="PurchasePrice" ColumnName="PurchasePrice" />
+          <ScalarProperty Name="SalePrice" ColumnName="SalePrice" />
+          <ScalarProperty Name="PT_ID" ColumnName="PT_ID" />
+          <ScalarProperty Name="ItemDetail" ColumnName="ItemDetail" />
+          <ScalarProperty Name="PG_ID" ColumnName="PG_ID" />
+          <ScalarProperty Name="ProductID" ColumnName="ProductID" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="ProductSubGroups">
+      <EntityTypeMapping TypeName="ApnaAccount_IKModel.ProductSubGroup">
+        <MappingFragment StoreEntitySet="ProductSubGroup">
+          <ScalarProperty Name="Title" ColumnName="Title" />
+          <ScalarProperty Name="PSG_Id" ColumnName="PSG_Id" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="ProductUnits">
+      <EntityTypeMapping TypeName="ApnaAccount_IKModel.ProductUnit">
+        <MappingFragment StoreEntitySet="ProductUnit">
+          <ScalarProperty Name="Title" ColumnName="Title" />
+          <ScalarProperty Name="PU_Id" ColumnName="PU_Id" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="Purchase1">
+      <EntityTypeMapping TypeName="ApnaAccount_IKModel.Purchase1">
+        <MappingFragment StoreEntitySet="Purchase1">
+          <ScalarProperty Name="PO_No" ColumnName="PO_No" />
+          <ScalarProperty Name="RateCalc" ColumnName="RateCalc" />
+          <ScalarProperty Name="MarketComAmount" ColumnName="MarketComAmount" />
+          <ScalarProperty Name="MarketComAccount" ColumnName="MarketComAccount" />
+          <ScalarProperty Name="ActualBagQty" ColumnName="ActualBagQty" />
+          <ScalarProperty Name="BitCol3" ColumnName="BitCol3" />
+          <ScalarProperty Name="BitCol2" ColumnName="BitCol2" />
+          <ScalarProperty Name="BitCol1" ColumnName="BitCol1" />
+          <ScalarProperty Name="DATCol3" ColumnName="DATCol3" />
+          <ScalarProperty Name="DATCol2" ColumnName="DATCol2" />
+          <ScalarProperty Name="DATCol1" ColumnName="DATCol1" />
+          <ScalarProperty Name="IntCol3" ColumnName="IntCol3" />
+          <ScalarProperty Name="IntCol2" ColumnName="IntCol2" />
+          <ScalarProperty Name="IntCol1" ColumnName="IntCol1" />
+          <ScalarProperty Name="StrCol3" ColumnName="StrCol3" />
+          <ScalarProperty Name="StrCol2" ColumnName="StrCol2" />
+          <ScalarProperty Name="StrCol1" ColumnName="StrCol1" />
+          <ScalarProperty Name="NumCol3" ColumnName="NumCol3" />
+          <ScalarProperty Name="NumCol2" ColumnName="NumCol2" />
+          <ScalarProperty Name="NumCol1" ColumnName="NumCol1" />
+          <ScalarProperty Name="BrokeryAmount" ColumnName="BrokeryAmount" />
+          <ScalarProperty Name="BagAmount" ColumnName="BagAmount" />
+          <ScalarProperty Name="BagRate" ColumnName="BagRate" />
+          <ScalarProperty Name="Freight" ColumnName="Freight" />
+          <ScalarProperty Name="ArrivalID" ColumnName="ArrivalID" />
+          <ScalarProperty Name="ArrivalType" ColumnName="ArrivalType" />
+          <ScalarProperty Name="CalcFactor" ColumnName="CalcFactor" />
+          <ScalarProperty Name="BrokeryMode" ColumnName="BrokeryMode" />
+          <ScalarProperty Name="Brate" ColumnName="Brate" />
+          <ScalarProperty Name="BrockerageAccount" ColumnName="BrockerageAccount" />
+          <ScalarProperty Name="BrockerID" ColumnName="BrockerID" />
+          <ScalarProperty Name="ContractID" ColumnName="ContractID" />
+          <ScalarProperty Name="StoreID" ColumnName="StoreID" />
+          <ScalarProperty Name="BagQty0" ColumnName="BagQty0" />
+          <ScalarProperty Name="BagType" ColumnName="BagType" />
+          <ScalarProperty Name="IType" ColumnName="IType" />
+          <ScalarProperty Name="Sno" ColumnName="Sno" />
+          <ScalarProperty Name="NetTotal" ColumnName="NetTotal" />
+          <ScalarProperty Name="SaleTaxAmt" ColumnName="SaleTaxAmt" />
+          <ScalarProperty Name="Discount" ColumnName="Discount" />
+          <ScalarProperty Name="InvTotal" ColumnName="InvTotal" />
+          <ScalarProperty Name="PurAccount" ColumnName="PurAccount" />
+          <ScalarProperty Name="AccountId" ColumnName="AccountId" />
+          <ScalarProperty Name="PartyBillDate" ColumnName="PartyBillDate" />
+          <ScalarProperty Name="PartyBillNO" ColumnName="PartyBillNO" />
+          <ScalarProperty Name="Idate" ColumnName="Idate" />
+          <ScalarProperty Name="InvNo" ColumnName="InvNo" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="Purchase2">
+      <EntityTypeMapping TypeName="ApnaAccount_IKModel.Purchase2">
+        <MappingFragment StoreEntitySet="Purchase2">
+          <ScalarProperty Name="Weight" ColumnName="Weight" />
+          <ScalarProperty Name="Bcut" ColumnName="Bcut" />
+          <ScalarProperty Name="Qcut" ColumnName="Qcut" />
+          <ScalarProperty Name="BitCol3" ColumnName="BitCol3" />
+          <ScalarProperty Name="BitCol2" ColumnName="BitCol2" />
+          <ScalarProperty Name="BitCol1" ColumnName="BitCol1" />
+          <ScalarProperty Name="DATCol3" ColumnName="DATCol3" />
+          <ScalarProperty Name="DATCol2" ColumnName="DATCol2" />
+          <ScalarProperty Name="DATCol1" ColumnName="DATCol1" />
+          <ScalarProperty Name="IntCol3" ColumnName="IntCol3" />
+          <ScalarProperty Name="IntCol2" ColumnName="IntCol2" />
+          <ScalarProperty Name="IntCol1" ColumnName="IntCol1" />
+          <ScalarProperty Name="StrCol3" ColumnName="StrCol3" />
+          <ScalarProperty Name="StrCol2" ColumnName="StrCol2" />
+          <ScalarProperty Name="StrCol1" ColumnName="StrCol1" />
+          <ScalarProperty Name="NumCol3" ColumnName="NumCol3" />
+          <ScalarProperty Name="NumCol2" ColumnName="NumCol2" />
+          <ScalarProperty Name="NumCol1" ColumnName="NumCol1" />
+          <ScalarProperty Name="Amount" ColumnName="Amount" />
+          <ScalarProperty Name="Rate" ColumnName="Rate" />
+          <ScalarProperty Name="WtCr" ColumnName="WtCr" />
+          <ScalarProperty Name="WtDr" ColumnName="WtDr" />
+          <ScalarProperty Name="QtyCr" ColumnName="QtyCr" />
+          <ScalarProperty Name="QtyDr" ColumnName="QtyDr" />
+          <ScalarProperty Name="BTypeID" ColumnName="BTypeID" />
+          <ScalarProperty Name="VehNo" ColumnName="VehNo" />
+          <ScalarProperty Name="GateNo" ColumnName="GateNo" />
+          <ScalarProperty Name="ProductID" ColumnName="ProductID" />
+          <ScalarProperty Name="InvNo" ColumnName="InvNo" />
+          <ScalarProperty Name="Serial" ColumnName="Serial" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="PurchaseOrder1">
+      <EntityTypeMapping TypeName="ApnaAccount_IKModel.PurchaseOrder1">
+        <MappingFragment StoreEntitySet="PurchaseOrder1">
+          <ScalarProperty Name="MillType" ColumnName="MillType" />
+          <ScalarProperty Name="RateCalc" ColumnName="RateCalc" />
+          <ScalarProperty Name="MarketComAmount" ColumnName="MarketComAmount" />
+          <ScalarProperty Name="MarketComAccount" ColumnName="MarketComAccount" />
+          <ScalarProperty Name="ActualBagQty" ColumnName="ActualBagQty" />
+          <ScalarProperty Name="BitCol30" ColumnName="BitCol30" />
+          <ScalarProperty Name="BitCol2" ColumnName="BitCol2" />
+          <ScalarProperty Name="BitCol1" ColumnName="BitCol1" />
+          <ScalarProperty Name="DATCol3" ColumnName="DATCol3" />
+          <ScalarProperty Name="DATCol2" ColumnName="DATCol2" />
+          <ScalarProperty Name="DATCol1" ColumnName="DATCol1" />
+          <ScalarProperty Name="IntCol3" ColumnName="IntCol3" />
+          <ScalarProperty Name="IntCol2" ColumnName="IntCol2" />
+          <ScalarProperty Name="IntCol1" ColumnName="IntCol1" />
+          <ScalarProperty Name="StrCol3" ColumnName="StrCol3" />
+          <ScalarProperty Name="StrCol2" ColumnName="StrCol2" />
+          <ScalarProperty Name="StrCol1" ColumnName="StrCol1" />
+          <ScalarProperty Name="NumCol3" ColumnName="NumCol3" />
+          <ScalarProperty Name="NumCol2" ColumnName="NumCol2" />
+          <ScalarProperty Name="NumCol1" ColumnName="NumCol1" />
+          <ScalarProperty Name="BrokeryAmount" ColumnName="BrokeryAmount" />
+          <ScalarProperty Name="BagAmount" ColumnName="BagAmount" />
+          <ScalarProperty Name="BagRate" ColumnName="BagRate" />
+          <ScalarProperty Name="Freight" ColumnName="Freight" />
+          <ScalarProperty Name="ArrivalID" ColumnName="ArrivalID" />
+          <ScalarProperty Name="ArrivalType" ColumnName="ArrivalType" />
+          <ScalarProperty Name="CalcFactor" ColumnName="CalcFactor" />
+          <ScalarProperty Name="BrokeryMode" ColumnName="BrokeryMode" />
+          <ScalarProperty Name="Brate" ColumnName="Brate" />
+          <ScalarProperty Name="BrockerageAccount" ColumnName="BrockerageAccount" />
+          <ScalarProperty Name="BrockerID" ColumnName="BrockerID" />
+          <ScalarProperty Name="ContractID" ColumnName="ContractID" />
+          <ScalarProperty Name="StoreID" ColumnName="StoreID" />
+          <ScalarProperty Name="BagQty0" ColumnName="BagQty0" />
+          <ScalarProperty Name="BagType" ColumnName="BagType" />
+          <ScalarProperty Name="IType" ColumnName="IType" />
+          <ScalarProperty Name="Sno" ColumnName="Sno" />
+          <ScalarProperty Name="NetTotal" ColumnName="NetTotal" />
+          <ScalarProperty Name="SaleTaxAmt" ColumnName="SaleTaxAmt" />
+          <ScalarProperty Name="Discount" ColumnName="Discount" />
+          <ScalarProperty Name="InvTotal" ColumnName="InvTotal" />
+          <ScalarProperty Name="PurAccount" ColumnName="PurAccount" />
+          <ScalarProperty Name="AccountId" ColumnName="AccountId" />
+          <ScalarProperty Name="PartyBillDate" ColumnName="PartyBillDate" />
+          <ScalarProperty Name="PartyBillNO" ColumnName="PartyBillNO" />
+          <ScalarProperty Name="Idate" ColumnName="Idate" />
+          <ScalarProperty Name="InvNo" ColumnName="InvNo" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="PurchaseOrder2">
+      <EntityTypeMapping TypeName="ApnaAccount_IKModel.PurchaseOrder2">
+        <MappingFragment StoreEntitySet="PurchaseOrder2">
+          <ScalarProperty Name="BitCol3" ColumnName="BitCol3" />
+          <ScalarProperty Name="BitCol2" ColumnName="BitCol2" />
+          <ScalarProperty Name="BitCol1" ColumnName="BitCol1" />
+          <ScalarProperty Name="DATCol3" ColumnName="DATCol3" />
+          <ScalarProperty Name="DATCol2" ColumnName="DATCol2" />
+          <ScalarProperty Name="DATCol1" ColumnName="DATCol1" />
+          <ScalarProperty Name="IntCol3" ColumnName="IntCol3" />
+          <ScalarProperty Name="IntCol2" ColumnName="IntCol2" />
+          <ScalarProperty Name="IntCol1" ColumnName="IntCol1" />
+          <ScalarProperty Name="StrCol3" ColumnName="StrCol3" />
+          <ScalarProperty Name="StrCol2" ColumnName="StrCol2" />
+          <ScalarProperty Name="StrCol1" ColumnName="StrCol1" />
+          <ScalarProperty Name="NumCol3" ColumnName="NumCol3" />
+          <ScalarProperty Name="NumCol2" ColumnName="NumCol2" />
+          <ScalarProperty Name="NumCol1" ColumnName="NumCol1" />
+          <ScalarProperty Name="Amount" ColumnName="Amount" />
+          <ScalarProperty Name="Rate" ColumnName="Rate" />
+          <ScalarProperty Name="WtCr" ColumnName="WtCr" />
+          <ScalarProperty Name="WtDr" ColumnName="WtDr" />
+          <ScalarProperty Name="QtyCr" ColumnName="QtyCr" />
+          <ScalarProperty Name="QtyDr" ColumnName="QtyDr" />
+          <ScalarProperty Name="BTypeID" ColumnName="BTypeID" />
+          <ScalarProperty Name="VehNo" ColumnName="VehNo" />
+          <ScalarProperty Name="GateNo" ColumnName="GateNo" />
+          <ScalarProperty Name="ProductID" ColumnName="ProductID" />
+          <ScalarProperty Name="InvNo" ColumnName="InvNo" />
+          <ScalarProperty Name="Serial" ColumnName="Serial" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="Sale1">
+      <EntityTypeMapping TypeName="ApnaAccount_IKModel.Sale1">
+        <MappingFragment StoreEntitySet="Sale1">
+          <ScalarProperty Name="FarmID" ColumnName="FarmID" />
+          <ScalarProperty Name="SO_No" ColumnName="SO_No" />
+          <ScalarProperty Name="RateCalc" ColumnName="RateCalc" />
+          <ScalarProperty Name="MarketComAmount" ColumnName="MarketComAmount" />
+          <ScalarProperty Name="MarketComAccount" ColumnName="MarketComAccount" />
+          <ScalarProperty Name="ActualBagQty" ColumnName="ActualBagQty" />
+          <ScalarProperty Name="BitCol3" ColumnName="BitCol3" />
+          <ScalarProperty Name="BitCol2" ColumnName="BitCol2" />
+          <ScalarProperty Name="BitCol1" ColumnName="BitCol1" />
+          <ScalarProperty Name="DATCol3" ColumnName="DATCol3" />
+          <ScalarProperty Name="DATCol2" ColumnName="DATCol2" />
+          <ScalarProperty Name="DATCol1" ColumnName="DATCol1" />
+          <ScalarProperty Name="IntCol3" ColumnName="IntCol3" />
+          <ScalarProperty Name="IntCol2" ColumnName="IntCol2" />
+          <ScalarProperty Name="IntCol1" ColumnName="IntCol1" />
+          <ScalarProperty Name="StrCol3" ColumnName="StrCol3" />
+          <ScalarProperty Name="StrCol2" ColumnName="StrCol2" />
+          <ScalarProperty Name="StrCol1" ColumnName="StrCol1" />
+          <ScalarProperty Name="NumCol3" ColumnName="NumCol3" />
+          <ScalarProperty Name="NumCol2" ColumnName="NumCol2" />
+          <ScalarProperty Name="NumCol1" ColumnName="NumCol1" />
+          <ScalarProperty Name="BrokeryAmount" ColumnName="BrokeryAmount" />
+          <ScalarProperty Name="BagAmount" ColumnName="BagAmount" />
+          <ScalarProperty Name="BagRate" ColumnName="BagRate" />
+          <ScalarProperty Name="Freight" ColumnName="Freight" />
+          <ScalarProperty Name="DispatchNo" ColumnName="DispatchNo" />
+          <ScalarProperty Name="ArrivalType" ColumnName="ArrivalType" />
+          <ScalarProperty Name="CalcFactor" ColumnName="CalcFactor" />
+          <ScalarProperty Name="BrokeryMode" ColumnName="BrokeryMode" />
+          <ScalarProperty Name="brate" ColumnName="brate" />
+          <ScalarProperty Name="BrockerageAccount" ColumnName="BrockerageAccount" />
+          <ScalarProperty Name="BrockerID" ColumnName="BrockerID" />
+          <ScalarProperty Name="ContractID" ColumnName="ContractID" />
+          <ScalarProperty Name="StoreID" ColumnName="StoreID" />
+          <ScalarProperty Name="IType" ColumnName="IType" />
+          <ScalarProperty Name="Sno" ColumnName="Sno" />
+          <ScalarProperty Name="NetTotal" ColumnName="NetTotal" />
+          <ScalarProperty Name="SaleTaxAmt" ColumnName="SaleTaxAmt" />
+          <ScalarProperty Name="Discount" ColumnName="Discount" />
+          <ScalarProperty Name="InvTotal" ColumnName="InvTotal" />
+          <ScalarProperty Name="SaleAccount" ColumnName="SaleAccount" />
+          <ScalarProperty Name="AccountId" ColumnName="AccountId" />
+          <ScalarProperty Name="YourBillDate" ColumnName="YourBillDate" />
+          <ScalarProperty Name="YourBillNo" ColumnName="YourBillNo" />
+          <ScalarProperty Name="Idate" ColumnName="Idate" />
+          <ScalarProperty Name="InvNo" ColumnName="InvNo" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="SaleOrder1">
+      <EntityTypeMapping TypeName="ApnaAccount_IKModel.SaleOrder1">
+        <MappingFragment StoreEntitySet="SaleOrder1">
+          <ScalarProperty Name="FarmID" ColumnName="FarmID" />
+          <ScalarProperty Name="RateCalc" ColumnName="RateCalc" />
+          <ScalarProperty Name="MarketComAmount" ColumnName="MarketComAmount" />
+          <ScalarProperty Name="MarketComAccount" ColumnName="MarketComAccount" />
+          <ScalarProperty Name="ActualBagQty" ColumnName="ActualBagQty" />
+          <ScalarProperty Name="BitCol3" ColumnName="BitCol3" />
+          <ScalarProperty Name="BitCol2" ColumnName="BitCol2" />
+          <ScalarProperty Name="BitCol1" ColumnName="BitCol1" />
+          <ScalarProperty Name="DATCol3" ColumnName="DATCol3" />
+          <ScalarProperty Name="DATCol2" ColumnName="DATCol2" />
+          <ScalarProperty Name="DATCol1" ColumnName="DATCol1" />
+          <ScalarProperty Name="IntCol3" ColumnName="IntCol3" />
+          <ScalarProperty Name="IntCol2" ColumnName="IntCol2" />
+          <ScalarProperty Name="IntCol1" ColumnName="IntCol1" />
+          <ScalarProperty Name="StrCol3" ColumnName="StrCol3" />
+          <ScalarProperty Name="StrCol2" ColumnName="StrCol2" />
+          <ScalarProperty Name="StrCol1" ColumnName="StrCol1" />
+          <ScalarProperty Name="NumCol3" ColumnName="NumCol3" />
+          <ScalarProperty Name="NumCol2" ColumnName="NumCol2" />
+          <ScalarProperty Name="NumCol1" ColumnName="NumCol1" />
+          <ScalarProperty Name="BrokeryAmount" ColumnName="BrokeryAmount" />
+          <ScalarProperty Name="BagAmount" ColumnName="BagAmount" />
+          <ScalarProperty Name="BagRate" ColumnName="BagRate" />
+          <ScalarProperty Name="Freight" ColumnName="Freight" />
+          <ScalarProperty Name="DispatchNo" ColumnName="DispatchNo" />
+          <ScalarProperty Name="ArrivalType" ColumnName="ArrivalType" />
+          <ScalarProperty Name="CalcFactor" ColumnName="CalcFactor" />
+          <ScalarProperty Name="BrokeryMode" ColumnName="BrokeryMode" />
+          <ScalarProperty Name="brate" ColumnName="brate" />
+          <ScalarProperty Name="BrockerageAccount" ColumnName="BrockerageAccount" />
+          <ScalarProperty Name="BrockerID" ColumnName="BrockerID" />
+          <ScalarProperty Name="ContractID" ColumnName="ContractID" />
+          <ScalarProperty Name="StoreID" ColumnName="StoreID" />
+          <ScalarProperty Name="IType" ColumnName="IType" />
+          <ScalarProperty Name="Sno" ColumnName="Sno" />
+          <ScalarProperty Name="NetTotal" ColumnName="NetTotal" />
+          <ScalarProperty Name="SaleTaxAmt" ColumnName="SaleTaxAmt" />
+          <ScalarProperty Name="Discount" ColumnName="Discount" />
+          <ScalarProperty Name="InvTotal" ColumnName="InvTotal" />
+          <ScalarProperty Name="SaleAccount" ColumnName="SaleAccount" />
+          <ScalarProperty Name="AccountId" ColumnName="AccountId" />
+          <ScalarProperty Name="YourBillDate" ColumnName="YourBillDate" />
+          <ScalarProperty Name="YourBillNo" ColumnName="YourBillNo" />
+          <ScalarProperty Name="Idate" ColumnName="Idate" />
+          <ScalarProperty Name="InvNo" ColumnName="InvNo" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="Stores">
+      <EntityTypeMapping TypeName="ApnaAccount_IKModel.Store">
+        <MappingFragment StoreEntitySet="Stores">
+          <ScalarProperty Name="Remarks" ColumnName="Remarks" />
+          <ScalarProperty Name="Title" ColumnName="Title" />
+          <ScalarProperty Name="StoreID" ColumnName="StoreID" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="UserRights">
+      <EntityTypeMapping TypeName="ApnaAccount_IKModel.UserRight">
+        <MappingFragment StoreEntitySet="UserRight">
+          <ScalarProperty Name="Selected" ColumnName="Selected" />
+          <ScalarProperty Name="Userid" ColumnName="Userid" />
+          <ScalarProperty Name="Serial" ColumnName="Serial" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="Users">
+      <EntityTypeMapping TypeName="ApnaAccount_IKModel.User">
+        <MappingFragment StoreEntitySet="Users">
+          <ScalarProperty Name="Office" ColumnName="Office" />
+          <ScalarProperty Name="Ccode" ColumnName="Ccode" />
+          <ScalarProperty Name="PhNo" ColumnName="PhNo" />
+          <ScalarProperty Name="UserType" ColumnName="UserType" />
+          <ScalarProperty Name="Password" ColumnName="Password" />
+          <ScalarProperty Name="UserName" ColumnName="UserName" />
+          <ScalarProperty Name="UserId" ColumnName="UserId" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="VehicleTypes">
+      <EntityTypeMapping TypeName="ApnaAccount_IKModel.VehicleType">
+        <MappingFragment StoreEntitySet="VehicleType">
+          <ScalarProperty Name="VType" ColumnName="VType" />
+          <ScalarProperty Name="VID" ColumnName="VID" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="Vouchers_Bank">
+      <EntityTypeMapping TypeName="ApnaAccount_IKModel.Vouchers_Bank">
+        <MappingFragment StoreEntitySet="Vouchers_Bank">
+          <ScalarProperty Name="BitCol3" ColumnName="BitCol3" />
+          <ScalarProperty Name="BitCol2" ColumnName="BitCol2" />
+          <ScalarProperty Name="BitCol1" ColumnName="BitCol1" />
+          <ScalarProperty Name="DATCol3" ColumnName="DATCol3" />
+          <ScalarProperty Name="DATCol2" ColumnName="DATCol2" />
+          <ScalarProperty Name="DATCol1" ColumnName="DATCol1" />
+          <ScalarProperty Name="IntCol3" ColumnName="IntCol3" />
+          <ScalarProperty Name="IntCol2" ColumnName="IntCol2" />
+          <ScalarProperty Name="IntCol1" ColumnName="IntCol1" />
+          <ScalarProperty Name="StrCol3" ColumnName="StrCol3" />
+          <ScalarProperty Name="StrCol2" ColumnName="StrCol2" />
+          <ScalarProperty Name="StrCol1" ColumnName="StrCol1" />
+          <ScalarProperty Name="NumCol3" ColumnName="NumCol3" />
+          <ScalarProperty Name="NumCol2" ColumnName="NumCol2" />
+          <ScalarProperty Name="NumCol1" ColumnName="NumCol1" />
+          <ScalarProperty Name="BankNarration" ColumnName="BankNarration" />
+          <ScalarProperty Name="Type" ColumnName="Type" />
+          <ScalarProperty Name="Clearance_Date" ColumnName="Clearance_Date" />
+          <ScalarProperty Name="Status" ColumnName="Status" />
+          <ScalarProperty Name="Narration" ColumnName="Narration" />
+          <ScalarProperty Name="Amount" ColumnName="Amount" />
+          <ScalarProperty Name="Cr_AccountID" ColumnName="Cr_AccountID" />
+          <ScalarProperty Name="Dr_AccountID" ColumnName="Dr_AccountID" />
+          <ScalarProperty Name="Cheque_no" ColumnName="Cheque_no" />
+          <ScalarProperty Name="bv_Date" ColumnName="bv_Date" />
+          <ScalarProperty Name="BankVch_Id" ColumnName="BankVch_Id" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="Vouchers1">
+      <EntityTypeMapping TypeName="ApnaAccount_IKModel.Vouchers1">
+        <MappingFragment StoreEntitySet="Vouchers1">
+          <ScalarProperty Name="BitCol3" ColumnName="BitCol3" />
+          <ScalarProperty Name="BitCol2" ColumnName="BitCol2" />
+          <ScalarProperty Name="BitCol1" ColumnName="BitCol1" />
+          <ScalarProperty Name="DATCol3" ColumnName="DATCol3" />
+          <ScalarProperty Name="DATCol2" ColumnName="DATCol2" />
+          <ScalarProperty Name="DATCol1" ColumnName="DATCol1" />
+          <ScalarProperty Name="IntCol3" ColumnName="IntCol3" />
+          <ScalarProperty Name="IntCol2" ColumnName="IntCol2" />
+          <ScalarProperty Name="IntCol1" ColumnName="IntCol1" />
+          <ScalarProperty Name="StrCol3" ColumnName="StrCol3" />
+          <ScalarProperty Name="StrCol2" ColumnName="StrCol2" />
+          <ScalarProperty Name="StrCol1" ColumnName="StrCol1" />
+          <ScalarProperty Name="NumCol3" ColumnName="NumCol3" />
+          <ScalarProperty Name="NumCol2" ColumnName="NumCol2" />
+          <ScalarProperty Name="NumCol1" ColumnName="NumCol1" />
+          <ScalarProperty Name="CompanyID" ColumnName="CompanyID" />
+          <ScalarProperty Name="IsDeleted" ColumnName="IsDeleted" />
+          <ScalarProperty Name="Others" ColumnName="Others" />
+          <ScalarProperty Name="IsPending" ColumnName="IsPending" />
+          <ScalarProperty Name="Reference" ColumnName="Reference" />
+          <ScalarProperty Name="vDate" ColumnName="vDate" />
+          <ScalarProperty Name="VoucherNo" ColumnName="VoucherNo" />
+          <ScalarProperty Name="VoucherID" ColumnName="VoucherID" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="Vouchers3">
+      <EntityTypeMapping TypeName="ApnaAccount_IKModel.Vouchers3">
+        <MappingFragment StoreEntitySet="Vouchers3">
+          <ScalarProperty Name="BitCol3" ColumnName="BitCol3" />
+          <ScalarProperty Name="BitCol2" ColumnName="BitCol2" />
+          <ScalarProperty Name="BitCol1" ColumnName="BitCol1" />
+          <ScalarProperty Name="DATCol3" ColumnName="DATCol3" />
+          <ScalarProperty Name="DATCol2" ColumnName="DATCol2" />
+          <ScalarProperty Name="DATCol1" ColumnName="DATCol1" />
+          <ScalarProperty Name="IntCol3" ColumnName="IntCol3" />
+          <ScalarProperty Name="IntCol2" ColumnName="IntCol2" />
+          <ScalarProperty Name="IntCol1" ColumnName="IntCol1" />
+          <ScalarProperty Name="StrCol3" ColumnName="StrCol3" />
+          <ScalarProperty Name="StrCol2" ColumnName="StrCol2" />
+          <ScalarProperty Name="StrCol1" ColumnName="StrCol1" />
+          <ScalarProperty Name="NumCol3" ColumnName="NumCol3" />
+          <ScalarProperty Name="NumCol2" ColumnName="NumCol2" />
+          <ScalarProperty Name="NumCol1" ColumnName="NumCol1" />
+          <ScalarProperty Name="CompanyID" ColumnName="CompanyID" />
+          <ScalarProperty Name="IsDeleted" ColumnName="IsDeleted" />
+          <ScalarProperty Name="Others" ColumnName="Others" />
+          <ScalarProperty Name="IsPending" ColumnName="IsPending" />
+          <ScalarProperty Name="Reference" ColumnName="Reference" />
+          <ScalarProperty Name="vDate" ColumnName="vDate" />
+          <ScalarProperty Name="VoucherNo" ColumnName="VoucherNo" />
+          <ScalarProperty Name="VoucherID" ColumnName="VoucherID" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="VouchersDetails">
+      <EntityTypeMapping TypeName="ApnaAccount_IKModel.VouchersDetail">
+        <MappingFragment StoreEntitySet="VouchersDetail">
+          <ScalarProperty Name="UserType" ColumnName="UserType" />
+          <ScalarProperty Name="AccountId2" ColumnName="AccountId2" />
+          <ScalarProperty Name="IsApproved" ColumnName="IsApproved" />
+          <ScalarProperty Name="IsCtrlAcc" ColumnName="IsCtrlAcc" />
+          <ScalarProperty Name="RefNo" ColumnName="RefNo" />
+          <ScalarProperty Name="Mode" ColumnName="Mode" />
+          <ScalarProperty Name="Title" ColumnName="Title" />
+          <ScalarProperty Name="VType" ColumnName="VType" />
+          <ScalarProperty Name="VDate" ColumnName="VDate" />
+          <ScalarProperty Name="VId" ColumnName="VId" />
+          <ScalarProperty Name="Narration" ColumnName="Narration" />
+          <ScalarProperty Name="Credit" ColumnName="Credit" />
+          <ScalarProperty Name="Debit" ColumnName="Debit" />
+          <ScalarProperty Name="AccountId" ColumnName="AccountId" />
+          <ScalarProperty Name="VCId" ColumnName="VCId" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="Arrivals">
+      <EntityTypeMapping TypeName="ApnaAccount_IKModel.Arrival">
+        <MappingFragment StoreEntitySet="Arrivals">
+          <ScalarProperty Name="MstrNo" ColumnName="MstrNo" />
+          <ScalarProperty Name="NumCol1" ColumnName="NumCol1" />
+          <ScalarProperty Name="Key2" ColumnName="Key2" />
+          <ScalarProperty Name="Key1" ColumnName="Key1" />
+          <ScalarProperty Name="TeerDiff" ColumnName="TeerDiff" />
+          <ScalarProperty Name="Image4" ColumnName="Image4" />
+          <ScalarProperty Name="Image3" ColumnName="Image3" />
+          <ScalarProperty Name="Image2" ColumnName="Image2" />
+          <ScalarProperty Name="Image1" ColumnName="Image1" />
+          <ScalarProperty Name="RefNo" ColumnName="RefNo" />
+          <ScalarProperty Name="UserName" ColumnName="UserName" />
+          <ScalarProperty Name="Amount" ColumnName="Amount" />
+          <ScalarProperty Name="Rate" ColumnName="Rate" />
+          <ScalarProperty Name="atype" ColumnName="atype" />
+          <ScalarProperty Name="ContractID" ColumnName="ContractID" />
+          <ScalarProperty Name="Type2" ColumnName="Type2" />
+          <ScalarProperty Name="Time2" ColumnName="Time2" />
+          <ScalarProperty Name="Date2" ColumnName="Date2" />
+          <ScalarProperty Name="Weight2" ColumnName="Weight2" />
+          <ScalarProperty Name="Type1" ColumnName="Type1" />
+          <ScalarProperty Name="Time1" ColumnName="Time1" />
+          <ScalarProperty Name="Date1" ColumnName="Date1" />
+          <ScalarProperty Name="Weight1" ColumnName="Weight1" />
+          <ScalarProperty Name="Reference" ColumnName="Reference" />
+          <ScalarProperty Name="NetWeight" ColumnName="NetWeight" />
+          <ScalarProperty Name="BagNature" ColumnName="BagNature" />
+          <ScalarProperty Name="BagQty" ColumnName="BagQty" />
+          <ScalarProperty Name="BTypeID" ColumnName="BTypeID" />
+          <ScalarProperty Name="VehReference" ColumnName="VehReference" />
+          <ScalarProperty Name="Transport" ColumnName="Transport" />
+          <ScalarProperty Name="ProductID" ColumnName="ProductID" />
+          <ScalarProperty Name="Through" ColumnName="Through" />
+          <ScalarProperty Name="AccountID" ColumnName="AccountID" />
+          <ScalarProperty Name="GateNo" ColumnName="GateNo" />
+          <ScalarProperty Name="ADate" ColumnName="ADate" />
+          <ScalarProperty Name="ArrivalID" ColumnName="ArrivalID" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="Clients_Credit_Limit">
+      <EntityTypeMapping TypeName="ApnaAccount_IKModel.Clients_Credit_Limit">
+        <MappingFragment StoreEntitySet="Clients_Credit_Limit">
+          <ScalarProperty Name="Edit_Date" ColumnName="Edit_Date" />
+          <ScalarProperty Name="Editor" ColumnName="Editor" />
+          <ScalarProperty Name="Credit_Limit" ColumnName="Credit_Limit" />
+          <ScalarProperty Name="Credit_Days" ColumnName="Credit_Days" />
+          <ScalarProperty Name="Remarks" ColumnName="Remarks" />
+          <ScalarProperty Name="AccountID" ColumnName="AccountID" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="Companies">
+      <EntityTypeMapping TypeName="ApnaAccount_IKModel.Company">
+        <MappingFragment StoreEntitySet="Company">
+          <ScalarProperty Name="BackupPath" ColumnName="BackupPath" />
+          <ScalarProperty Name="SecOWT" ColumnName="SecOWT" />
+          <ScalarProperty Name="FirstOwt" ColumnName="FirstOwt" />
+          <ScalarProperty Name="WVariation" ColumnName="WVariation" />
+          <ScalarProperty Name="Bt" ColumnName="Bt" />
+          <ScalarProperty Name="Pass" ColumnName="Pass" />
+          <ScalarProperty Name="TeerDiff" ColumnName="TeerDiff" />
+          <ScalarProperty Name="SecWtCopy" ColumnName="SecWtCopy" />
+          <ScalarProperty Name="FirstWtCopy" ColumnName="FirstWtCopy" />
+          <ScalarProperty Name="PortSetting3" ColumnName="PortSetting3" />
+          <ScalarProperty Name="PortNo3" ColumnName="PortNo3" />
+          <ScalarProperty Name="IndName3" ColumnName="IndName3" />
+          <ScalarProperty Name="PortSetting2" ColumnName="PortSetting2" />
+          <ScalarProperty Name="PortNo2" ColumnName="PortNo2" />
+          <ScalarProperty Name="IndName2" ColumnName="IndName2" />
+          <ScalarProperty Name="PortSetting1" ColumnName="PortSetting1" />
+          <ScalarProperty Name="PortNo1" ColumnName="PortNo1" />
+          <ScalarProperty Name="IndName1" ColumnName="IndName1" />
+          <ScalarProperty Name="NtnNo" ColumnName="NtnNo" />
+          <ScalarProperty Name="System" ColumnName="System" />
+          <ScalarProperty Name="isCopied" ColumnName="isCopied" />
+          <ScalarProperty Name="BitCol3" ColumnName="BitCol3" />
+          <ScalarProperty Name="BitCol2" ColumnName="BitCol2" />
+          <ScalarProperty Name="BitCol1" ColumnName="BitCol1" />
+          <ScalarProperty Name="DATCol3" ColumnName="DATCol3" />
+          <ScalarProperty Name="DATCol2" ColumnName="DATCol2" />
+          <ScalarProperty Name="DATCol1" ColumnName="DATCol1" />
+          <ScalarProperty Name="IntCol3" ColumnName="IntCol3" />
+          <ScalarProperty Name="IntCol2" ColumnName="IntCol2" />
+          <ScalarProperty Name="IntCol1" ColumnName="IntCol1" />
+          <ScalarProperty Name="StrCol3" ColumnName="StrCol3" />
+          <ScalarProperty Name="StrCol2" ColumnName="StrCol2" />
+          <ScalarProperty Name="StrCol1" ColumnName="StrCol1" />
+          <ScalarProperty Name="NumCol3" ColumnName="NumCol3" />
+          <ScalarProperty Name="NumCol2" ColumnName="NumCol2" />
+          <ScalarProperty Name="NumCol1" ColumnName="NumCol1" />
+          <ScalarProperty Name="CashAccountFactory" ColumnName="CashAccountFactory" />
+          <ScalarProperty Name="SalesTaxOutPut" ColumnName="SalesTaxOutPut" />
+          <ScalarProperty Name="SalesTaxInput" ColumnName="SalesTaxInput" />
+          <ScalarProperty Name="BrockerageAcPurchase" ColumnName="BrockerageAcPurchase" />
+          <ScalarProperty Name="BrockerageAcSale" ColumnName="BrockerageAcSale" />
+          <ScalarProperty Name="SaleAccount" ColumnName="SaleAccount" />
+          <ScalarProperty Name="PurchaseAccount" ColumnName="PurchaseAccount" />
+          <ScalarProperty Name="BankGroup2" ColumnName="BankGroup2" />
+          <ScalarProperty Name="BankGroup" ColumnName="BankGroup" />
+          <ScalarProperty Name="AccountType" ColumnName="AccountType" />
+          <ScalarProperty Name="NTN" ColumnName="NTN" />
+          <ScalarProperty Name="PortSetting" ColumnName="PortSetting" />
+          <ScalarProperty Name="PortNo" ColumnName="PortNo" />
+          <ScalarProperty Name="GstNo" ColumnName="GstNo" />
+          <ScalarProperty Name="VchClosing" ColumnName="VchClosing" />
+          <ScalarProperty Name="IndName" ColumnName="IndName" />
+          <ScalarProperty Name="demoEntries" ColumnName="demoEntries" />
+          <ScalarProperty Name="KeyNo" ColumnName="KeyNo" />
+          <ScalarProperty Name="City" ColumnName="City" />
+          <ScalarProperty Name="Fax" ColumnName="Fax" />
+          <ScalarProperty Name="Phone" ColumnName="Phone" />
+          <ScalarProperty Name="Address" ColumnName="Address" />
+          <ScalarProperty Name="Season" ColumnName="Season" />
+          <ScalarProperty Name="Title" ColumnName="Title" />
+          <ScalarProperty Name="CompanyID" ColumnName="CompanyID" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="Gate3">
+      <EntityTypeMapping TypeName="ApnaAccount_IKModel.Gate3">
+        <MappingFragment StoreEntitySet="Gate3">
+          <ScalarProperty Name="Weight2" ColumnName="Weight2" />
+          <ScalarProperty Name="Weight1" ColumnName="Weight1" />
+          <ScalarProperty Name="MsrNo" ColumnName="MsrNo" />
+          <ScalarProperty Name="Location" ColumnName="Location" />
+          <ScalarProperty Name="AccountID" ColumnName="AccountID" />
+          <ScalarProperty Name="ArrWt" ColumnName="ArrWt" />
+          <ScalarProperty Name="ArrQty" ColumnName="ArrQty" />
+          <ScalarProperty Name="BardanaType" ColumnName="BardanaType" />
+          <ScalarProperty Name="Bardana" ColumnName="Bardana" />
+          <ScalarProperty Name="CalcWeight" ColumnName="CalcWeight" />
+          <ScalarProperty Name="StdWeight" ColumnName="StdWeight" />
+          <ScalarProperty Name="Quantity" ColumnName="Quantity" />
+          <ScalarProperty Name="ProductName" ColumnName="ProductName" />
+          <ScalarProperty Name="ProductID" ColumnName="ProductID" />
+          <ScalarProperty Name="IType2" ColumnName="IType2" />
+          <ScalarProperty Name="Itype" ColumnName="Itype" />
+          <ScalarProperty Name="GateNo" ColumnName="GateNo" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="GstInvoice2">
+      <EntityTypeMapping TypeName="ApnaAccount_IKModel.GstInvoice2">
+        <MappingFragment StoreEntitySet="GstInvoice2">
+          <ScalarProperty Name="Seriel" ColumnName="Seriel" />
+          <ScalarProperty Name="BitCol3" ColumnName="BitCol3" />
+          <ScalarProperty Name="BitCol2" ColumnName="BitCol2" />
+          <ScalarProperty Name="BitCol1" ColumnName="BitCol1" />
+          <ScalarProperty Name="DATCol3" ColumnName="DATCol3" />
+          <ScalarProperty Name="DATCol2" ColumnName="DATCol2" />
+          <ScalarProperty Name="DATCol1" ColumnName="DATCol1" />
+          <ScalarProperty Name="IntCol3" ColumnName="IntCol3" />
+          <ScalarProperty Name="IntCol2" ColumnName="IntCol2" />
+          <ScalarProperty Name="IntCol1" ColumnName="IntCol1" />
+          <ScalarProperty Name="StrCol3" ColumnName="StrCol3" />
+          <ScalarProperty Name="StrCol2" ColumnName="StrCol2" />
+          <ScalarProperty Name="StrCol1" ColumnName="StrCol1" />
+          <ScalarProperty Name="NumCol3" ColumnName="NumCol3" />
+          <ScalarProperty Name="NumCol2" ColumnName="NumCol2" />
+          <ScalarProperty Name="NumCol1" ColumnName="NumCol1" />
+          <ScalarProperty Name="GateNo" ColumnName="GateNo" />
+          <ScalarProperty Name="VehNo" ColumnName="VehNo" />
+          <ScalarProperty Name="Net_Amount" ColumnName="Net_Amount" />
+          <ScalarProperty Name="Gst" ColumnName="Gst" />
+          <ScalarProperty Name="Gst_Rate" ColumnName="Gst_Rate" />
+          <ScalarProperty Name="Dis" ColumnName="Dis" />
+          <ScalarProperty Name="Gross_Amount" ColumnName="Gross_Amount" />
+          <ScalarProperty Name="Rate" ColumnName="Rate" />
+          <ScalarProperty Name="WtCr" ColumnName="WtCr" />
+          <ScalarProperty Name="WtDr" ColumnName="WtDr" />
+          <ScalarProperty Name="QtyCr" ColumnName="QtyCr" />
+          <ScalarProperty Name="QtyDr" ColumnName="QtyDr" />
+          <ScalarProperty Name="LotNo" ColumnName="LotNo" />
+          <ScalarProperty Name="ProductID" ColumnName="ProductID" />
+          <ScalarProperty Name="InvNo" ColumnName="InvNo" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="InvoiceMasterDelivaryChallans">
+      <EntityTypeMapping TypeName="ApnaAccount_IKModel.InvoiceMasterDelivaryChallan">
+        <MappingFragment StoreEntitySet="InvoiceMasterDelivaryChallan">
+          <ScalarProperty Name="SO" ColumnName="SO" />
+          <ScalarProperty Name="Address" ColumnName="Address" />
+          <ScalarProperty Name="Farm" ColumnName="Farm" />
+          <ScalarProperty Name="Customer" ColumnName="Customer" />
+          <ScalarProperty Name="FarmId" ColumnName="FarmId" />
+          <ScalarProperty Name="CustomerId" ColumnName="CustomerId" />
+          <ScalarProperty Name="Itype" ColumnName="Itype" />
+          <ScalarProperty Name="Idate" ColumnName="Idate" />
+          <ScalarProperty Name="InvId" ColumnName="InvId" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="NetWeights">
+      <EntityTypeMapping TypeName="ApnaAccount_IKModel.NetWeight">
+        <MappingFragment StoreEntitySet="NetWeights">
+          <ScalarProperty Name="BitCol3" ColumnName="BitCol3" />
+          <ScalarProperty Name="BitCol2" ColumnName="BitCol2" />
+          <ScalarProperty Name="BitCol1" ColumnName="BitCol1" />
+          <ScalarProperty Name="DATCol3" ColumnName="DATCol3" />
+          <ScalarProperty Name="DATCol2" ColumnName="DATCol2" />
+          <ScalarProperty Name="DATCol1" ColumnName="DATCol1" />
+          <ScalarProperty Name="IntCol3" ColumnName="IntCol3" />
+          <ScalarProperty Name="IntCol2" ColumnName="IntCol2" />
+          <ScalarProperty Name="IntCol1" ColumnName="IntCol1" />
+          <ScalarProperty Name="StrCol3" ColumnName="StrCol3" />
+          <ScalarProperty Name="StrCol2" ColumnName="StrCol2" />
+          <ScalarProperty Name="StrCol1" ColumnName="StrCol1" />
+          <ScalarProperty Name="NumCol3" ColumnName="NumCol3" />
+          <ScalarProperty Name="NumCol2" ColumnName="NumCol2" />
+          <ScalarProperty Name="NumCol1" ColumnName="NumCol1" />
+          <ScalarProperty Name="User_ID" ColumnName="User_ID" />
+          <ScalarProperty Name="FM" ColumnName="FM" />
+          <ScalarProperty Name="LabOiL" ColumnName="LabOiL" />
+          <ScalarProperty Name="LabMoisture" ColumnName="LabMoisture" />
+          <ScalarProperty Name="Rate" ColumnName="Rate" />
+          <ScalarProperty Name="Reference" ColumnName="Reference" />
+          <ScalarProperty Name="BalWeight" ColumnName="BalWeight" />
+          <ScalarProperty Name="IsFixed" ColumnName="IsFixed" />
+          <ScalarProperty Name="NetWeight1" ColumnName="NetWeight" />
+          <ScalarProperty Name="Monds" ColumnName="Monds" />
+          <ScalarProperty Name="LessAllowance" ColumnName="LessAllowance" />
+          <ScalarProperty Name="LessMoisture" ColumnName="LessMoisture" />
+          <ScalarProperty Name="LessBardana" ColumnName="LessBardana" />
+          <ScalarProperty Name="GWeight" ColumnName="GWeight" />
+          <ScalarProperty Name="PurAccount" ColumnName="PurAccount" />
+          <ScalarProperty Name="StoreID" ColumnName="StoreID" />
+          <ScalarProperty Name="WDate" ColumnName="WDate" />
+          <ScalarProperty Name="ArrivalID" ColumnName="ArrivalID" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="Sale2">
+      <EntityTypeMapping TypeName="ApnaAccount_IKModel.Sale2">
+        <MappingFragment StoreEntitySet="Sale2">
+          <ScalarProperty Name="Seriel" ColumnName="Seriel" />
+          <ScalarProperty Name="BitCol3" ColumnName="BitCol3" />
+          <ScalarProperty Name="BitCol2" ColumnName="BitCol2" />
+          <ScalarProperty Name="BitCol1" ColumnName="BitCol1" />
+          <ScalarProperty Name="DATCol3" ColumnName="DATCol3" />
+          <ScalarProperty Name="DATCol2" ColumnName="DATCol2" />
+          <ScalarProperty Name="DATCol1" ColumnName="DATCol1" />
+          <ScalarProperty Name="IntCol3" ColumnName="IntCol3" />
+          <ScalarProperty Name="IntCol2" ColumnName="IntCol2" />
+          <ScalarProperty Name="IntCol1" ColumnName="IntCol1" />
+          <ScalarProperty Name="StrCol3" ColumnName="StrCol3" />
+          <ScalarProperty Name="StrCol2" ColumnName="StrCol2" />
+          <ScalarProperty Name="StrCol1" ColumnName="StrCol1" />
+          <ScalarProperty Name="NumCol3" ColumnName="NumCol3" />
+          <ScalarProperty Name="NumCol2" ColumnName="NumCol2" />
+          <ScalarProperty Name="NumCol1" ColumnName="NumCol1" />
+          <ScalarProperty Name="Amount" ColumnName="Amount" />
+          <ScalarProperty Name="Rate" ColumnName="Rate" />
+          <ScalarProperty Name="WtCr" ColumnName="WtCr" />
+          <ScalarProperty Name="WtDr" ColumnName="WtDr" />
+          <ScalarProperty Name="QtyCr" ColumnName="QtyCr" />
+          <ScalarProperty Name="QtyDr" ColumnName="QtyDr" />
+          <ScalarProperty Name="BTypeID" ColumnName="BTypeID" />
+          <ScalarProperty Name="VehNo" ColumnName="VehNo" />
+          <ScalarProperty Name="GateNo" ColumnName="GateNo" />
+          <ScalarProperty Name="ProductID" ColumnName="ProductID" />
+          <ScalarProperty Name="InvNo" ColumnName="InvNo" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="SaleOrder2">
+      <EntityTypeMapping TypeName="ApnaAccount_IKModel.SaleOrder2">
+        <MappingFragment StoreEntitySet="SaleOrder2">
+          <ScalarProperty Name="Seriel" ColumnName="Seriel" />
+          <ScalarProperty Name="BitCol3" ColumnName="BitCol3" />
+          <ScalarProperty Name="BitCol2" ColumnName="BitCol2" />
+          <ScalarProperty Name="BitCol1" ColumnName="BitCol1" />
+          <ScalarProperty Name="DATCol3" ColumnName="DATCol3" />
+          <ScalarProperty Name="DATCol2" ColumnName="DATCol2" />
+          <ScalarProperty Name="DATCol1" ColumnName="DATCol1" />
+          <ScalarProperty Name="IntCol3" ColumnName="IntCol3" />
+          <ScalarProperty Name="IntCol2" ColumnName="IntCol2" />
+          <ScalarProperty Name="IntCol1" ColumnName="IntCol1" />
+          <ScalarProperty Name="StrCol3" ColumnName="StrCol3" />
+          <ScalarProperty Name="StrCol2" ColumnName="StrCol2" />
+          <ScalarProperty Name="StrCol1" ColumnName="StrCol1" />
+          <ScalarProperty Name="NumCol3" ColumnName="NumCol3" />
+          <ScalarProperty Name="NumCol2" ColumnName="NumCol2" />
+          <ScalarProperty Name="NumCol1" ColumnName="NumCol1" />
+          <ScalarProperty Name="Amount" ColumnName="Amount" />
+          <ScalarProperty Name="Rate" ColumnName="Rate" />
+          <ScalarProperty Name="WtCr" ColumnName="WtCr" />
+          <ScalarProperty Name="WtDr" ColumnName="WtDr" />
+          <ScalarProperty Name="QtyCr" ColumnName="QtyCr" />
+          <ScalarProperty Name="QtyDr" ColumnName="QtyDr" />
+          <ScalarProperty Name="BTypeID" ColumnName="BTypeID" />
+          <ScalarProperty Name="VehNo" ColumnName="VehNo" />
+          <ScalarProperty Name="GateNo" ColumnName="GateNo" />
+          <ScalarProperty Name="ProductID" ColumnName="ProductID" />
+          <ScalarProperty Name="InvNo" ColumnName="InvNo" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="store_suppliers">
+      <EntityTypeMapping TypeName="ApnaAccount_IKModel.store_suppliers">
+        <MappingFragment StoreEntitySet="store_suppliers">
+          <ScalarProperty Name="remarks" ColumnName="remarks" />
+          <ScalarProperty Name="supplier_title" ColumnName="supplier_title" />
+          <ScalarProperty Name="supplier_id" ColumnName="supplier_id" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="UrduLables">
+      <EntityTypeMapping TypeName="ApnaAccount_IKModel.UrduLable">
+        <MappingFragment StoreEntitySet="UrduLables">
+          <ScalarProperty Name="Urdu" ColumnName="Urdu" />
+          <ScalarProperty Name="English" ColumnName="English" />
+          <ScalarProperty Name="UrduID" ColumnName="UrduID" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="Vouchers2">
+      <EntityTypeMapping TypeName="ApnaAccount_IKModel.Vouchers2">
+        <MappingFragment StoreEntitySet="Vouchers2">
+          <ScalarProperty Name="BitCol3" ColumnName="BitCol3" />
+          <ScalarProperty Name="BitCol2" ColumnName="BitCol2" />
+          <ScalarProperty Name="BitCol1" ColumnName="BitCol1" />
+          <ScalarProperty Name="DATCol3" ColumnName="DATCol3" />
+          <ScalarProperty Name="DATCol2" ColumnName="DATCol2" />
+          <ScalarProperty Name="DATCol1" ColumnName="DATCol1" />
+          <ScalarProperty Name="IntCol3" ColumnName="IntCol3" />
+          <ScalarProperty Name="IntCol2" ColumnName="IntCol2" />
+          <ScalarProperty Name="IntCol1" ColumnName="IntCol1" />
+          <ScalarProperty Name="StrCol3" ColumnName="StrCol3" />
+          <ScalarProperty Name="StrCol2" ColumnName="StrCol2" />
+          <ScalarProperty Name="StrCol1" ColumnName="StrCol1" />
+          <ScalarProperty Name="NumCol3" ColumnName="NumCol3" />
+          <ScalarProperty Name="NumCol2" ColumnName="NumCol2" />
+          <ScalarProperty Name="NumCol1" ColumnName="NumCol1" />
+          <ScalarProperty Name="Narration" ColumnName="Narration" />
+          <ScalarProperty Name="Credit" ColumnName="Credit" />
+          <ScalarProperty Name="Debit" ColumnName="Debit" />
+          <ScalarProperty Name="AccountID" ColumnName="AccountID" />
+          <ScalarProperty Name="VoucherID" ColumnName="VoucherID" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="Vouchers4">
+      <EntityTypeMapping TypeName="ApnaAccount_IKModel.Vouchers4">
+        <MappingFragment StoreEntitySet="Vouchers4">
+          <ScalarProperty Name="BitCol3" ColumnName="BitCol3" />
+          <ScalarProperty Name="BitCol2" ColumnName="BitCol2" />
+          <ScalarProperty Name="BitCol1" ColumnName="BitCol1" />
+          <ScalarProperty Name="DATCol3" ColumnName="DATCol3" />
+          <ScalarProperty Name="DATCol2" ColumnName="DATCol2" />
+          <ScalarProperty Name="DATCol1" ColumnName="DATCol1" />
+          <ScalarProperty Name="IntCol3" ColumnName="IntCol3" />
+          <ScalarProperty Name="IntCol2" ColumnName="IntCol2" />
+          <ScalarProperty Name="IntCol1" ColumnName="IntCol1" />
+          <ScalarProperty Name="StrCol3" ColumnName="StrCol3" />
+          <ScalarProperty Name="StrCol2" ColumnName="StrCol2" />
+          <ScalarProperty Name="StrCol1" ColumnName="StrCol1" />
+          <ScalarProperty Name="NumCol3" ColumnName="NumCol3" />
+          <ScalarProperty Name="NumCol2" ColumnName="NumCol2" />
+          <ScalarProperty Name="NumCol1" ColumnName="NumCol1" />
+          <ScalarProperty Name="Narration" ColumnName="Narration" />
+          <ScalarProperty Name="Credit" ColumnName="Credit" />
+          <ScalarProperty Name="Debit" ColumnName="Debit" />
+          <ScalarProperty Name="AccountID" ColumnName="AccountID" />
+          <ScalarProperty Name="VoucherID" ColumnName="VoucherID" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="qryAvgPurchaseRates">
+      <EntityTypeMapping TypeName="ApnaAccount_IKModel.qryAvgPurchaseRate">
+        <MappingFragment StoreEntitySet="qryAvgPurchaseRate">
+          <ScalarProperty Name="Wt" ColumnName="Wt" />
+          <ScalarProperty Name="Amount1" ColumnName="Amount1" />
+          <ScalarProperty Name="RateCalc" ColumnName="RateCalc" />
+          <ScalarProperty Name="Rate" ColumnName="Rate" />
+          <ScalarProperty Name="Wt2" ColumnName="Wt2" />
+          <ScalarProperty Name="Qty" ColumnName="Qty" />
+          <ScalarProperty Name="ProductTitle" ColumnName="ProductTitle" />
+          <ScalarProperty Name="ProductID" ColumnName="ProductID" />
+          <ScalarProperty Name="Idate" ColumnName="Idate" />
+          <ScalarProperty Name="InvNo" ColumnName="InvNo" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="qryBardanaRegisters">
+      <EntityTypeMapping TypeName="ApnaAccount_IKModel.qryBardanaRegister">
+        <MappingFragment StoreEntitySet="qryBardanaRegister">
+          <ScalarProperty Name="VehNo" ColumnName="VehNo" />
+          <ScalarProperty Name="PName" ColumnName="PName" />
+          <ScalarProperty Name="ProductID" ColumnName="ProductID" />
+          <ScalarProperty Name="QtyCr" ColumnName="QtyCr" />
+          <ScalarProperty Name="QtyDr" ColumnName="QtyDr" />
+          <ScalarProperty Name="Party" ColumnName="Party" />
+          <ScalarProperty Name="AccountID" ColumnName="AccountID" />
+          <ScalarProperty Name="BardanaType" ColumnName="BardanaType" />
+          <ScalarProperty Name="BTypeID" ColumnName="BTypeID" />
+          <ScalarProperty Name="InvDate" ColumnName="InvDate" />
+          <ScalarProperty Name="InvNo" ColumnName="InvNo" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="qryCreditLimits">
+      <EntityTypeMapping TypeName="ApnaAccount_IKModel.qryCreditLimit">
+        <MappingFragment StoreEntitySet="qryCreditLimit">
+          <ScalarProperty Name="OverLimit" ColumnName="OverLimit" />
+          <ScalarProperty Name="Credit_Limit" ColumnName="Credit_Limit" />
+          <ScalarProperty Name="Credit_Days" ColumnName="Credit_Days" />
+          <ScalarProperty Name="Balance" ColumnName="Balance" />
+          <ScalarProperty Name="Title" ColumnName="Title" />
+          <ScalarProperty Name="AccountID" ColumnName="AccountID" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="qryCreditLimit1">
+      <EntityTypeMapping TypeName="ApnaAccount_IKModel.qryCreditLimit1">
+        <MappingFragment StoreEntitySet="qryCreditLimit1">
+          <ScalarProperty Name="Limit" ColumnName="Limit" />
+          <ScalarProperty Name="Days" ColumnName="Days" />
+          <ScalarProperty Name="Credit" ColumnName="Credit" />
+          <ScalarProperty Name="Debit" ColumnName="Debit" />
+          <ScalarProperty Name="Title" ColumnName="Title" />
+          <ScalarProperty Name="AccountID" ColumnName="AccountID" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="qryGstBooks">
+      <EntityTypeMapping TypeName="ApnaAccount_IKModel.qryGstBook">
+        <MappingFragment StoreEntitySet="qryGstBook">
+          <ScalarProperty Name="ProductType" ColumnName="ProductType" />
+          <ScalarProperty Name="PSG_Id" ColumnName="PSG_Id" />
+          <ScalarProperty Name="ProductGroup" ColumnName="ProductGroup" />
+          <ScalarProperty Name="PG_ID" ColumnName="PG_ID" />
+          <ScalarProperty Name="GateNo" ColumnName="GateNo" />
+          <ScalarProperty Name="SalesTaxNo" ColumnName="SalesTaxNo" />
+          <ScalarProperty Name="LotNo" ColumnName="LotNo" />
+          <ScalarProperty Name="Net_Amount" ColumnName="Net_Amount" />
+          <ScalarProperty Name="Gst" ColumnName="Gst" />
+          <ScalarProperty Name="Gst_Rate" ColumnName="Gst_Rate" />
+          <ScalarProperty Name="Dis" ColumnName="Dis" />
+          <ScalarProperty Name="Gross_Amount" ColumnName="Gross_Amount" />
+          <ScalarProperty Name="Rate" ColumnName="Rate" />
+          <ScalarProperty Name="WtCr" ColumnName="WtCr" />
+          <ScalarProperty Name="WtDr" ColumnName="WtDr" />
+          <ScalarProperty Name="QtyCr" ColumnName="QtyCr" />
+          <ScalarProperty Name="QtyDr" ColumnName="QtyDr" />
+          <ScalarProperty Name="ProductName" ColumnName="ProductName" />
+          <ScalarProperty Name="ProductID" ColumnName="ProductID" />
+          <ScalarProperty Name="IType" ColumnName="IType" />
+          <ScalarProperty Name="Sno" ColumnName="Sno" />
+          <ScalarProperty Name="Total_Net" ColumnName="Total_Net" />
+          <ScalarProperty Name="Total_GSt" ColumnName="Total_GSt" />
+          <ScalarProperty Name="Total_Dis" ColumnName="Total_Dis" />
+          <ScalarProperty Name="Total_Gross" ColumnName="Total_Gross" />
+          <ScalarProperty Name="Total_Kgs" ColumnName="Total_Kgs" />
+          <ScalarProperty Name="Total_Qty" ColumnName="Total_Qty" />
+          <ScalarProperty Name="BRate" ColumnName="BRate" />
+          <ScalarProperty Name="BrockerageAccount" ColumnName="BrockerageAccount" />
+          <ScalarProperty Name="BrockerID" ColumnName="BrockerID" />
+          <ScalarProperty Name="SaleTitle" ColumnName="SaleTitle" />
+          <ScalarProperty Name="SaleAccount" ColumnName="SaleAccount" />
+          <ScalarProperty Name="AccountTitle" ColumnName="AccountTitle" />
+          <ScalarProperty Name="AccountId" ColumnName="AccountId" />
+          <ScalarProperty Name="YourBillDate" ColumnName="YourBillDate" />
+          <ScalarProperty Name="YourBillNo" ColumnName="YourBillNo" />
+          <ScalarProperty Name="Idate" ColumnName="Idate" />
+          <ScalarProperty Name="InvNo" ColumnName="InvNo" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="qryInvBooks">
+      <EntityTypeMapping TypeName="ApnaAccount_IKModel.qryInvBook">
+        <MappingFragment StoreEntitySet="qryInvBook">
+          <ScalarProperty Name="DiscRatio" ColumnName="DiscRatio" />
+          <ScalarProperty Name="FarmID" ColumnName="FarmID" />
+          <ScalarProperty Name="WtWithOutBardana" ColumnName="WtWithOutBardana" />
+          <ScalarProperty Name="WtBit" ColumnName="WtBit" />
+          <ScalarProperty Name="MktComete" ColumnName="MktComete" />
+          <ScalarProperty Name="LabourAmount" ColumnName="LabourAmount" />
+          <ScalarProperty Name="BrokeryAmount" ColumnName="BrokeryAmount" />
+          <ScalarProperty Name="BagAmount" ColumnName="BagAmount" />
+          <ScalarProperty Name="Freight" ColumnName="Freight" />
+          <ScalarProperty Name="DispactchID" ColumnName="DispactchID" />
+          <ScalarProperty Name="VType" ColumnName="VType" />
+          <ScalarProperty Name="Vid" ColumnName="Vid" />
+          <ScalarProperty Name="CalcFactor" ColumnName="CalcFactor" />
+          <ScalarProperty Name="ProductType" ColumnName="ProductType" />
+          <ScalarProperty Name="PSG_Id" ColumnName="PSG_Id" />
+          <ScalarProperty Name="ProductGroup" ColumnName="ProductGroup" />
+          <ScalarProperty Name="PG_ID" ColumnName="PG_ID" />
+          <ScalarProperty Name="GateNo" ColumnName="GateNo" />
+          <ScalarProperty Name="VehNo" ColumnName="VehNo" />
+          <ScalarProperty Name="brate" ColumnName="brate" />
+          <ScalarProperty Name="ContractID" ColumnName="ContractID" />
+          <ScalarProperty Name="StoreID" ColumnName="StoreID" />
+          <ScalarProperty Name="Sno" ColumnName="Sno" />
+          <ScalarProperty Name="IType" ColumnName="IType" />
+          <ScalarProperty Name="NetAmount" ColumnName="NetAmount" />
+          <ScalarProperty Name="SalesTaxAmt" ColumnName="SalesTaxAmt" />
+          <ScalarProperty Name="Disc" ColumnName="Disc" />
+          <ScalarProperty Name="GrossAmount" ColumnName="GrossAmount" />
+          <ScalarProperty Name="Amount" ColumnName="Amount" />
+          <ScalarProperty Name="Rate" ColumnName="Rate" />
+          <ScalarProperty Name="WtCr" ColumnName="WtCr" />
+          <ScalarProperty Name="WtDr" ColumnName="WtDr" />
+          <ScalarProperty Name="QtyCr" ColumnName="QtyCr" />
+          <ScalarProperty Name="QtyDr" ColumnName="QtyDr" />
+          <ScalarProperty Name="ProductTitle" ColumnName="ProductTitle" />
+          <ScalarProperty Name="ProductID" ColumnName="ProductID" />
+          <ScalarProperty Name="AccountTitle" ColumnName="AccountTitle" />
+          <ScalarProperty Name="AccountId" ColumnName="AccountId" />
+          <ScalarProperty Name="YourBillDate" ColumnName="YourBillDate" />
+          <ScalarProperty Name="YourBillNo" ColumnName="YourBillNo" />
+          <ScalarProperty Name="InvDate" ColumnName="InvDate" />
+          <ScalarProperty Name="InvID" ColumnName="InvID" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="qryInvBookFinalWeights">
+      <EntityTypeMapping TypeName="ApnaAccount_IKModel.qryInvBookFinalWeight">
+        <MappingFragment StoreEntitySet="qryInvBookFinalWeight">
+          <ScalarProperty Name="WtWithOutBardana" ColumnName="WtWithOutBardana" />
+          <ScalarProperty Name="WtBit" ColumnName="WtBit" />
+          <ScalarProperty Name="MktComete" ColumnName="MktComete" />
+          <ScalarProperty Name="LabourAmount" ColumnName="LabourAmount" />
+          <ScalarProperty Name="BrokeryAmount" ColumnName="BrokeryAmount" />
+          <ScalarProperty Name="BagAmount" ColumnName="BagAmount" />
+          <ScalarProperty Name="Freight" ColumnName="Freight" />
+          <ScalarProperty Name="DispactchID" ColumnName="DispactchID" />
+          <ScalarProperty Name="ArrivalType" ColumnName="ArrivalType" />
+          <ScalarProperty Name="ArrID" ColumnName="ArrID" />
+          <ScalarProperty Name="CalcFactor" ColumnName="CalcFactor" />
+          <ScalarProperty Name="ProductType" ColumnName="ProductType" />
+          <ScalarProperty Name="PSG_Id" ColumnName="PSG_Id" />
+          <ScalarProperty Name="ProductGroup" ColumnName="ProductGroup" />
+          <ScalarProperty Name="PG_ID" ColumnName="PG_ID" />
+          <ScalarProperty Name="GateNo" ColumnName="GateNo" />
+          <ScalarProperty Name="VehNo" ColumnName="VehNo" />
+          <ScalarProperty Name="brate" ColumnName="brate" />
+          <ScalarProperty Name="ContractID" ColumnName="ContractID" />
+          <ScalarProperty Name="StoreID" ColumnName="StoreID" />
+          <ScalarProperty Name="Sno" ColumnName="Sno" />
+          <ScalarProperty Name="IType" ColumnName="IType" />
+          <ScalarProperty Name="NetAmount" ColumnName="NetAmount" />
+          <ScalarProperty Name="SalesTaxAmt" ColumnName="SalesTaxAmt" />
+          <ScalarProperty Name="Disc" ColumnName="Disc" />
+          <ScalarProperty Name="GrossAmount" ColumnName="GrossAmount" />
+          <ScalarProperty Name="Amount" ColumnName="Amount" />
+          <ScalarProperty Name="Rate" ColumnName="Rate" />
+          <ScalarProperty Name="WtCr" ColumnName="WtCr" />
+          <ScalarProperty Name="WtDr" ColumnName="WtDr" />
+          <ScalarProperty Name="QtyCr" ColumnName="QtyCr" />
+          <ScalarProperty Name="QtyDr" ColumnName="QtyDr" />
+          <ScalarProperty Name="ProductTitle" ColumnName="ProductTitle" />
+          <ScalarProperty Name="ProductID" ColumnName="ProductID" />
+          <ScalarProperty Name="AccountTitle" ColumnName="AccountTitle" />
+          <ScalarProperty Name="AccountId" ColumnName="AccountId" />
+          <ScalarProperty Name="YourBillDate" ColumnName="YourBillDate" />
+          <ScalarProperty Name="YourBillNo" ColumnName="YourBillNo" />
+          <ScalarProperty Name="InvDate" ColumnName="InvDate" />
+          <ScalarProperty Name="InvID" ColumnName="InvID" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="qryInvBookPurSaleAccounts">
+      <EntityTypeMapping TypeName="ApnaAccount_IKModel.qryInvBookPurSaleAccount">
+        <MappingFragment StoreEntitySet="qryInvBookPurSaleAccounts">
+          <ScalarProperty Name="GateNo" ColumnName="GateNo" />
+          <ScalarProperty Name="VehNo" ColumnName="VehNo" />
+          <ScalarProperty Name="brate" ColumnName="brate" />
+          <ScalarProperty Name="ContractID" ColumnName="ContractID" />
+          <ScalarProperty Name="StoreID" ColumnName="StoreID" />
+          <ScalarProperty Name="Sno" ColumnName="Sno" />
+          <ScalarProperty Name="IType" ColumnName="IType" />
+          <ScalarProperty Name="NetAmount" ColumnName="NetAmount" />
+          <ScalarProperty Name="SalesTaxAmt" ColumnName="SalesTaxAmt" />
+          <ScalarProperty Name="Disc" ColumnName="Disc" />
+          <ScalarProperty Name="GrossAmount" ColumnName="GrossAmount" />
+          <ScalarProperty Name="Amount" ColumnName="Amount" />
+          <ScalarProperty Name="Rate" ColumnName="Rate" />
+          <ScalarProperty Name="WtCr" ColumnName="WtCr" />
+          <ScalarProperty Name="WtDr" ColumnName="WtDr" />
+          <ScalarProperty Name="QtyCr" ColumnName="QtyCr" />
+          <ScalarProperty Name="QtyDr" ColumnName="QtyDr" />
+          <ScalarProperty Name="ProductTitle" ColumnName="ProductTitle" />
+          <ScalarProperty Name="ProductID" ColumnName="ProductID" />
+          <ScalarProperty Name="AccountTitle" ColumnName="AccountTitle" />
+          <ScalarProperty Name="AccountId" ColumnName="AccountId" />
+          <ScalarProperty Name="YourBillDate" ColumnName="YourBillDate" />
+          <ScalarProperty Name="YourBillNo" ColumnName="YourBillNo" />
+          <ScalarProperty Name="InvDate" ColumnName="InvDate" />
+          <ScalarProperty Name="InvId" ColumnName="InvId" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="qrySaleOrderStatus">
+      <EntityTypeMapping TypeName="ApnaAccount_IKModel.qrySaleOrderStatu">
+        <MappingFragment StoreEntitySet="qrySaleOrderStatus">
+          <ScalarProperty Name="Farmid" ColumnName="Farmid" />
+          <ScalarProperty Name="VehNo" ColumnName="VehNo" />
+          <ScalarProperty Name="AmountCR" ColumnName="AmountCR" />
+          <ScalarProperty Name="AmountDR" ColumnName="AmountDR" />
+          <ScalarProperty Name="RateCalc" ColumnName="RateCalc" />
+          <ScalarProperty Name="Rate" ColumnName="Rate" />
+          <ScalarProperty Name="Sno" ColumnName="Sno" />
+          <ScalarProperty Name="SO_No" ColumnName="SO_No" />
+          <ScalarProperty Name="WtCr" ColumnName="WtCr" />
+          <ScalarProperty Name="WtDr" ColumnName="WtDr" />
+          <ScalarProperty Name="QtyCr" ColumnName="QtyCr" />
+          <ScalarProperty Name="QtyDr" ColumnName="QtyDr" />
+          <ScalarProperty Name="ItemDetail" ColumnName="ItemDetail" />
+          <ScalarProperty Name="ProductID" ColumnName="ProductID" />
+          <ScalarProperty Name="Title" ColumnName="Title" />
+          <ScalarProperty Name="AccountId" ColumnName="AccountId" />
+          <ScalarProperty Name="Idate" ColumnName="Idate" />
+          <ScalarProperty Name="InvNo" ColumnName="InvNo" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="qrySaleOrderStatus_WDC">
+      <EntityTypeMapping TypeName="ApnaAccount_IKModel.qrySaleOrderStatus_WDC">
+        <MappingFragment StoreEntitySet="qrySaleOrderStatus_WDC">
+          <ScalarProperty Name="Farmid" ColumnName="Farmid" />
+          <ScalarProperty Name="VehNo" ColumnName="VehNo" />
+          <ScalarProperty Name="AmountCR" ColumnName="AmountCR" />
+          <ScalarProperty Name="AmountDR" ColumnName="AmountDR" />
+          <ScalarProperty Name="RateCalc" ColumnName="RateCalc" />
+          <ScalarProperty Name="Rate" ColumnName="Rate" />
+          <ScalarProperty Name="Sno" ColumnName="Sno" />
+          <ScalarProperty Name="SO_No" ColumnName="SO_No" />
+          <ScalarProperty Name="WtCr" ColumnName="WtCr" />
+          <ScalarProperty Name="WtDr" ColumnName="WtDr" />
+          <ScalarProperty Name="QtyCr" ColumnName="QtyCr" />
+          <ScalarProperty Name="QtyDr" ColumnName="QtyDr" />
+          <ScalarProperty Name="ItemDetail" ColumnName="ItemDetail" />
+          <ScalarProperty Name="ProductID" ColumnName="ProductID" />
+          <ScalarProperty Name="Title" ColumnName="Title" />
+          <ScalarProperty Name="AccountId" ColumnName="AccountId" />
+          <ScalarProperty Name="Idate" ColumnName="Idate" />
+          <ScalarProperty Name="InvNo" ColumnName="InvNo" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="qryVoucherBooks">
+      <EntityTypeMapping TypeName="ApnaAccount_IKModel.qryVoucherBook">
+        <MappingFragment StoreEntitySet="qryVoucherBook">
+          <ScalarProperty Name="UrduTitle" ColumnName="UrduTitle" />
+          <ScalarProperty Name="CompanyTitle" ColumnName="CompanyTitle" />
+          <ScalarProperty Name="CompanyID" ColumnName="CompanyID" />
+          <ScalarProperty Name="Nature" ColumnName="Nature" />
+          <ScalarProperty Name="ParentID" ColumnName="ParentID" />
+          <ScalarProperty Name="narration" ColumnName="narration" />
+          <ScalarProperty Name="Credit" ColumnName="Credit" />
+          <ScalarProperty Name="Debit" ColumnName="Debit" />
+          <ScalarProperty Name="Title" ColumnName="Title" />
+          <ScalarProperty Name="AccountID" ColumnName="AccountID" />
+          <ScalarProperty Name="Reference" ColumnName="Reference" />
+          <ScalarProperty Name="Vouchertype" ColumnName="Vouchertype" />
+          <ScalarProperty Name="vDate" ColumnName="vDate" />
+          <ScalarProperty Name="voucherNo" ColumnName="voucherNo" />
+          <ScalarProperty Name="VoucherID" ColumnName="VoucherID" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="qryVoucherBook_New">
+      <EntityTypeMapping TypeName="ApnaAccount_IKModel.qryVoucherBook_New">
+        <MappingFragment StoreEntitySet="qryVoucherBook_New">
+          <ScalarProperty Name="UrduTitle" ColumnName="UrduTitle" />
+          <ScalarProperty Name="CompanyTitle" ColumnName="CompanyTitle" />
+          <ScalarProperty Name="CompanyID" ColumnName="CompanyID" />
+          <ScalarProperty Name="Nature" ColumnName="Nature" />
+          <ScalarProperty Name="ParentID" ColumnName="ParentID" />
+          <ScalarProperty Name="narration" ColumnName="narration" />
+          <ScalarProperty Name="Credit" ColumnName="Credit" />
+          <ScalarProperty Name="Debit" ColumnName="Debit" />
+          <ScalarProperty Name="Title" ColumnName="Title" />
+          <ScalarProperty Name="AccountID" ColumnName="AccountID" />
+          <ScalarProperty Name="Reference" ColumnName="Reference" />
+          <ScalarProperty Name="Vouchertype" ColumnName="Vouchertype" />
+          <ScalarProperty Name="vDate" ColumnName="vDate" />
+          <ScalarProperty Name="voucherNo" ColumnName="voucherNo" />
+          <ScalarProperty Name="VoucherID" ColumnName="VoucherID" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="qryVoucherBook2">
+      <EntityTypeMapping TypeName="ApnaAccount_IKModel.qryVoucherBook2">
+        <MappingFragment StoreEntitySet="qryVoucherBook2">
+          <ScalarProperty Name="StrCol2" ColumnName="StrCol2" />
+          <ScalarProperty Name="StrCol1" ColumnName="StrCol1" />
+          <ScalarProperty Name="CompanyTitle" ColumnName="CompanyTitle" />
+          <ScalarProperty Name="CompanyID" ColumnName="CompanyID" />
+          <ScalarProperty Name="Nature" ColumnName="Nature" />
+          <ScalarProperty Name="ParentID" ColumnName="ParentID" />
+          <ScalarProperty Name="narration" ColumnName="narration" />
+          <ScalarProperty Name="Credit" ColumnName="Credit" />
+          <ScalarProperty Name="Debit" ColumnName="Debit" />
+          <ScalarProperty Name="Title" ColumnName="Title" />
+          <ScalarProperty Name="AccountID" ColumnName="AccountID" />
+          <ScalarProperty Name="Reference" ColumnName="Reference" />
+          <ScalarProperty Name="vDate" ColumnName="vDate" />
+          <ScalarProperty Name="voucherNo" ColumnName="voucherNo" />
+          <ScalarProperty Name="VoucherID" ColumnName="VoucherID" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="qryVoucherBookLimits">
+      <EntityTypeMapping TypeName="ApnaAccount_IKModel.qryVoucherBookLimit">
+        <MappingFragment StoreEntitySet="qryVoucherBookLimit">
+          <ScalarProperty Name="CompanyTitle" ColumnName="CompanyTitle" />
+          <ScalarProperty Name="CompanyID" ColumnName="CompanyID" />
+          <ScalarProperty Name="Nature" ColumnName="Nature" />
+          <ScalarProperty Name="ParentID" ColumnName="ParentID" />
+          <ScalarProperty Name="narration" ColumnName="narration" />
+          <ScalarProperty Name="Credit" ColumnName="Credit" />
+          <ScalarProperty Name="Debit" ColumnName="Debit" />
+          <ScalarProperty Name="Title" ColumnName="Title" />
+          <ScalarProperty Name="AccountID" ColumnName="AccountID" />
+          <ScalarProperty Name="Reference" ColumnName="Reference" />
+          <ScalarProperty Name="vDate" ColumnName="vDate" />
+          <ScalarProperty Name="voucherNo" ColumnName="voucherNo" />
+          <ScalarProperty Name="VoucherID" ColumnName="VoucherID" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="qryVoucherBookWEBs">
+      <EntityTypeMapping TypeName="ApnaAccount_IKModel.qryVoucherBookWEB">
+        <MappingFragment StoreEntitySet="qryVoucherBookWEB">
+          <ScalarProperty Name="Recoverd" ColumnName="Recoverd" />
+          <ScalarProperty Name="CompanyTitle" ColumnName="CompanyTitle" />
+          <ScalarProperty Name="CompanyID" ColumnName="CompanyID" />
+          <ScalarProperty Name="Nature" ColumnName="Nature" />
+          <ScalarProperty Name="ParentID" ColumnName="ParentID" />
+          <ScalarProperty Name="narration" ColumnName="narration" />
+          <ScalarProperty Name="Credit" ColumnName="Credit" />
+          <ScalarProperty Name="Debit" ColumnName="Debit" />
+          <ScalarProperty Name="Title" ColumnName="Title" />
+          <ScalarProperty Name="AccountID" ColumnName="AccountID" />
+          <ScalarProperty Name="Reference" ColumnName="Reference" />
+          <ScalarProperty Name="vDate" ColumnName="vDate" />
+          <ScalarProperty Name="voucherNo" ColumnName="voucherNo" />
+          <ScalarProperty Name="VoucherID" ColumnName="VoucherID" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="V_VouchersDetail">
+      <EntityTypeMapping TypeName="ApnaAccount_IKModel.V_VouchersDetail">
+        <MappingFragment StoreEntitySet="V_VouchersDetail">
+          <ScalarProperty Name="AccountId" ColumnName="AccountId" />
+          <ScalarProperty Name="Credit" ColumnName="Credit" />
+          <ScalarProperty Name="Debit" ColumnName="Debit" />
+          <ScalarProperty Name="Narration" ColumnName="Narration" />
+          <ScalarProperty Name="Nature" ColumnName="Nature" />
+          <ScalarProperty Name="AccType" ColumnName="AccType" />
+          <ScalarProperty Name="ParentId" ColumnName="ParentId" />
+          <ScalarProperty Name="Title" ColumnName="Title" />
+          <ScalarProperty Name="VDate" ColumnName="VDate" />
+          <ScalarProperty Name="VId" ColumnName="VId" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="temp_VoucherSaving">
+      <EntityTypeMapping TypeName="ApnaAccount_IKModel.temp_VoucherSaving">
+        <MappingFragment StoreEntitySet="temp_VoucherSaving">
+          <ScalarProperty Name="Vchtype" ColumnName="Vchtype" />
+          <ScalarProperty Name="voucherid" ColumnName="voucherid" />
+          <ScalarProperty Name="vno" ColumnName="vno" />
+          <ScalarProperty Name="Id" ColumnName="Id" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="ReceiveDetailProductions">
+      <EntityTypeMapping TypeName="ApnaAccount_IKModel.ReceiveDetailProduction">
+        <MappingFragment StoreEntitySet="ReceiveDetailProduction">
+          <ScalarProperty Name="Weight" ColumnName="Weight" />
+          <ScalarProperty Name="Qty" ColumnName="Qty" />
+          <ScalarProperty Name="ProductName" ColumnName="ProductName" />
+          <ScalarProperty Name="ProductID" ColumnName="ProductID" />
+          <ScalarProperty Name="ReceiveID" ColumnName="ReceiveID" />
+          <ScalarProperty Name="Sno" ColumnName="Sno" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="ReceiveMasterProductions">
+      <EntityTypeMapping TypeName="ApnaAccount_IKModel.ReceiveMasterProduction">
+        <MappingFragment StoreEntitySet="ReceiveMasterProduction">
+          <ScalarProperty Name="StoreID" ColumnName="StoreID" />
+          <ScalarProperty Name="PlantId" ColumnName="PlantId" />
+          <ScalarProperty Name="NetWeight" ColumnName="NetWeight" />
+          <ScalarProperty Name="NetQty" ColumnName="NetQty" />
+          <ScalarProperty Name="InsetedTime" ColumnName="InsetedTime" />
+          <ScalarProperty Name="InsertedBy" ColumnName="InsertedBy" />
+          <ScalarProperty Name="Batch" ColumnName="Batch" />
+          <ScalarProperty Name="RefDate" ColumnName="RefDate" />
+          <ScalarProperty Name="RefNo" ColumnName="RefNo" />
+          <ScalarProperty Name="ReceiveDate" ColumnName="ReceiveDate" />
+          <ScalarProperty Name="ReceiveID" ColumnName="ReceiveID" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="StoreIssueDetails">
+      <EntityTypeMapping TypeName="ApnaAccount_IKModel.StoreIssueDetail">
+        <MappingFragment StoreEntitySet="StoreIssueDetail">
+          <ScalarProperty Name="IType" ColumnName="IType" />
+          <ScalarProperty Name="Amount" ColumnName="Amount" />
+          <ScalarProperty Name="Rate" ColumnName="Rate" />
+          <ScalarProperty Name="Weight" ColumnName="Weight" />
+          <ScalarProperty Name="Qty" ColumnName="Qty" />
+          <ScalarProperty Name="Unit" ColumnName="Unit" />
+          <ScalarProperty Name="ProductTitle" ColumnName="ProductTitle" />
+          <ScalarProperty Name="ProductId" ColumnName="ProductId" />
+          <ScalarProperty Name="InvDate" ColumnName="InvDate" />
+          <ScalarProperty Name="VId" ColumnName="VId" />
+          <ScalarProperty Name="InvId" ColumnName="InvId" />
+          <ScalarProperty Name="sno" ColumnName="sno" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="StoreIssueMasters">
+      <EntityTypeMapping TypeName="ApnaAccount_IKModel.StoreIssueMaster">
+        <MappingFragment StoreEntitySet="StoreIssueMaster">
+          <ScalarProperty Name="Plant" ColumnName="Plant" />
+          <ScalarProperty Name="UpdateBy" ColumnName="UpdateBy" />
+          <ScalarProperty Name="UpdateAt" ColumnName="UpdateAt" />
+          <ScalarProperty Name="InsertBy" ColumnName="InsertBy" />
+          <ScalarProperty Name="InsertAt" ColumnName="InsertAt" />
+          <ScalarProperty Name="IType" ColumnName="IType" />
+          <ScalarProperty Name="NetAmount" ColumnName="NetAmount" />
+          <ScalarProperty Name="NetWeight" ColumnName="NetWeight" />
+          <ScalarProperty Name="NetQty" ColumnName="NetQty" />
+          <ScalarProperty Name="Remarks" ColumnName="Remarks" />
+          <ScalarProperty Name="StoreId" ColumnName="StoreId" />
+          <ScalarProperty Name="StoreAccountTitle" ColumnName="StoreAccountTitle" />
+          <ScalarProperty Name="StoreAccountID" ColumnName="StoreAccountID" />
+          <ScalarProperty Name="RefDate" ColumnName="RefDate" />
+          <ScalarProperty Name="RefNo" ColumnName="RefNo" />
+          <ScalarProperty Name="InvDate" ColumnName="InvDate" />
+          <ScalarProperty Name="VId" ColumnName="VId" />
+          <ScalarProperty Name="InvId" ColumnName="InvId" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="IssueDetailProductions">
+      <EntityTypeMapping TypeName="ApnaAccount_IKModel.IssueDetailProduction">
+        <MappingFragment StoreEntitySet="IssueDetailProduction">
+          <ScalarProperty Name="unit" ColumnName="unit" />
+          <ScalarProperty Name="Weight" ColumnName="Weight" />
+          <ScalarProperty Name="Qty" ColumnName="Qty" />
+          <ScalarProperty Name="ProductName" ColumnName="ProductName" />
+          <ScalarProperty Name="ProductID" ColumnName="ProductID" />
+          <ScalarProperty Name="IssueID" ColumnName="IssueID" />
+          <ScalarProperty Name="Sno" ColumnName="Sno" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="IssueMasterProductions">
+      <EntityTypeMapping TypeName="ApnaAccount_IKModel.IssueMasterProduction">
+        <MappingFragment StoreEntitySet="IssueMasterProduction">
+          <ScalarProperty Name="StoreID" ColumnName="StoreID" />
+          <ScalarProperty Name="PlantId" ColumnName="PlantId" />
+          <ScalarProperty Name="NetWeight" ColumnName="NetWeight" />
+          <ScalarProperty Name="NetQty" ColumnName="NetQty" />
+          <ScalarProperty Name="InsetedTime" ColumnName="InsetedTime" />
+          <ScalarProperty Name="InsertedBy" ColumnName="InsertedBy" />
+          <ScalarProperty Name="Batch" ColumnName="Batch" />
+          <ScalarProperty Name="RefDate" ColumnName="RefDate" />
+          <ScalarProperty Name="RefNo" ColumnName="RefNo" />
+          <ScalarProperty Name="IssueDate" ColumnName="IssueDate" />
+          <ScalarProperty Name="IssueID" ColumnName="IssueID" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="Vouchers">
+      <EntityTypeMapping TypeName="ApnaAccount_IKModel.Voucher">
+        <MappingFragment StoreEntitySet="Vouchers">
+          <ScalarProperty Name="LastUpdate" ColumnName="LastUpdate" />
+          <ScalarProperty Name="VType" ColumnName="VType" />
+          <ScalarProperty Name="VId" ColumnName="VId" />
+          <ScalarProperty Name="VoucherID" ColumnName="VoucherID" />
+          <ScalarProperty Name="VDate" ColumnName="VDate" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+  </EntityContainerMapping>
+</Mapping>
